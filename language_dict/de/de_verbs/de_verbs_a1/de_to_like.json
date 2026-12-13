@@ -106,17 +106,17 @@
         "audio/de/verbs/de_audio_to_like/audio_ich_mag_m.mp3",
         "audio/de/verbs/de_audio_to_like/audio_du_magst_m.mp3",
         "audio/de/verbs/de_audio_to_like/audio_er_sie_es_mag_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_wir_mögen_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_ihr_mögt_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_sie_mögen_m.mp3"
+        "audio/de/verbs/de_audio_to_like/audio_wir_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_ihr_moegt_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_sie_moegen_m.mp3"
       ],
       [
         "audio/de/verbs/de_audio_to_like/audio_ich_mag_f.mp3",
         "audio/de/verbs/de_audio_to_like/audio_du_magst_f.mp3",
         "audio/de/verbs/de_audio_to_like/audio_er_sie_es_mag_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_wir_mögen_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_ihr_mögt_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_sie_mögen_f.mp3"
+        "audio/de/verbs/de_audio_to_like/audio_wir_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_ihr_moegt_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_sie_moegen_f.mp3"
       ]
     ]
   },
@@ -163,20 +163,20 @@
     ],
     "audio": [
       [
-        "audio/de/verbs/de_audio_to_like/audio_ich_werde_mögen_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_du_wirst_mögen_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_er_sie_es_wird_mögen_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_wir_werden_mögen_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_ihr_werdet_mögen_m.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_sie_werden_mögen_m.mp3"
+        "audio/de/verbs/de_audio_to_like/audio_ich_werde_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_du_wirst_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_er_sie_es_wird_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_wir_werden_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_ihr_werdet_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_sie_werden_moegen_m.mp3"
       ],
       [
-        "audio/de/verbs/de_audio_to_like/audio_ich_werde_mögen_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_du_wirst_mögen_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_er_sie_es_wird_mögen_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_wir_werden_mögen_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_ihr_werdet_mögen_f.mp3",
-        "audio/de/verbs/de_audio_to_like/audio_sie_werden_mögen_f.mp3"
+        "audio/de/verbs/de_audio_to_like/audio_ich_werde_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_du_wirst_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_er_sie_es_wird_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_wir_werden_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_ihr_werdet_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/audio_sie_werden_moegen_f.mp3"
       ]
     ]
   }

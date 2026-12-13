@@ -106,17 +106,17 @@
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_ich_darf_m.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_du_darfst_m.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_er_sie_es_darf_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_dürfen_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_dürft_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_dürfen_m.mp3"
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_duerft_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_duerfen_m.mp3"
       ],
       [
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_ich_darf_f.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_du_darfst_f.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_er_sie_es_darf_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_dürfen_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_dürft_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_dürfen_f.mp3"
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_duerft_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_duerfen_f.mp3"
       ]
     ]
   },
@@ -163,20 +163,20 @@
     ],
     "audio": [
       [
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ich_werde_dürfen_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_du_wirst_dürfen_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_er_sie_es_wird_dürfen_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_werden_dürfen_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_werdet_dürfen_m.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_werden_dürfen_m.mp3"
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ich_werde_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_du_wirst_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_er_sie_es_wird_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_werden_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_werdet_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_werden_duerfen_m.mp3"
       ],
       [
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ich_werde_dürfen_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_du_wirst_dürfen_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_er_sie_es_wird_dürfen_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_werden_dürfen_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_werdet_dürfen_f.mp3",
-        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_werden_dürfen_f.mp3"
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ich_werde_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_du_wirst_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_er_sie_es_wird_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_wir_werden_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_werdet_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_werden_duerfen_f.mp3"
       ]
     ]
   }

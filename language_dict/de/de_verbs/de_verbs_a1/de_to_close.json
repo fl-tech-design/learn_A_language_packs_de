@@ -103,20 +103,20 @@
     ],
     "audio": [
       [
-        "audio/de/verbs/de_audio_to_close/audio_ich_schließe_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_du_schließt_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_schließt_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_wir_schließen_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_ihr_schließt_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_sie_schließen_m.mp3"
+        "audio/de/verbs/de_audio_to_close/audio_ich_schliesse_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_du_schliesst_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_schliesst_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_wir_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_ihr_schliesst_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_sie_schliessen_m.mp3"
       ],
       [
-        "audio/de/verbs/de_audio_to_close/audio_ich_schließe_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_du_schließt_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_schließt_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_wir_schließen_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_ihr_schließt_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_sie_schließen_f.mp3"
+        "audio/de/verbs/de_audio_to_close/audio_ich_schliesse_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_du_schliesst_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_schliesst_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_wir_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_ihr_schliesst_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_sie_schliessen_f.mp3"
       ]
     ]
   },
@@ -163,20 +163,20 @@
     ],
     "audio": [
       [
-        "audio/de/verbs/de_audio_to_close/audio_ich_werde_schließen_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_du_wirst_schließen_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_wird_schließen_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_wir_werden_schließen_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_ihr_werdet_schließen_m.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_sie_werden_schließen_m.mp3"
+        "audio/de/verbs/de_audio_to_close/audio_ich_werde_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_du_wirst_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_wird_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_wir_werden_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_ihr_werdet_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_sie_werden_schliessen_m.mp3"
       ],
       [
-        "audio/de/verbs/de_audio_to_close/audio_ich_werde_schließen_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_du_wirst_schließen_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_wird_schließen_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_wir_werden_schließen_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_ihr_werdet_schließen_f.mp3",
-        "audio/de/verbs/de_audio_to_close/audio_sie_werden_schließen_f.mp3"
+        "audio/de/verbs/de_audio_to_close/audio_ich_werde_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_du_wirst_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_er_sie_es_wird_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_wir_werden_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_ihr_werdet_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/audio_sie_werden_schliessen_f.mp3"
       ]
     ]
   }

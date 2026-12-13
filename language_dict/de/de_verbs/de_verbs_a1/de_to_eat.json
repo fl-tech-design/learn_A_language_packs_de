@@ -43,20 +43,20 @@
     ],
     "audio": [
       [
-        "audio/de/verbs/de_audio_to_eat/audio_ich_aß_m.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_du_aßest_m.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_er_sie_es_aß_m.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_wir_aßen_m.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_ihr_aßt_m.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_sie_aßen_m.mp3"
+        "audio/de/verbs/de_audio_to_eat/audio_ich_ass_m.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_du_assest_m.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_er_sie_es_ass_m.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_wir_assen_m.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_ihr_asst_m.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_sie_assen_m.mp3"
       ],
       [
-        "audio/de/verbs/de_audio_to_eat/audio_ich_aß_f.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_du_aßest_f.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_er_sie_es_aß_f.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_wir_aßen_f.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_ihr_aßt_f.mp3",
-        "audio/de/verbs/de_audio_to_eat/audio_sie_aßen_f.mp3"
+        "audio/de/verbs/de_audio_to_eat/audio_ich_ass_f.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_du_assest_f.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_er_sie_es_ass_f.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_wir_assen_f.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_ihr_asst_f.mp3",
+        "audio/de/verbs/de_audio_to_eat/audio_sie_assen_f.mp3"
       ]
     ]
   },
