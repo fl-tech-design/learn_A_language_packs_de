@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_see/audio_ihr_saht_f.mp3",
         "audio/de/verbs/de_audio_to_see/audio_sie_sahen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_see/ex_ich_sah_einen_film_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_du_sahst_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_er_sah_einen_hund_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_wir_sahen_ein_haus_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_ihr_saht_einen_baum_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_sie_sahen_einen_vogel_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_see/ex_ich_sah_einen_film_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_du_sahst_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_er_sah_einen_hund_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_wir_sahen_ein_haus_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_ihr_saht_einen_baum_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_sie_sahen_einen_vogel_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_see/audio_ihr_seht_f.mp3",
         "audio/de/verbs/de_audio_to_see/audio_sie_sehen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_see/ex_ich_sehe_einen_film_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_du_siehst_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_er_sieht_einen_hund_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_wir_sehen_ein_haus_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_ihr_seht_einen_baum_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_sie_sehen_einen_vogel_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_see/ex_ich_sehe_einen_film_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_du_siehst_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_er_sieht_einen_hund_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_wir_sehen_ein_haus_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_ihr_seht_einen_baum_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_sie_sehen_einen_vogel_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_see/audio_ihr_werdet_sehen_f.mp3",
         "audio/de/verbs/de_audio_to_see/audio_sie_werden_sehen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_see/ex_ich_werde_einen_film_sehen_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_du_wirst_ein_auto_sehen_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_er_wird_einen_hund_sehen_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_wir_werden_ein_haus_sehen_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_ihr_werdet_einen_baum_sehen_m.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_sie_werden_einen_vogel_sehen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_see/ex_ich_werde_einen_film_sehen_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_du_wirst_ein_auto_sehen_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_er_wird_einen_hund_sehen_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_wir_werden_ein_haus_sehen_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_ihr_werdet_einen_baum_sehen_f.mp3",
+        "audio/de/verbs/de_audio_to_see/ex_sie_werden_einen_vogel_sehen_f.mp3"
+      ]
+    }
   }
 }

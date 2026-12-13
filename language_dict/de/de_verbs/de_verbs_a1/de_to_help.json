@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_help/audio_ihr_halft_f.mp3",
         "audio/de/verbs/de_audio_to_help/audio_sie_halfen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_help/ex_ich_half_meinem_freund_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_du_halfst_deiner_schwester_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_er_half_seinem_nachbarn_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_wir_halfen_dem_lehrer_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_ihr_halft_dem_team_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_sie_halfen_dem_schueler_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_help/ex_ich_half_meinem_freund_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_du_halfst_deiner_schwester_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_er_half_seinem_nachbarn_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_wir_halfen_dem_lehrer_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_ihr_halft_dem_team_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_sie_halfen_dem_schueler_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_help/audio_ihr_helft_f.mp3",
         "audio/de/verbs/de_audio_to_help/audio_sie_helfen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_help/ex_ich_helfe_meinem_freund_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_du_hilfst_deiner_schwester_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_er_hilft_seinem_nachbarn_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_wir_helfen_dem_lehrer_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_ihr_helft_dem_team_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_sie_helfen_dem_schueler_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_help/ex_ich_helfe_meinem_freund_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_du_hilfst_deiner_schwester_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_er_hilft_seinem_nachbarn_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_wir_helfen_dem_lehrer_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_ihr_helft_dem_team_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_sie_helfen_dem_schueler_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_help/audio_ihr_werdet_helfen_f.mp3",
         "audio/de/verbs/de_audio_to_help/audio_sie_werden_helfen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_help/ex_ich_werde_meinem_freund_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_du_wirst_deiner_schwester_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_er_wird_seinem_nachbarn_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_wir_werden_dem_lehrer_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_ihr_werdet_dem_team_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_sie_werden_dem_schueler_helfen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_help/ex_ich_werde_meinem_freund_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_du_wirst_deiner_schwester_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_er_wird_seinem_nachbarn_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_wir_werden_dem_lehrer_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_ihr_werdet_dem_team_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_help/ex_sie_werden_dem_schueler_helfen_f.mp3"
+      ]
+    }
   }
 }

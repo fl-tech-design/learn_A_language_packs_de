@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_durftet_f.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_durften_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ich_durfte_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_du_durftest_bleiben_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_er_durfte_spielen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_wir_durften_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ihr_durftet_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_sie_durften_lachen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ich_durfte_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_du_durftest_bleiben_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_er_durfte_spielen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_wir_durften_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ihr_durftet_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_sie_durften_lachen_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_duerft_f.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_duerfen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ich_darf_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_du_darfst_bleiben_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_er_darf_spielen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_wir_duerfen_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ihr_duerft_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_sie_duerfen_lachen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ich_darf_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_du_darfst_bleiben_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_er_darf_spielen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_wir_duerfen_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ihr_duerft_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_sie_duerfen_lachen_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_ihr_werdet_duerfen_f.mp3",
         "audio/de/verbs/de_audio_to_be_allowed_to/audio_sie_werden_duerfen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ich_werde_gehen_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_du_wirst_bleiben_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_er_wird_spielen_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_wir_werden_gehen_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ihr_werdet_sprechen_duerfen_m.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_sie_werden_lachen_duerfen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ich_werde_gehen_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_du_wirst_bleiben_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_er_wird_spielen_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_wir_werden_gehen_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_ihr_werdet_sprechen_duerfen_f.mp3",
+        "audio/de/verbs/de_audio_to_be_allowed_to/ex_sie_werden_lachen_duerfen_f.mp3"
+      ]
+    }
   }
 }

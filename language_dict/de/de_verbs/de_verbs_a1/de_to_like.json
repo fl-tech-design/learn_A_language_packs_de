@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_like/audio_ihr_mochtet_f.mp3",
         "audio/de/verbs/de_audio_to_like/audio_sie_mochten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_like/ex_ich_mochte_schokolade_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_du_mochtest_eis_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_er_mochte_pizza_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_wir_mochten_den_film_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_ihr_mochtet_das_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_sie_mochten_die_musik_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_like/ex_ich_mochte_schokolade_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_du_mochtest_eis_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_er_mochte_pizza_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_wir_mochten_den_film_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_ihr_mochtet_das_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_sie_mochten_die_musik_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_like/audio_ihr_moegt_f.mp3",
         "audio/de/verbs/de_audio_to_like/audio_sie_moegen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_like/ex_ich_mag_schokolade_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_du_magst_eis_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_er_mag_pizza_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_wir_moegen_den_film_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_ihr_moegt_das_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_sie_moegen_die_musik_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_like/ex_ich_mag_schokolade_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_du_magst_eis_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_er_mag_pizza_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_wir_moegen_den_film_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_ihr_moegt_das_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_sie_moegen_die_musik_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_like/audio_ihr_werdet_moegen_f.mp3",
         "audio/de/verbs/de_audio_to_like/audio_sie_werden_moegen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_like/ex_ich_werde_schokolade_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_du_wirst_eis_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_er_wird_pizza_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_wir_werden_den_film_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_ihr_werdet_das_buch_moegen_m.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_sie_werden_die_musik_moegen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_like/ex_ich_werde_schokolade_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_du_wirst_eis_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_er_wird_pizza_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_wir_werden_den_film_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_ihr_werdet_das_buch_moegen_f.mp3",
+        "audio/de/verbs/de_audio_to_like/ex_sie_werden_die_musik_moegen_f.mp3"
+      ]
+    }
   }
 }

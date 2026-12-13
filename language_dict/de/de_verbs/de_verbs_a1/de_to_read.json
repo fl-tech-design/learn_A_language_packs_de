@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_read/audio_ihr_last_f.mp3",
         "audio/de/verbs/de_audio_to_read/audio_sie_lasen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_read/ex_ich_las_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_du_lasest_eine_zeitschrift_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_er_las_eine_zeitung_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_wir_lasen_eine_geschichte_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_ihr_last_ein_gedicht_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_sie_lasen_einen_brief_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_read/ex_ich_las_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_du_lasest_eine_zeitschrift_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_er_las_eine_zeitung_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_wir_lasen_eine_geschichte_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_ihr_last_ein_gedicht_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_sie_lasen_einen_brief_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_read/audio_ihr_lest_f.mp3",
         "audio/de/verbs/de_audio_to_read/audio_sie_lesen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_read/ex_ich_lese_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_du_liest_eine_zeitschrift_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_er_liest_eine_zeitung_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_wir_lesen_eine_geschichte_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_ihr_lest_ein_gedicht_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_sie_lesen_einen_brief_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_read/ex_ich_lese_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_du_liest_eine_zeitschrift_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_er_liest_eine_zeitung_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_wir_lesen_eine_geschichte_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_ihr_lest_ein_gedicht_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_sie_lesen_einen_brief_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_read/audio_ihr_werdet_lesen_f.mp3",
         "audio/de/verbs/de_audio_to_read/audio_sie_werden_lesen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_read/ex_ich_werde_ein_buch_lesen_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_du_wirst_eine_zeitschrift_lesen_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_er_wird_eine_zeitung_lesen_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_wir_werden_eine_geschichte_lesen_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_ihr_werdet_ein_gedicht_lesen_m.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_sie_werden_einen_brief_lesen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_read/ex_ich_werde_ein_buch_lesen_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_du_wirst_eine_zeitschrift_lesen_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_er_wird_eine_zeitung_lesen_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_wir_werden_eine_geschichte_lesen_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_ihr_werdet_ein_gedicht_lesen_f.mp3",
+        "audio/de/verbs/de_audio_to_read/ex_sie_werden_einen_brief_lesen_f.mp3"
+      ]
+    }
   }
 }

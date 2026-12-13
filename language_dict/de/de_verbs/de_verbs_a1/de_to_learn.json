@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_learn/audio_ihr_lerntet_f.mp3",
         "audio/de/verbs/de_audio_to_learn/audio_sie_lernten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_learn/ex_ich_lernte_deutsch_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_du_lerntest_schnell_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_er_lernte_englisch_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_wir_lernten_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_ihr_lerntet_viel_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_sie_lernten_spanisch_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_learn/ex_ich_lernte_deutsch_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_du_lerntest_schnell_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_er_lernte_englisch_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_wir_lernten_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_ihr_lerntet_viel_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_sie_lernten_spanisch_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_learn/audio_ihr_lernt_f.mp3",
         "audio/de/verbs/de_audio_to_learn/audio_sie_lernen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_learn/ex_ich_lerne_deutsch_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_du_lernst_schnell_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_er_lernt_englisch_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_wir_lernen_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_ihr_lernt_viel_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_sie_lernen_spanisch_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_learn/ex_ich_lerne_deutsch_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_du_lernst_schnell_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_er_lernt_englisch_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_wir_lernen_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_ihr_lernt_viel_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_sie_lernen_spanisch_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_learn/audio_ihr_werdet_lernen_f.mp3",
         "audio/de/verbs/de_audio_to_learn/audio_sie_werden_lernen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_learn/ex_ich_werde_deutsch_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_du_wirst_schnell_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_er_wird_englisch_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_wir_werden_zusammen_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_ihr_werdet_viel_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_sie_werden_spanisch_lernen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_learn/ex_ich_werde_deutsch_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_du_wirst_schnell_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_er_wird_englisch_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_wir_werden_zusammen_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_ihr_werdet_viel_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_learn/ex_sie_werden_spanisch_lernen_f.mp3"
+      ]
+    }
   }
 }

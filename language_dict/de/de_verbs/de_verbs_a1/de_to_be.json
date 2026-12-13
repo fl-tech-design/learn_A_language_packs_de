@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_be/audio_ihr_wart_f.mp3",
         "audio/de/verbs/de_audio_to_be/audio_sie_waren_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_be/ex_ich_war_im_park_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_du_warst_muede_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_er_war_gluecklich_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_wir_waren_zu_hause_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_ihr_wart_spaet_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_sie_waren_freundlich_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_be/ex_ich_war_im_park_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_du_warst_muede_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_er_war_gluecklich_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_wir_waren_zu_hause_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_ihr_wart_spaet_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_sie_waren_freundlich_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_be/audio_ihr_seid_f.mp3",
         "audio/de/verbs/de_audio_to_be/audio_sie_sind_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_be/ex_ich_bin_muede_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_du_bist_freundlich_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_er_ist_gluecklich_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_wir_sind_zu_hause_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_ihr_seid_spaet_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_sie_sind_freundlich_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_be/ex_ich_bin_muede_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_du_bist_freundlich_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_er_ist_gluecklich_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_wir_sind_zu_hause_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_ihr_seid_spaet_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_sie_sind_freundlich_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_be/audio_ihr_werdet_sein_f.mp3",
         "audio/de/verbs/de_audio_to_be/audio_sie_werden_sein_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_be/ex_ich_werde_da_sein_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_du_wirst_gluecklich_sein_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_er_wird_hier_sein_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_wir_werden_da_sein_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_ihr_werdet_spaet_sein_m.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_sie_werden_bereit_sein_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_be/ex_ich_werde_da_sein_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_du_wirst_gluecklich_sein_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_er_wird_hier_sein_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_wir_werden_da_sein_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_ihr_werdet_spaet_sein_f.mp3",
+        "audio/de/verbs/de_audio_to_be/ex_sie_werden_bereit_sein_f.mp3"
+      ]
+    }
   }
 }

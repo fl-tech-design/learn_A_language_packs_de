@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_need/audio_ihr_brauchtet_f.mp3",
         "audio/de/verbs/de_audio_to_need/audio_sie_brauchten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_need/ex_ich_brauchte_hilfe_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_du_brauchtest_zeit_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_er_brauchte_geld_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_wir_brauchten_unterstuetzung_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_ihr_brauchtet_ratschlaege_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_sie_brauchten_ruhe_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_need/ex_ich_brauchte_hilfe_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_du_brauchtest_zeit_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_er_brauchte_geld_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_wir_brauchten_unterstuetzung_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_ihr_brauchtet_ratschlaege_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_sie_brauchten_ruhe_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_need/audio_ihr_braucht_f.mp3",
         "audio/de/verbs/de_audio_to_need/audio_sie_brauchen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_need/ex_ich_brauche_hilfe_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_du_brauchst_zeit_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_er_braucht_geld_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_wir_brauchen_unterstuetzung_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_ihr_braucht_ratschlaege_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_sie_brauchen_ruhe_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_need/ex_ich_brauche_hilfe_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_du_brauchst_zeit_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_er_braucht_geld_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_wir_brauchen_unterstuetzung_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_ihr_braucht_ratschlaege_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_sie_brauchen_ruhe_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_need/audio_ihr_werdet_brauchen_f.mp3",
         "audio/de/verbs/de_audio_to_need/audio_sie_werden_brauchen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_need/ex_ich_werde_hilfe_brauchen_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_du_wirst_zeit_brauchen_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_er_wird_geld_brauchen_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_wir_werden_unterstuetzung_brauchen_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_ihr_werdet_ratschlaege_brauchen_m.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_sie_werden_ruhe_brauchen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_need/ex_ich_werde_hilfe_brauchen_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_du_wirst_zeit_brauchen_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_er_wird_geld_brauchen_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_wir_werden_unterstuetzung_brauchen_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_ihr_werdet_ratschlaege_brauchen_f.mp3",
+        "audio/de/verbs/de_audio_to_need/ex_sie_werden_ruhe_brauchen_f.mp3"
+      ]
+    }
   }
 }

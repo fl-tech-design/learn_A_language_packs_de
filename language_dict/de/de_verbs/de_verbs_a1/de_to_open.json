@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_open/audio_ihr_oeffnetet_f.mp3",
         "audio/de/verbs/de_audio_to_open/audio_sie_oeffneten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_open/ex_ich_oeffnete_die_tuer_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_du_oeffnetest_das_fenster_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_er_oeffnete_die_kiste_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_wir_oeffneten_das_paket_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_ihr_oeffnetet_die_tueren_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_sie_oeffneten_die_fenster_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_open/ex_ich_oeffnete_die_tuer_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_du_oeffnetest_das_fenster_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_er_oeffnete_die_kiste_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_wir_oeffneten_das_paket_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_ihr_oeffnetet_die_tueren_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_sie_oeffneten_die_fenster_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_open/audio_ihr_oeffnet_f.mp3",
         "audio/de/verbs/de_audio_to_open/audio_sie_oeffnen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_open/ex_ich_oeffne_die_tuer_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_du_oeffnest_das_fenster_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_er_oeffnet_die_kiste_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_wir_oeffnen_das_paket_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_ihr_oeffnet_die_tueren_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_sie_oeffnen_die_fenster_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_open/ex_ich_oeffne_die_tuer_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_du_oeffnest_das_fenster_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_er_oeffnet_die_kiste_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_wir_oeffnen_das_paket_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_ihr_oeffnet_die_tueren_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_sie_oeffnen_die_fenster_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_open/audio_ihr_werdet_oeffnen_f.mp3",
         "audio/de/verbs/de_audio_to_open/audio_sie_werden_oeffnen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_open/ex_ich_werde_die_tuer_oeffnen_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_du_wirst_das_fenster_oeffnen_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_er_wird_die_kiste_oeffnen_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_wir_werden_das_paket_oeffnen_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_ihr_werdet_die_tueren_oeffnen_m.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_sie_werden_die_fenster_oeffnen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_open/ex_ich_werde_die_tuer_oeffnen_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_du_wirst_das_fenster_oeffnen_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_er_wird_die_kiste_oeffnen_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_wir_werden_das_paket_oeffnen_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_ihr_werdet_die_tueren_oeffnen_f.mp3",
+        "audio/de/verbs/de_audio_to_open/ex_sie_werden_die_fenster_oeffnen_f.mp3"
+      ]
+    }
   }
 }

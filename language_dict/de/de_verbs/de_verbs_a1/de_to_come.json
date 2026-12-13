@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_come/audio_ihr_kamt_f.mp3",
         "audio/de/verbs/de_audio_to_come/audio_sie_kamen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_come/ex_ich_kam_nach_hause_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_du_kamst_spaet_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_er_kam_zur_party_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_wir_kamen_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_ihr_kamt_frueh_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_sie_kamen_zum_meeting_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_come/ex_ich_kam_nach_hause_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_du_kamst_spaet_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_er_kam_zur_party_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_wir_kamen_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_ihr_kamt_frueh_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_sie_kamen_zum_meeting_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_come/audio_ihr_kommt_f.mp3",
         "audio/de/verbs/de_audio_to_come/audio_sie_kommen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_come/ex_ich_komme_nach_hause_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_du_kommst_spaet_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_er_kommt_zur_party_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_wir_kommen_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_ihr_kommt_frueh_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_sie_kommen_zum_meeting_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_come/ex_ich_komme_nach_hause_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_du_kommst_spaet_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_er_kommt_zur_party_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_wir_kommen_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_ihr_kommt_frueh_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_sie_kommen_zum_meeting_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_come/audio_ihr_werdet_kommen_f.mp3",
         "audio/de/verbs/de_audio_to_come/audio_sie_werden_kommen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_come/ex_ich_werde_nach_hause_kommen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_du_wirst_spaet_kommen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_er_wird_zur_party_kommen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_wir_werden_zusammen_kommen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_ihr_werdet_frueh_kommen_m.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_sie_werden_zum_meeting_kommen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_come/ex_ich_werde_nach_hause_kommen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_du_wirst_spaet_kommen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_er_wird_zur_party_kommen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_wir_werden_zusammen_kommen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_ihr_werdet_frueh_kommen_f.mp3",
+        "audio/de/verbs/de_audio_to_come/ex_sie_werden_zum_meeting_kommen_f.mp3"
+      ]
+    }
   }
 }

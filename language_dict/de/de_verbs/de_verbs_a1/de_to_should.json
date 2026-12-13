@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_should/audio_ihr_solltet_f.mp3",
         "audio/de/verbs/de_audio_to_should/audio_sie_sollten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_should/ex_ich_sollte_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_du_solltest_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_er_sollte_zuhoeren_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_wir_sollten_warten_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_ihr_solltet_fragen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_sie_sollten_bleiben_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_should/ex_ich_sollte_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_du_solltest_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_er_sollte_zuhoeren_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_wir_sollten_warten_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_ihr_solltet_fragen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_sie_sollten_bleiben_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_should/audio_ihr_sollt_f.mp3",
         "audio/de/verbs/de_audio_to_should/audio_sie_sollen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_should/ex_ich_soll_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_du_sollst_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_er_soll_zuhoeren_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_wir_sollen_warten_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_ihr_sollt_fragen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_sie_sollen_bleiben_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_should/ex_ich_soll_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_du_sollst_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_er_soll_zuhoeren_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_wir_sollen_warten_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_ihr_sollt_fragen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_sie_sollen_bleiben_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_should/audio_ihr_werdet_sollen_f.mp3",
         "audio/de/verbs/de_audio_to_should/audio_sie_werden_sollen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_should/ex_ich_werde_lernen_sollen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_du_wirst_helfen_sollen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_er_wird_zuhoeren_sollen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_wir_werden_warten_sollen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_ihr_werdet_fragen_sollen_m.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_sie_werden_bleiben_sollen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_should/ex_ich_werde_lernen_sollen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_du_wirst_helfen_sollen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_er_wird_zuhoeren_sollen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_wir_werden_warten_sollen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_ihr_werdet_fragen_sollen_f.mp3",
+        "audio/de/verbs/de_audio_to_should/ex_sie_werden_bleiben_sollen_f.mp3"
+      ]
+    }
   }
 }

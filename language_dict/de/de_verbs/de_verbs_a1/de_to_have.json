@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_have/audio_ihr_hattet_f.mp3",
         "audio/de/verbs/de_audio_to_have/audio_sie_hatten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_have/ex_ich_hatte_einen_hund_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_du_hattest_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_er_hatte_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_wir_hatten_zeit_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_ihr_hattet_spass_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_sie_hatten_ein_haus_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_have/ex_ich_hatte_einen_hund_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_du_hattest_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_er_hatte_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_wir_hatten_zeit_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_ihr_hattet_spass_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_sie_hatten_ein_haus_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_have/audio_ihr_habt_f.mp3",
         "audio/de/verbs/de_audio_to_have/audio_sie_haben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_have/ex_ich_habe_eine_katze_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_du_hast_einen_stift_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_er_hat_ein_fahrrad_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_wir_haben_zeit_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_ihr_habt_spass_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_sie_haben_ein_haus_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_have/ex_ich_habe_eine_katze_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_du_hast_einen_stift_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_er_hat_ein_fahrrad_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_wir_haben_zeit_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_ihr_habt_spass_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_sie_haben_ein_haus_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_have/audio_ihr_werdet_haben_f.mp3",
         "audio/de/verbs/de_audio_to_have/audio_sie_werden_haben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_have/ex_ich_werde_ein_auto_haben_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_du_wirst_zeit_haben_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_er_wird_ein_fahrrad_haben_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_wir_werden_spass_haben_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_ihr_werdet_ein_haus_haben_m.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_sie_werden_zeit_haben_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_have/ex_ich_werde_ein_auto_haben_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_du_wirst_zeit_haben_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_er_wird_ein_fahrrad_haben_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_wir_werden_spass_haben_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_ihr_werdet_ein_haus_haben_f.mp3",
+        "audio/de/verbs/de_audio_to_have/ex_sie_werden_zeit_haben_f.mp3"
+      ]
+    }
   }
 }

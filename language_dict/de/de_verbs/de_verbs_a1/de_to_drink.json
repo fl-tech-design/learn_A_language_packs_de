@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_drink/audio_ihr_trankt_f.mp3",
         "audio/de/verbs/de_audio_to_drink/audio_sie_tranken_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_drink/ex_ich_trank_wasser_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_du_trankst_kaffee_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_er_trank_tee_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_wir_tranken_bier_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_ihr_trankt_wein_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_sie_tranken_saft_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_drink/ex_ich_trank_wasser_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_du_trankst_kaffee_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_er_trank_tee_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_wir_tranken_bier_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_ihr_trankt_wein_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_sie_tranken_saft_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_drink/audio_ihr_trinkt_f.mp3",
         "audio/de/verbs/de_audio_to_drink/audio_sie_trinken_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_drink/ex_ich_trinke_wasser_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_du_trinkst_kaffee_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_er_trinkt_tee_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_wir_trinken_bier_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_ihr_trinkt_wein_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_sie_trinken_saft_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_drink/ex_ich_trinke_wasser_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_du_trinkst_kaffee_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_er_trinkt_tee_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_wir_trinken_bier_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_ihr_trinkt_wein_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_sie_trinken_saft_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_drink/audio_ihr_werdet_trinken_f.mp3",
         "audio/de/verbs/de_audio_to_drink/audio_sie_werden_trinken_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_drink/ex_ich_werde_wasser_trinken_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_du_wirst_kaffee_trinken_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_er_wird_tee_trinken_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_wir_werden_bier_trinken_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_ihr_werdet_wein_trinken_m.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_sie_werden_saft_trinken_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_drink/ex_ich_werde_wasser_trinken_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_du_wirst_kaffee_trinken_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_er_wird_tee_trinken_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_wir_werden_bier_trinken_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_ihr_werdet_wein_trinken_f.mp3",
+        "audio/de/verbs/de_audio_to_drink/ex_sie_werden_saft_trinken_f.mp3"
+      ]
+    }
   }
 }

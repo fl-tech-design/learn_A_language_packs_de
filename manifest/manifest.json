@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "version": "1.6.0",
+  "version": "1.6.1",
   "packs": [
     {
       "id": "de_a1",
       "lang": "de",
       "level": "a1",
-      "version": "1.6.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/a1-v1.6.0/pack_de_a1.zip",
-      "size_bytes": 120643303,
-      "sha256": "ca1d5d26c96d17d96080b3da09f610a62940ec9edd87c786d5d9249f2aa767fa",
-      "min_app_version": "1.26.0",
+      "version": "1.6.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/a1-v1.6.1/pack_de_a1.zip",
+      "size_bytes": 120650128,
+      "sha256": "49a531749c23fae0ec4508dff152a6f7831bb388b9d01dcf9103d419a4ea1f6b",
+      "min_app_version": "1.27.0",
       "contents": [
         "language_dict",
         "audio",
@@ -21,11 +21,11 @@
       "id": "de_a2",
       "lang": "de",
       "level": "a2",
-      "version": "1.6.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/a2-v1.6.0/pack_de_a2.zip",
+      "version": "1.6.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/a2-v1.6.1/pack_de_a2.zip",
       "size_bytes": 4583,
-      "sha256": "7bf820163d036ae283c07f09e3f746bf918e70b6fa087b67e33112ad4caa41cd",
-      "min_app_version": "1.26.0",
+      "sha256": "57e03a4d09343d0730f119484a2b37d2e9791e51891182c91f9050afb42eb1e3",
+      "min_app_version": "1.27.0",
       "contents": [
         "grammar"
       ]
@@ -34,11 +34,11 @@
       "id": "de_b1",
       "lang": "de",
       "level": "b1",
-      "version": "1.6.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/b1-v1.6.0/pack_de_b1.zip",
+      "version": "1.6.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/b1-v1.6.1/pack_de_b1.zip",
       "size_bytes": 5778,
-      "sha256": "fd6d6f1e3ae092fd45020e5444f5300f82f717bb13fafcd44bc72dd46074fd6b",
-      "min_app_version": "1.26.0",
+      "sha256": "1ece4db49e64704d7c79234a6b2ae71e655824f4db59ca9beb4bc62fd4602974",
+      "min_app_version": "1.27.0",
       "contents": [
         "grammar"
       ]
@@ -47,11 +47,11 @@
       "id": "de_b2",
       "lang": "de",
       "level": "b2",
-      "version": "1.6.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/b2-v1.6.0/pack_de_b2.zip",
+      "version": "1.6.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/b2-v1.6.1/pack_de_b2.zip",
       "size_bytes": 3237,
-      "sha256": "96b5c5dd87552db4019cc8f7758152a99a1f6528c9d68aff994355bd691db0d4",
-      "min_app_version": "1.26.0",
+      "sha256": "af081b765ea679aa6a250dc8dfb938ac8121806d1b1d752f3dd12948d3f6ef2e",
+      "min_app_version": "1.27.0",
       "contents": [
         "grammar"
       ]
@@ -60,11 +60,11 @@
       "id": "de_c1",
       "lang": "de",
       "level": "c1",
-      "version": "1.6.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/c1-v1.6.0/pack_de_c1.zip",
-      "size_bytes": 3188,
-      "sha256": "fa12b85f5f407ead8dd247f5ef4ac593040f5f0c7369ddfc6ce544a66f334e6c",
-      "min_app_version": "1.26.0",
+      "version": "1.6.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/c1-v1.6.1/pack_de_c1.zip",
+      "size_bytes": 3187,
+      "sha256": "680122c316a600cb6be1632c31900485b466fb1ccb932688b6d2cf3c26cfd042",
+      "min_app_version": "1.27.0",
       "contents": [
         "grammar"
       ]
@@ -73,11 +73,11 @@
       "id": "de_c2",
       "lang": "de",
       "level": "c2",
-      "version": "1.6.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/c2-v1.6.0/pack_de_c2.zip",
+      "version": "1.6.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/c2-v1.6.1/pack_de_c2.zip",
       "size_bytes": 3115,
-      "sha256": "f835659194f40e8e884ea9af898cc503120b753abefc1fe8e4c90a8eb0391785",
-      "min_app_version": "1.26.0",
+      "sha256": "2f170cdb9fdac526314256238f8428e558af69747dd86330ce03df951294e1bd",
+      "min_app_version": "1.27.0",
       "contents": [
         "grammar"
       ]

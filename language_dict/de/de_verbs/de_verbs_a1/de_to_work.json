@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_work/audio_ihr_arbeitetet_f.mp3",
         "audio/de/verbs/de_audio_to_work/audio_sie_arbeiteten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_work/ex_ich_arbeitete_in_einem_buero_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_du_arbeitetest_hart_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_er_arbeitete_in_einer_fabrik_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_wir_arbeiteten_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_ihr_arbeitetet_spaet_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_sie_arbeiteten_an_einem_projekt_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_work/ex_ich_arbeitete_in_einem_buero_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_du_arbeitetest_hart_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_er_arbeitete_in_einer_fabrik_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_wir_arbeiteten_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_ihr_arbeitetet_spaet_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_sie_arbeiteten_an_einem_projekt_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_work/audio_ihr_arbeitet_f.mp3",
         "audio/de/verbs/de_audio_to_work/audio_sie_arbeiten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_work/ex_ich_arbeite_in_einem_buero_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_du_arbeitest_hart_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_er_arbeitet_in_einer_fabrik_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_wir_arbeiten_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_ihr_arbeitet_spaet_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_sie_arbeiten_an_einem_projekt_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_work/ex_ich_arbeite_in_einem_buero_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_du_arbeitest_hart_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_er_arbeitet_in_einer_fabrik_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_wir_arbeiten_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_ihr_arbeitet_spaet_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_sie_arbeiten_an_einem_projekt_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_work/audio_ihr_werdet_arbeiten_f.mp3",
         "audio/de/verbs/de_audio_to_work/audio_sie_werden_arbeiten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_work/ex_ich_werde_in_einem_buero_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_du_wirst_hart_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_er_wird_in_einer_fabrik_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_wir_werden_zusammen_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_ihr_werdet_spaet_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_sie_werden_an_einem_projekt_arbeiten_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_work/ex_ich_werde_in_einem_buero_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_du_wirst_hart_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_er_wird_in_einer_fabrik_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_wir_werden_zusammen_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_ihr_werdet_spaet_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_work/ex_sie_werden_an_einem_projekt_arbeiten_f.mp3"
+      ]
+    }
   }
 }

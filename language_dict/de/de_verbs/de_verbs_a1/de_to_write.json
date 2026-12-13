@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_write/audio_ihr_schriebt_f.mp3",
         "audio/de/verbs/de_audio_to_write/audio_sie_schrieben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_write/ex_ich_schrieb_einen_brief_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_du_schriebst_eine_geschichte_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_er_schrieb_ein_gedicht_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_wir_schrieben_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_ihr_schriebt_eine_notiz_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_sie_schrieben_einen_bericht_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_write/ex_ich_schrieb_einen_brief_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_du_schriebst_eine_geschichte_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_er_schrieb_ein_gedicht_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_wir_schrieben_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_ihr_schriebt_eine_notiz_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_sie_schrieben_einen_bericht_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_write/audio_ihr_schreibt_f.mp3",
         "audio/de/verbs/de_audio_to_write/audio_sie_schreiben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_write/ex_ich_schreibe_einen_brief_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_du_schreibst_eine_geschichte_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_er_schreibt_ein_gedicht_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_wir_schreiben_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_ihr_schreibt_eine_notiz_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_sie_schreiben_einen_bericht_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_write/ex_ich_schreibe_einen_brief_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_du_schreibst_eine_geschichte_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_er_schreibt_ein_gedicht_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_wir_schreiben_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_ihr_schreibt_eine_notiz_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_sie_schreiben_einen_bericht_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_write/audio_ihr_werdet_schreiben_f.mp3",
         "audio/de/verbs/de_audio_to_write/audio_sie_werden_schreiben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_write/ex_ich_werde_einen_brief_schreiben_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_du_wirst_eine_geschichte_schreiben_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_er_wird_ein_gedicht_schreiben_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_wir_werden_ein_buch_schreiben_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_ihr_werdet_eine_notiz_schreiben_m.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_sie_werden_einen_bericht_schreiben_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_write/ex_ich_werde_einen_brief_schreiben_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_du_wirst_eine_geschichte_schreiben_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_er_wird_ein_gedicht_schreiben_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_wir_werden_ein_buch_schreiben_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_ihr_werdet_eine_notiz_schreiben_f.mp3",
+        "audio/de/verbs/de_audio_to_write/ex_sie_werden_einen_bericht_schreiben_f.mp3"
+      ]
+    }
   }
 }

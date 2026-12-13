@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_speak/audio_ihr_spracht_f.mp3",
         "audio/de/verbs/de_audio_to_speak/audio_sie_sprachen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_speak/ex_ich_sprach_deutsch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_du_sprachst_englisch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_er_sprach_franzoesisch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_wir_sprachen_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_ihr_spracht_spanisch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_sie_sprachen_italienisch_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_speak/ex_ich_sprach_deutsch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_du_sprachst_englisch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_er_sprach_franzoesisch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_wir_sprachen_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_ihr_spracht_spanisch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_sie_sprachen_italienisch_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_speak/audio_ihr_sprecht_f.mp3",
         "audio/de/verbs/de_audio_to_speak/audio_sie_sprechen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_speak/ex_ich_spreche_deutsch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_du_sprichst_englisch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_er_spricht_franzoesisch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_wir_sprechen_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_ihr_sprecht_spanisch_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_sie_sprechen_italienisch_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_speak/ex_ich_spreche_deutsch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_du_sprichst_englisch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_er_spricht_franzoesisch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_wir_sprechen_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_ihr_sprecht_spanisch_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_sie_sprechen_italienisch_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_speak/audio_ihr_werdet_sprechen_f.mp3",
         "audio/de/verbs/de_audio_to_speak/audio_sie_werden_sprechen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_speak/ex_ich_werde_deutsch_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_du_wirst_englisch_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_er_wird_franzoesisch_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_wir_werden_zusammen_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_ihr_werdet_spanisch_sprechen_m.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_sie_werden_italienisch_sprechen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_speak/ex_ich_werde_deutsch_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_du_wirst_englisch_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_er_wird_franzoesisch_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_wir_werden_zusammen_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_ihr_werdet_spanisch_sprechen_f.mp3",
+        "audio/de/verbs/de_audio_to_speak/ex_sie_werden_italienisch_sprechen_f.mp3"
+      ]
+    }
   }
 }

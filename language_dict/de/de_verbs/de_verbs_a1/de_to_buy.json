@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_buy/audio_ihr_kauftet_f.mp3",
         "audio/de/verbs/de_audio_to_buy/audio_sie_kauften_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_buy/ex_ich_kaufte_brot_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_du_kauftest_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_er_kaufte_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_wir_kauften_essen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_ihr_kauftet_kleidung_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_sie_kauften_ein_haus_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_buy/ex_ich_kaufte_brot_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_du_kauftest_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_er_kaufte_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_wir_kauften_essen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_ihr_kauftet_kleidung_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_sie_kauften_ein_haus_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_buy/audio_ihr_kauft_f.mp3",
         "audio/de/verbs/de_audio_to_buy/audio_sie_kaufen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_buy/ex_ich_kaufe_brot_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_du_kaufst_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_er_kauft_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_wir_kaufen_essen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_ihr_kauft_kleidung_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_sie_kaufen_ein_haus_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_buy/ex_ich_kaufe_brot_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_du_kaufst_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_er_kauft_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_wir_kaufen_essen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_ihr_kauft_kleidung_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_sie_kaufen_ein_haus_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_buy/audio_ihr_werdet_kaufen_f.mp3",
         "audio/de/verbs/de_audio_to_buy/audio_sie_werden_kaufen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_buy/ex_ich_werde_brot_kaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_du_wirst_ein_buch_kaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_er_wird_ein_auto_kaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_wir_werden_essen_kaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_ihr_werdet_kleidung_kaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_sie_werden_ein_haus_kaufen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_buy/ex_ich_werde_brot_kaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_du_wirst_ein_buch_kaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_er_wird_ein_auto_kaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_wir_werden_essen_kaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_ihr_werdet_kleidung_kaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_buy/ex_sie_werden_ein_haus_kaufen_f.mp3"
+      ]
+    }
   }
 }

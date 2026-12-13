@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_make/audio_ihr_machtet_f.mp3",
         "audio/de/verbs/de_audio_to_make/audio_sie_machten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_make/ex_ich_machte_einen_kuchen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_du_machtest_kaffee_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_er_machte_abendessen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_wir_machten_einen_plan_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_ihr_machtet_einen_fehler_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_sie_machten_einen_film_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_make/ex_ich_machte_einen_kuchen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_du_machtest_kaffee_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_er_machte_abendessen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_wir_machten_einen_plan_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_ihr_machtet_einen_fehler_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_sie_machten_einen_film_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_make/audio_ihr_macht_f.mp3",
         "audio/de/verbs/de_audio_to_make/audio_sie_machen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_make/ex_ich_mache_kaffee_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_du_machst_abendessen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_er_macht_einen_plan_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_wir_machen_einen_film_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_ihr_macht_einen_fehler_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_sie_machen_kaffee_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_make/ex_ich_mache_kaffee_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_du_machst_abendessen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_er_macht_einen_plan_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_wir_machen_einen_film_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_ihr_macht_einen_fehler_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_sie_machen_kaffee_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_make/audio_ihr_werdet_machen_f.mp3",
         "audio/de/verbs/de_audio_to_make/audio_sie_werden_machen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_make/ex_ich_werde_einen_kuchen_machen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_du_wirst_kaffee_machen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_er_wird_abendessen_machen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_wir_werden_einen_plan_machen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_ihr_werdet_einen_fehler_machen_m.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_sie_werden_einen_film_machen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_make/ex_ich_werde_einen_kuchen_machen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_du_wirst_kaffee_machen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_er_wird_abendessen_machen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_wir_werden_einen_plan_machen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_ihr_werdet_einen_fehler_machen_f.mp3",
+        "audio/de/verbs/de_audio_to_make/ex_sie_werden_einen_film_machen_f.mp3"
+      ]
+    }
   }
 }

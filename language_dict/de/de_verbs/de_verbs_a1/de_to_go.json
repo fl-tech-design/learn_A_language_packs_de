@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_go/audio_ihr_gingt_f.mp3",
         "audio/de/verbs/de_audio_to_go/audio_sie_gingen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_go/ex_ich_ging_in_den_park_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_du_gingst_nach_hause_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_er_ging_zur_schule_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_wir_gingen_einkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_ihr_gingt_ins_kino_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_sie_gingen_zur_party_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_go/ex_ich_ging_in_den_park_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_du_gingst_nach_hause_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_er_ging_zur_schule_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_wir_gingen_einkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_ihr_gingt_ins_kino_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_sie_gingen_zur_party_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_go/audio_ihr_geht_f.mp3",
         "audio/de/verbs/de_audio_to_go/audio_sie_gehen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_go/ex_ich_gehe_zur_schule_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_du_gehst_nach_hause_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_er_geht_zur_arbeit_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_wir_gehen_einkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_ihr_geht_ins_kino_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_sie_gehen_zur_party_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_go/ex_ich_gehe_zur_schule_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_du_gehst_nach_hause_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_er_geht_zur_arbeit_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_wir_gehen_einkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_ihr_geht_ins_kino_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_sie_gehen_zur_party_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_go/audio_ihr_werdet_gehen_f.mp3",
         "audio/de/verbs/de_audio_to_go/audio_sie_werden_gehen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_go/ex_ich_werde_zur_schule_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_du_wirst_nach_hause_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_er_wird_zur_arbeit_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_wir_werden_einkaufen_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_ihr_werdet_ins_kino_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_sie_werden_zur_party_gehen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_go/ex_ich_werde_zur_schule_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_du_wirst_nach_hause_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_er_wird_zur_arbeit_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_wir_werden_einkaufen_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_ihr_werdet_ins_kino_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_go/ex_sie_werden_zur_party_gehen_f.mp3"
+      ]
+    }
   }
 }

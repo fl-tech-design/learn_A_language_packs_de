@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_close/audio_ihr_schlosst_f.mp3",
         "audio/de/verbs/de_audio_to_close/audio_sie_schlossen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_close/ex_ich_schloss_die_tuer_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_du_schlossest_das_fenster_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_er_schloss_die_kiste_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_wir_schlossen_das_paket_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_ihr_schlosst_die_tueren_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_sie_schlossen_die_fenster_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_close/ex_ich_schloss_die_tuer_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_du_schlossest_das_fenster_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_er_schloss_die_kiste_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_wir_schlossen_das_paket_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_ihr_schlosst_die_tueren_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_sie_schlossen_die_fenster_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_close/audio_ihr_schliesst_f.mp3",
         "audio/de/verbs/de_audio_to_close/audio_sie_schliessen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_close/ex_ich_schliesse_die_tuer_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_du_schliesst_das_fenster_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_er_schliesst_die_kiste_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_wir_schliessen_das_paket_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_ihr_schliesst_die_tueren_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_sie_schliessen_die_fenster_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_close/ex_ich_schliesse_die_tuer_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_du_schliesst_das_fenster_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_er_schliesst_die_kiste_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_wir_schliessen_das_paket_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_ihr_schliesst_die_tueren_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_sie_schliessen_die_fenster_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_close/audio_ihr_werdet_schliessen_f.mp3",
         "audio/de/verbs/de_audio_to_close/audio_sie_werden_schliessen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_close/ex_ich_werde_die_tuer_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_du_wirst_das_fenster_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_er_wird_die_kiste_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_wir_werden_das_paket_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_ihr_werdet_die_tueren_schliessen_m.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_sie_werden_die_fenster_schliessen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_close/ex_ich_werde_die_tuer_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_du_wirst_das_fenster_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_er_wird_die_kiste_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_wir_werden_das_paket_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_ihr_werdet_die_tueren_schliessen_f.mp3",
+        "audio/de/verbs/de_audio_to_close/ex_sie_werden_die_fenster_schliessen_f.mp3"
+      ]
+    }
   }
 }

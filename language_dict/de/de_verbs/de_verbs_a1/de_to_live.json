@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_live/audio_ihr_wohntet_f.mp3",
         "audio/de/verbs/de_audio_to_live/audio_sie_wohnten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_live/ex_ich_wohnte_in_berlin_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_du_wohntest_in_einem_haus_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_er_wohnte_in_einer_wohnung_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_wir_wohnten_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_ihr_wohntet_in_der_stadt_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_sie_wohnten_in_einem_dorf_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_live/ex_ich_wohnte_in_berlin_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_du_wohntest_in_einem_haus_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_er_wohnte_in_einer_wohnung_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_wir_wohnten_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_ihr_wohntet_in_der_stadt_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_sie_wohnten_in_einem_dorf_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_live/audio_ihr_wohnt_f.mp3",
         "audio/de/verbs/de_audio_to_live/audio_sie_wohnen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_live/ex_ich_wohne_in_berlin_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_du_wohnst_in_einem_haus_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_er_wohnt_in_einer_wohnung_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_wir_wohnen_zusammen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_ihr_wohnt_in_der_stadt_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_sie_wohnen_in_einem_dorf_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_live/ex_ich_wohne_in_berlin_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_du_wohnst_in_einem_haus_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_er_wohnt_in_einer_wohnung_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_wir_wohnen_zusammen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_ihr_wohnt_in_der_stadt_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_sie_wohnen_in_einem_dorf_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_live/audio_ihr_werdet_wohnen_f.mp3",
         "audio/de/verbs/de_audio_to_live/audio_sie_werden_wohnen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_live/ex_ich_werde_in_berlin_wohnen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_du_wirst_in_einem_haus_wohnen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_er_wird_in_einer_wohnung_wohnen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_wir_werden_zusammen_wohnen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_ihr_werdet_in_der_stadt_wohnen_m.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_sie_werden_in_einem_dorf_wohnen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_live/ex_ich_werde_in_berlin_wohnen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_du_wirst_in_einem_haus_wohnen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_er_wird_in_einer_wohnung_wohnen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_wir_werden_zusammen_wohnen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_ihr_werdet_in_der_stadt_wohnen_f.mp3",
+        "audio/de/verbs/de_audio_to_live/ex_sie_werden_in_einem_dorf_wohnen_f.mp3"
+      ]
+    }
   }
 }

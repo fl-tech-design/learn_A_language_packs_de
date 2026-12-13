@@ -1,0 +1,3443 @@
+{
+    "pack": "lesetexte_de_a1",
+    "language": "de",
+    "level": "A1",
+    "type": "reading_texts",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "alltag_tagesablauf",
+            "title": "Alltag & Tagesablauf",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_01_01",
+                    "text": "Anna steht jeden Tag um sechs Uhr auf. Zuerst duscht sie und dann frühstückt sie mit ihrer Familie. Um halb acht fährt sie mit dem Bus zur Arbeit. Die Fahrt dauert zwanzig Minuten.",
+                    "questions": [
+                        {
+                            "q": "Wann steht Anna auf?",
+                            "options": [
+                                "Um sechs Uhr",
+                                "Um sieben Uhr",
+                                "Um halb acht"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie fährt Anna zur Arbeit?",
+                            "options": [
+                                "Mit dem Auto",
+                                "Mit dem Bus",
+                                "Mit dem Fahrrad"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Trennbare Verben: aufstehen → sie steht ... auf. Zeitangaben: 'um sechs Uhr', 'halb acht' = 7:30. 'Zuerst ... und dann ...'. 'Die Fahrt dauert ...' – feste Wendung mit 'dauern'."
+                },
+                {
+                    "id": "reading_01_02",
+                    "text": "Mein Arbeitstag beginnt um neun Uhr. Ich arbeite am Computer und habe viele Meetings. Mittags esse ich mit meinen Kollegen in der Kantine. Nach der Arbeit gehe ich oft noch einkaufen.",
+                    "questions": [
+                        {
+                            "q": "Wann beginnt der Arbeitstag?",
+                            "options": [
+                                "Um acht Uhr",
+                                "Um neun Uhr",
+                                "Um zehn Uhr"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo isst die Person mittags?",
+                            "options": [
+                                "Zu Hause",
+                                "Im Restaurant",
+                                "In der Kantine"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Was macht die Person nach der Arbeit oft?",
+                            "options": [
+                                "Sport",
+                                "Einkaufen",
+                                "Schlafen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Possessivartikel im Dativ: 'mit meinen Kollegen'. 'am Computer arbeiten' – feste Präposition. 'Mittags' vs. 'nach der Arbeit' – Zeitangabe als Adverb vs. Präpositionalphrase. 'oft' = Häufigkeitsadverb."
+                },
+                {
+                    "id": "reading_01_03",
+                    "text": "Am Abend kocht Paul meistens selbst. Er mag einfache Gerichte wie Nudeln oder Reis mit Gemüse. Nach dem Essen sieht er noch eine Serie oder liest ein Buch. Um elf Uhr geht er ins Bett.",
+                    "questions": [
+                        {
+                            "q": "Was kocht Paul am Abend?",
+                            "options": [
+                                "Immer im Restaurant",
+                                "Meistens selbst",
+                                "Nie"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht Paul nach dem Essen?",
+                            "options": [
+                                "Er arbeitet weiter",
+                                "Er sieht eine Serie oder liest",
+                                "Er geht sofort schlafen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Konnektor 'wie' für Beispiele. 'nach dem Essen' – 'nach' + Dativ. 'ins Bett gehen' – Richtung (Akkusativ). 'meistens', 'noch', 'oft' = Adverbien im Mittelfeld."
+                },
+                {
+                    "id": "reading_01_04",
+                    "text": "Am Samstag schläft Lisa länger. Sie frühstückt in Ruhe und trinkt dabei Kaffee. Danach räumt sie die Wohnung auf und wäscht Wäsche. Am Nachmittag trifft sie eine Freundin im Café.",
+                    "questions": [
+                        {
+                            "q": "Was macht Lisa am Samstag zuerst?",
+                            "options": [
+                                "Sie arbeitet",
+                                "Sie schläft länger",
+                                "Sie kocht"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wen trifft Lisa am Nachmittag?",
+                            "options": [
+                                "Ihren Chef",
+                                "Eine Freundin",
+                                "Ihre Mutter"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo trifft sie die Freundin?",
+                            "options": [
+                                "Im Park",
+                                "Im Kino",
+                                "Im Café"
+                            ],
+                            "answer": 2
+                        }
+                    ],
+                    "notes": "Trennbares Verb: aufräumen → sie räumt ... auf. 'in Ruhe frühstücken'. 'dabei'. 'Danach' / 'Am Nachmittag' – Sequenzmarker. 'eine Freundin treffen' – Akkusativobjekt."
+                },
+                {
+                    "id": "reading_01_05",
+                    "text": "Tom hat einen langen Arbeitstag. Er steht früh auf und kommt spät nach Hause. Trotzdem kocht er noch etwas Kleines. Danach entspannt er sich auf dem Sofa.",
+                    "questions": [
+                        {
+                            "q": "Wann kommt Tom nach Hause?",
+                            "options": [
+                                "Früh",
+                                "Mittags",
+                                "Spät"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Was macht Tom trotzdem noch?",
+                            "options": [
+                                "Er kocht etwas",
+                                "Er geht joggen",
+                                "Er ruft Freunde an"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Konnektor 'trotzdem'. 'sich entspannen' – reflexiv. 'auf dem Sofa' – 'auf' + Dativ (Ort). 'etwas Kleines' – nominalisiertes Adjektiv nach 'etwas'."
+                },
+                {
+                    "id": "reading_01_06",
+                    "text": "Morgens trinkt Maria immer Tee statt Kaffee. Sie ist dann wacher und kann besser arbeiten. Vor der Arbeit macht sie zehn Minuten Yoga. Das hilft ihr sehr.",
+                    "questions": [
+                        {
+                            "q": "Was trinkt Maria morgens?",
+                            "options": [
+                                "Kaffee",
+                                "Tee",
+                                "Saft"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie vor der Arbeit?",
+                            "options": [
+                                "Yoga",
+                                "Sport im Verein",
+                                "Einkaufen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie hilft ihr das?",
+                            "options": [
+                                "Sie ist wacher",
+                                "Sie ist müder",
+                                "Sie ist krank"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'statt' = anstelle von. Komparativ: 'wacher', 'besser'. 'Das hilft ihr' – Dativobjekt bei 'helfen'. 'vor der Arbeit' – 'vor' + Dativ (Zeit)."
+                },
+                {
+                    "id": "reading_01_07",
+                    "text": "Familie Weber isst meistens zusammen zu Abend. Die Kinder decken den Tisch und der Vater kocht. Beim Essen erzählen alle von ihrem Tag. Danach räumen die Kinder das Geschirr weg.",
+                    "questions": [
+                        {
+                            "q": "Wer kocht das Abendessen?",
+                            "options": [
+                                "Die Mutter",
+                                "Der Vater",
+                                "Die Kinder"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Kinder beim Essen?",
+                            "options": [
+                                "Sie schlafen",
+                                "Sie erzählen vom Tag",
+                                "Sie telefonieren"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Kinder danach?",
+                            "options": [
+                                "Sie räumen das Geschirr weg",
+                                "Sie gehen einkaufen",
+                                "Sie machen Hausaufgaben"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Trennbare Verben: wegräumen → sie räumen ... weg; 'den Tisch decken'. 'zu Abend essen'. 'beim Essen' = bei + dem Dativ. 'von ihrem Tag erzählen' – 'von' + Dativ."
+                },
+                {
+                    "id": "reading_01_08",
+                    "text": "Jonas fährt jeden Morgen mit dem Fahrrad zur Uni. Die Fahrt dauert nur fünfzehn Minuten. Im Hörsaal sitzt er meistens vorne. Nach den Vorlesungen trifft er Freunde in der Mensa.",
+                    "questions": [
+                        {
+                            "q": "Wie fährt Jonas zur Uni?",
+                            "options": [
+                                "Mit dem Bus",
+                                "Mit dem Fahrrad",
+                                "Zu Fuß"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo sitzt Jonas im Hörsaal?",
+                            "options": [
+                                "Hinten",
+                                "In der Mitte",
+                                "Vorne"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Wo trifft er Freunde?",
+                            "options": [
+                                "In der Bibliothek",
+                                "In der Mensa",
+                                "Im Park"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'zur Uni fahren' – 'zu' + Dativ. 'nach den Vorlesungen' – 'nach' + Dativ. Positionsangaben: 'vorne', 'hinten', 'in der Mitte'. 'meistens'."
+                },
+                {
+                    "id": "reading_01_09",
+                    "text": "Am Sonntag macht die Familie oft einen Ausflug. Sie fahren in die Berge oder an einen See. Die Kinder spielen draußen und die Eltern lesen. Am Abend sind alle müde, aber glücklich.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Familie am Sonntag?",
+                            "options": [
+                                "Sie bleibt zu Hause",
+                                "Sie macht einen Ausflug",
+                                "Sie arbeitet"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Eltern beim Ausflug?",
+                            "options": [
+                                "Sie lesen",
+                                "Sie spielen Fußball",
+                                "Sie kochen"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Wechselpräpositionen: 'in die Berge' (Akk., Richtung), 'an einen See' (Akk.). 'draußen'. 'aber' – Gegensatz. 'müde, aber glücklich' – Adjektive nach 'sein' ohne Endung."
+                },
+                {
+                    "id": "reading_01_10",
+                    "text": "Sabine arbeitet im Homeoffice. Sie beginnt um acht Uhr und macht um zwölf eine Pause. In der Pause isst sie einen Salat und geht kurz spazieren. Am Nachmittag hat sie noch zwei Videocalls.",
+                    "questions": [
+                        {
+                            "q": "Wo arbeitet Sabine?",
+                            "options": [
+                                "Im Büro",
+                                "Im Homeoffice",
+                                "Im Café"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht Sabine in der Pause?",
+                            "options": [
+                                "Sie schläft",
+                                "Sie isst und geht spazieren",
+                                "Sie kocht für die Familie"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was hat Sabine am Nachmittag?",
+                            "options": [
+                                "Zwei Videocalls",
+                                "Ein Meeting im Büro",
+                                "Frei"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'eine Pause machen' – feste Wendung. 'spazieren gehen'. 'einen Salat essen' – Akk. mask. 'Videocall' – Maskulinum."
+                }
+            ]
+        },
+        {
+            "id": "familie_freunde",
+            "title": "Familie & Freunde",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_02_01",
+                    "text": "Meine Familie ist nicht groß. Ich habe einen Bruder und eine Schwester. Meine Eltern wohnen in Hamburg und meine Großmutter wohnt bei uns. Wir sehen uns oft am Wochenende.",
+                    "questions": [
+                        {
+                            "q": "Wie viele Geschwister hat die Person?",
+                            "options": [
+                                "Einen Bruder",
+                                "Einen Bruder und eine Schwester",
+                                "Zwei Schwestern"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo wohnen die Eltern?",
+                            "options": [
+                                "In Berlin",
+                                "In Hamburg",
+                                "Bei der Großmutter"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann sieht die Familie sich oft?",
+                            "options": [
+                                "Am Wochenende",
+                                "Jeden Tag",
+                                "Nur im Sommer"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Possessivartikel: 'meine Eltern' (Pl.), 'meine Großmutter' (fem.). Akkusativ: 'einen Bruder'. 'bei uns' – 'bei' + Dativ (Person). 'sich sehen' – reflexiv."
+                },
+                {
+                    "id": "reading_02_02",
+                    "text": "Am Samstag besucht Lena ihre Eltern. Ihre Mutter kocht ihr Lieblingsessen und ihr Vater zeigt ihr den neuen Garten. Am Abend sitzen alle zusammen und erzählen Geschichten.",
+                    "questions": [
+                        {
+                            "q": "Wen besucht Lena am Samstag?",
+                            "options": [
+                                "Ihre Freunde",
+                                "Ihre Eltern",
+                                "Ihren Bruder"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was zeigt ihr der Vater?",
+                            "options": [
+                                "Den neuen Garten",
+                                "Das neue Auto",
+                                "Die Fotos"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was macht die Familie am Abend?",
+                            "options": [
+                                "Sie geht ins Kino",
+                                "Sie sitzt zusammen und erzählt",
+                                "Sie arbeitet"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Possessivartikel: 'ihre Eltern' (Akk.), 'ihr Lieblingsessen' (Akk. neutr.). Doppelte Objekte: 'zeigt ihr den Garten' – Dativ vor Akkusativ."
+                },
+                {
+                    "id": "reading_02_03",
+                    "text": "Mein bester Freund heißt Karim. Wir kennen uns seit der Schule. Er wohnt jetzt in einer anderen Stadt, aber wir telefonieren jede Woche. Im Sommer besuche ich ihn.",
+                    "questions": [
+                        {
+                            "q": "Woher kennen sich die beiden?",
+                            "options": [
+                                "Aus dem Sportverein",
+                                "Seit der Schule",
+                                "Aus dem Urlaub"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie oft telefonieren sie?",
+                            "options": [
+                                "Jeden Tag",
+                                "Jede Woche",
+                                "Jeden Monat"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann besucht die Person ihren Freund?",
+                            "options": [
+                                "Im Winter",
+                                "Im Frühling",
+                                "Im Sommer"
+                            ],
+                            "answer": 2
+                        }
+                    ],
+                    "notes": "'seit' + Dativ (Dauer). 'sich kennen' – reflexiv. 'jede Woche' – Akk. der Zeit. 'ihn' – Personalpronomen Akk. mask."
+                },
+                {
+                    "id": "reading_02_04",
+                    "text": "Oma Hilde ist schon 82 Jahre alt. Sie hat drei Kinder und sechs Enkelkinder. Jeden Sonntag kommen alle zum Kaffee. Oma backt dann ihren berühmten Apfelkuchen.",
+                    "questions": [
+                        {
+                            "q": "Wie alt ist Oma Hilde?",
+                            "options": [
+                                "72",
+                                "82",
+                                "92"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie viele Enkelkinder hat sie?",
+                            "options": [
+                                "Drei",
+                                "Sechs",
+                                "Acht"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht Oma Hilde am Sonntag?",
+                            "options": [
+                                "Sie backt Apfelkuchen",
+                                "Sie geht spazieren",
+                                "Sie schläft"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'82 Jahre alt sein'. 'zum Kaffee kommen' – 'zu' + Dativ. Possessiv Akk. mask.: 'ihren berühmten Apfelkuchen'."
+                },
+                {
+                    "id": "reading_02_05",
+                    "text": "Ich habe viele Freunde in meinem Deutschkurs. Wir lernen zusammen und machen manchmal Ausflüge. Letztes Wochenende waren wir im Museum. Danach haben wir in einem Café gesessen und viel gelacht.",
+                    "questions": [
+                        {
+                            "q": "Wo hat die Person viele Freunde?",
+                            "options": [
+                                "Im Büro",
+                                "Im Deutschkurs",
+                                "Im Verein"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo waren sie letztes Wochenende?",
+                            "options": [
+                                "Im Kino",
+                                "Im Museum",
+                                "Im Park"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was haben sie im Café gemacht?",
+                            "options": [
+                                "Gelernt",
+                                "Gelacht",
+                                "Geschlafen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Perfekt: 'waren', 'haben gesessen', 'haben gelacht'. 'in meinem Deutschkurs' – 'in' + Dativ. 'letztes Wochenende' – Akk. der Zeit. 'manchmal'."
+                },
+                {
+                    "id": "reading_02_06",
+                    "text": "Familie Özdemir hat eine große Wohnung. Die Großeltern, die Eltern und die zwei Kinder wohnen zusammen. Alle helfen im Haushalt mit. Am Abend kocht die Großmutter und die Kinder decken den Tisch.",
+                    "questions": [
+                        {
+                            "q": "Wer wohnt zusammen in der Wohnung?",
+                            "options": [
+                                "Nur die Eltern",
+                                "Großeltern, Eltern und Kinder",
+                                "Nur die Kinder"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wer kocht am Abend?",
+                            "options": [
+                                "Der Vater",
+                                "Die Großmutter",
+                                "Die Kinder"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Kinder?",
+                            "options": [
+                                "Sie decken den Tisch",
+                                "Sie gehen einkaufen",
+                                "Sie schlafen"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Trennbares Verb: 'mithelfen'. 'im Haushalt mithelfen'. 'zusammen wohnen'. 'den Tisch decken' – Akk. mask."
+                },
+                {
+                    "id": "reading_02_07",
+                    "text": "Ich habe eine gute Freundin, sie heißt Sofia. Wir kennen uns schon zehn Jahre. Sie ist sehr lustig und immer hilfsbereit. Wenn ich Probleme habe, ruft sie mich oft an.",
+                    "questions": [
+                        {
+                            "q": "Wie lange kennen sich die beiden?",
+                            "options": [
+                                "Zwei Jahre",
+                                "Zehn Jahre",
+                                "Zwanzig Jahre"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie ist Sofia?",
+                            "options": [
+                                "Lustig und hilfsbereit",
+                                "Ruhig und schüchtern",
+                                "Müde und krank"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was macht Sofia, wenn es Probleme gibt?",
+                            "options": [
+                                "Sie ruft an",
+                                "Sie schreibt Briefe",
+                                "Sie schweigt"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Nebensatz mit 'wenn' (Verb am Ende). Trennbar: 'anrufen' → 'ruft ... an'. 'schon zehn Jahre'. Adjektive nach 'sein'."
+                },
+                {
+                    "id": "reading_02_08",
+                    "text": "Max hat nächste Woche Geburtstag. Er wird 30 Jahre alt. Seine Freunde planen eine Überraschungsparty. Sie kaufen einen Kuchen und schmücken die Wohnung heimlich.",
+                    "questions": [
+                        {
+                            "q": "Wie alt wird Max?",
+                            "options": [
+                                "20",
+                                "25",
+                                "30"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Was planen seine Freunde?",
+                            "options": [
+                                "Eine Reise",
+                                "Eine Überraschungsparty",
+                                "Ein Konzert"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was kaufen sie?",
+                            "options": [
+                                "Blumen",
+                                "Einen Kuchen",
+                                "Ein Buch"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'Geburtstag haben'. 'nächste Woche' – Akk. der Zeit. Präsens für nahe Zukunft: 'er wird 30'. 'heimlich'. 'die Wohnung schmücken'."
+                },
+                {
+                    "id": "reading_02_09",
+                    "text": "Meine Schwester und ich sind Zwillinge, aber wir sind sehr verschieden. Sie mag Sport und Musik, ich lese lieber Bücher. Trotzdem machen wir viel zusammen. Am Wochenende kochen wir oft gemeinsam.",
+                    "questions": [
+                        {
+                            "q": "Wie sind die Schwestern?",
+                            "options": [
+                                "Gleich",
+                                "Sehr verschieden",
+                                "Immer zusammen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht die Schwester gern?",
+                            "options": [
+                                "Sport und Musik",
+                                "Nur lesen",
+                                "Nur kochen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was machen sie am Wochenende oft?",
+                            "options": [
+                                "Sie kochen gemeinsam",
+                                "Sie gehen ins Kino",
+                                "Sie streiten"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'lieber' – Komparativ von 'gern'. 'aber' + 'trotzdem'. 'verschieden'. 'gemeinsam' / 'zusammen'."
+                },
+                {
+                    "id": "reading_02_10",
+                    "text": "Ali hat viele Verwandte in der Türkei. Seine Cousine kommt im Sommer zu Besuch. Sie bleibt drei Wochen. Dann fahren sie zusammen an die Küste.",
+                    "questions": [
+                        {
+                            "q": "Wo hat Ali viele Verwandte?",
+                            "options": [
+                                "In Deutschland",
+                                "In der Türkei",
+                                "In Spanien"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wer kommt im Sommer?",
+                            "options": [
+                                "Seine Cousine",
+                                "Sein Bruder",
+                                "Seine Oma"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie lange bleibt sie?",
+                            "options": [
+                                "Drei Tage",
+                                "Drei Wochen",
+                                "Drei Monate"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Possessiv: 'seine Cousine', 'seine Verwandten'. 'zu Besuch kommen'. 'drei Wochen bleiben' – Akk. der Dauer. 'an die Küste' – Richtung (Akk.)."
+                }
+            ]
+        },
+        {
+            "id": "wohnen_zuhause",
+            "title": "Wohnen & Zuhause",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_03_01",
+                    "text": "Ich wohne in einer kleinen Wohnung im dritten Stock. Sie hat zwei Zimmer, eine Küche und ein Bad. Der Balkon ist klein, aber sehr schön. Von dort sehe ich den Park.",
+                    "questions": [
+                        {
+                            "q": "In welchem Stock wohnt die Person?",
+                            "options": [
+                                "Im ersten",
+                                "Im zweiten",
+                                "Im dritten"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Wie viele Zimmer hat die Wohnung?",
+                            "options": [
+                                "Ein Zimmer",
+                                "Zwei Zimmer",
+                                "Drei Zimmer"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was sieht die Person vom Balkon?",
+                            "options": [
+                                "Den Park",
+                                "Die Schule",
+                                "Das Meer"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'im dritten Stock' – Ordinalzahl + Dativ. 'von dort'. 'den Park sehen' – Akk. mask."
+                },
+                {
+                    "id": "reading_03_02",
+                    "text": "Familie Klein sucht eine neue Wohnung. Die alte Wohnung ist zu klein für vier Personen. Sie brauchen mindestens drei Zimmer und einen Garten. Die Miete darf nicht zu hoch sein.",
+                    "questions": [
+                        {
+                            "q": "Warum sucht die Familie eine neue Wohnung?",
+                            "options": [
+                                "Die alte ist zu teuer",
+                                "Die alte ist zu klein",
+                                "Die alte ist zu weit weg"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie viele Zimmer brauchen sie?",
+                            "options": [
+                                "Zwei",
+                                "Drei",
+                                "Vier"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was darf nicht zu hoch sein?",
+                            "options": [
+                                "Die Miete",
+                                "Der Balkon",
+                                "Die Küche"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'suchen' + Akk. 'zu klein für vier Personen'. 'mindestens'. 'dürfen' + Negation: 'darf nicht ... sein'."
+                },
+                {
+                    "id": "reading_03_03",
+                    "text": "Am Samstag ist Umzug. Alle Freunde helfen mit. Sie tragen Kisten und Möbel die Treppe hinauf. Am Abend bestellen sie Pizza und sind sehr müde.",
+                    "questions": [
+                        {
+                            "q": "Wann ist der Umzug?",
+                            "options": [
+                                "Am Freitag",
+                                "Am Samstag",
+                                "Am Sonntag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was tragen die Freunde?",
+                            "options": [
+                                "Kisten und Möbel",
+                                "Nur Kisten",
+                                "Nur Bücher"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was machen sie am Abend?",
+                            "options": [
+                                "Sie kochen",
+                                "Sie bestellen Pizza",
+                                "Sie gehen ins Kino"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'mithelfen' – trennbar. 'die Treppe hinauf' – Richtung. 'bestellen' + Akk. 'müde sein'."
+                },
+                {
+                    "id": "reading_03_04",
+                    "text": "Mein Nachbar ist sehr freundlich. Er wohnt seit zwanzig Jahren im Haus. Immer wenn ich im Urlaub bin, gießt er meine Blumen. Dafür lade ich ihn manchmal zum Essen ein.",
+                    "questions": [
+                        {
+                            "q": "Wie ist der Nachbar?",
+                            "options": [
+                                "Unfreundlich",
+                                "Freundlich",
+                                "Laut"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht er, wenn die Person im Urlaub ist?",
+                            "options": [
+                                "Er gießt die Blumen",
+                                "Er kocht",
+                                "Er putzt die Wohnung"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was macht die Person dafür?",
+                            "options": [
+                                "Sie lädt ihn zum Essen ein",
+                                "Sie schreibt ihm Briefe",
+                                "Sie bezahlt ihn"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'Immer wenn ...'. 'seit zwanzig Jahren'. Trennbares Verb: 'einladen'. 'dafür' – Gegenleistung."
+                },
+                {
+                    "id": "reading_03_05",
+                    "text": "Das Wohnzimmer ist hell und gemütlich. Es gibt ein großes Sofa, einen Tisch und viele Pflanzen. An der Wand hängt ein Bild von meiner Familie. Am Fenster steht eine kleine Lampe.",
+                    "questions": [
+                        {
+                            "q": "Wie ist das Wohnzimmer?",
+                            "options": [
+                                "Dunkel und kalt",
+                                "Hell und gemütlich",
+                                "Laut und leer"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was hängt an der Wand?",
+                            "options": [
+                                "Ein Bild",
+                                "Ein Regal",
+                                "Ein Teppich"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wo steht die Lampe?",
+                            "options": [
+                                "Am Fenster",
+                                "Auf dem Boden",
+                                "Im Flur"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'Es gibt' + Akk. 'an der Wand' – 'an' + Dativ. 'hängen' – Zustand mit Dativ. Adjektivdeklination: 'ein großes Sofa', 'eine kleine Lampe'."
+                },
+                {
+                    "id": "reading_03_06",
+                    "text": "Ich habe endlich mein eigenes Zimmer. Es ist nicht groß, aber ich habe viele Sachen darin. Mein Bett steht an der Wand und mein Schreibtisch am Fenster. Ich mag es sehr.",
+                    "questions": [
+                        {
+                            "q": "Wie ist das Zimmer?",
+                            "options": [
+                                "Groß",
+                                "Nicht groß",
+                                "Sehr groß"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo steht das Bett?",
+                            "options": [
+                                "Am Fenster",
+                                "An der Wand",
+                                "In der Mitte"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie findet die Person das Zimmer?",
+                            "options": [
+                                "Sie mag es sehr",
+                                "Sie hasst es",
+                                "Sie findet es zu klein"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'mein eigenes Zimmer' – Adjektiv nach Possessiv (Akk. neutr.). 'darin'. Wechselpräpositionen mit Dativ: 'an der Wand', 'am Fenster'."
+                },
+                {
+                    "id": "reading_03_07",
+                    "text": "Die Wohnung liegt im Zentrum. Neben dem Haus ist eine Bäckerei und gegenüber ist eine Apotheke. Die Bushaltestelle ist nur zwei Minuten entfernt. Das ist sehr praktisch.",
+                    "questions": [
+                        {
+                            "q": "Wo liegt die Wohnung?",
+                            "options": [
+                                "Am Stadtrand",
+                                "Im Zentrum",
+                                "Im Dorf"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was ist gegenüber?",
+                            "options": [
+                                "Eine Apotheke",
+                                "Eine Schule",
+                                "Ein Park"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie weit ist die Bushaltestelle?",
+                            "options": [
+                                "Zwei Minuten",
+                                "Zehn Minuten",
+                                "Eine Stunde"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'neben' + Dativ, 'gegenüber' + Dativ (nachgestellt). 'im Zentrum'. 'entfernt sein'. 'praktisch'."
+                },
+                {
+                    "id": "reading_03_08",
+                    "text": "Jeden Morgen putze ich die Küche. Danach mache ich das Bett und lüfte die Zimmer. Einmal pro Woche sauge ich Staub. Das dauert nur eine Stunde.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Person jeden Morgen zuerst?",
+                            "options": [
+                                "Sie putzt die Küche",
+                                "Sie macht das Bett",
+                                "Sie saugt Staub"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie oft saugt sie Staub?",
+                            "options": [
+                                "Jeden Tag",
+                                "Einmal pro Woche",
+                                "Nie"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange dauert die Hausarbeit?",
+                            "options": [
+                                "Eine Stunde",
+                                "Drei Stunden",
+                                "Den ganzen Tag"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'die Küche putzen', 'das Bett machen', 'die Zimmer lüften', 'Staub saugen'. 'einmal pro Woche'. 'dauern' + Akk."
+                },
+                {
+                    "id": "reading_03_09",
+                    "text": "Als Kind habe ich bei meinen Großeltern auf einem Bauernhof gewohnt. Es gab viele Tiere und einen großen Garten. Heute wohne ich in der Stadt, aber ich vermisse das Landleben manchmal.",
+                    "questions": [
+                        {
+                            "q": "Wo hat die Person als Kind gewohnt?",
+                            "options": [
+                                "In der Stadt",
+                                "Auf einem Bauernhof",
+                                "Im Ausland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was gab es auf dem Bauernhof?",
+                            "options": [
+                                "Viele Tiere",
+                                "Nur Felder",
+                                "Ein Museum"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was vermisst die Person heute?",
+                            "options": [
+                                "Das Landleben",
+                                "Die Schule",
+                                "Ihre Arbeit"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'Als Kind' + Präteritum/Perfekt. 'habe ... gewohnt'. 'Es gab' – Präteritum von 'es gibt'. 'vermissen' + Akk."
+                },
+                {
+                    "id": "reading_03_10",
+                    "text": "Wir wollen die Küche renovieren. Die Schränke sind alt und die Wände weiß. Zuerst streichen wir alles neu. Danach kaufen wir einen neuen Tisch. Die Arbeit dauert zwei Wochenenden.",
+                    "questions": [
+                        {
+                            "q": "Was wollen sie renovieren?",
+                            "options": [
+                                "Das Bad",
+                                "Die Küche",
+                                "Das Schlafzimmer"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen sie zuerst?",
+                            "options": [
+                                "Sie streichen alles neu",
+                                "Sie kaufen Möbel",
+                                "Sie putzen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie lange dauert die Arbeit?",
+                            "options": [
+                                "Zwei Tage",
+                                "Zwei Wochenenden",
+                                "Zwei Monate"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'wollen' + Infinitiv am Ende. 'streichen' – unregelmäßig. 'zuerst' / 'danach'. 'dauern' + Akk."
+                }
+            ]
+        },
+        {
+            "id": "essen_einkaufen",
+            "title": "Essen & Einkaufen",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_04_01",
+                    "text": "Jeden Samstag geht Familie Roth einkaufen. Sie kaufen Obst, Gemüse, Milch und Brot. Die Kinder dürfen einen Kuchen aussuchen. Am Ende bezahlen sie an der Kasse.",
+                    "questions": [
+                        {
+                            "q": "Wann geht die Familie einkaufen?",
+                            "options": [
+                                "Jeden Freitag",
+                                "Jeden Samstag",
+                                "Jeden Sonntag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was dürfen die Kinder aussuchen?",
+                            "options": [
+                                "Einen Kuchen",
+                                "Eis",
+                                "Saft"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wo bezahlen sie?",
+                            "options": [
+                                "An der Kasse",
+                                "Am Eingang",
+                                "Zu Hause"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Akk. ohne Artikel bei Stoffnamen. 'dürfen' + Infinitiv. 'an der Kasse' – 'an' + Dativ. 'am Ende'."
+                },
+                {
+                    "id": "reading_04_02",
+                    "text": "Auf dem Wochenmarkt gibt es frisches Gemüse und Obst. Die Preise sind oft besser als im Supermarkt. Ich kaufe dort auch Käse und Eier von einem Bauern. Alles schmeckt dann viel frischer.",
+                    "questions": [
+                        {
+                            "q": "Was gibt es auf dem Wochenmarkt?",
+                            "options": [
+                                "Frisches Gemüse und Obst",
+                                "Nur Blumen",
+                                "Nur Fleisch"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie sind die Preise?",
+                            "options": [
+                                "Schlechter als im Supermarkt",
+                                "Oft besser als im Supermarkt",
+                                "Genau gleich"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was kauft die Person noch?",
+                            "options": [
+                                "Käse und Eier",
+                                "Nudeln",
+                                "Reis"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'Es gibt' + Akk. Komparativ: 'besser als', 'frischer'. 'von einem Bauern' – 'von' + Dativ. 'schmecken'."
+                },
+                {
+                    "id": "reading_04_03",
+                    "text": "Ich koche gern, aber ich habe wenig Zeit. Deshalb mache ich oft einfache Gerichte mit Nudeln oder Reis. Gemüse schneide ich am Abend schon für den nächsten Tag. So geht alles schneller.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Person oft, weil sie wenig Zeit hat?",
+                            "options": [
+                                "Einfache Gerichte",
+                                "Nur Fertigessen",
+                                "Gar nichts"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wann schneidet sie das Gemüse?",
+                            "options": [
+                                "Am Morgen",
+                                "Am Abend",
+                                "Am Mittag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Warum macht sie das?",
+                            "options": [
+                                "Damit alles schneller geht",
+                                "Weil sie es mag",
+                                "Weil sie es muss"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'gern' im Mittelfeld. 'Deshalb' – Verb an Position 2. 'für den nächsten Tag'. 'So geht alles schneller'."
+                },
+                {
+                    "id": "reading_04_04",
+                    "text": "Gestern war ich mit meiner Freundin im Restaurant. Wir haben beide Pizza bestellt. Das Essen war lecker, aber der Service war langsam. Am Ende haben wir zusammen bezahlt.",
+                    "questions": [
+                        {
+                            "q": "Wo war die Person gestern?",
+                            "options": [
+                                "Im Kino",
+                                "Im Restaurant",
+                                "Im Café"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was haben sie bestellt?",
+                            "options": [
+                                "Pizza",
+                                "Nudeln",
+                                "Salat"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie war der Service?",
+                            "options": [
+                                "Schnell",
+                                "Langsam",
+                                "Freundlich"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Perfekt: 'haben bestellt', 'haben bezahlt', 'war'. 'im Restaurant'. 'beide'. 'zusammen bezahlen'."
+                },
+                {
+                    "id": "reading_04_05",
+                    "text": "Zum Frühstück esse ich meistens Müsli mit Joghurt und Obst. Dazu trinke ich Kaffee mit Milch. Mein Bruder mag lieber Brötchen mit Butter und Marmelade. Wir frühstücken selten zusammen.",
+                    "questions": [
+                        {
+                            "q": "Was isst die Person zum Frühstück?",
+                            "options": [
+                                "Brötchen",
+                                "Müsli mit Joghurt",
+                                "Eier"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was trinkt sie dazu?",
+                            "options": [
+                                "Tee",
+                                "Saft",
+                                "Kaffee mit Milch"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Was mag der Bruder lieber?",
+                            "options": [
+                                "Müsli",
+                                "Brötchen mit Butter und Marmelade",
+                                "Kaffee"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'zum Frühstück' – 'zu' + Dativ. 'lieber'. 'dazu'. 'selten'."
+                },
+                {
+                    "id": "reading_04_06",
+                    "text": "Meine Eltern essen kein Fleisch. Sie sind seit fünf Jahren Vegetarier. Deshalb gibt es bei uns oft Gemüsegerichte. Am Sonntag kocht mein Vater eine besondere Suppe mit vielen Kräutern.",
+                    "questions": [
+                        {
+                            "q": "Was essen die Eltern nicht?",
+                            "options": [
+                                "Fleisch",
+                                "Gemüse",
+                                "Suppe"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie lange sind sie schon Vegetarier?",
+                            "options": [
+                                "Ein Jahr",
+                                "Fünf Jahre",
+                                "Zehn Jahre"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was kocht der Vater am Sonntag?",
+                            "options": [
+                                "Eine Suppe",
+                                "Einen Braten",
+                                "Pasta"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Negation mit 'kein'. 'seit fünf Jahren'. 'Deshalb'. 'eine besondere Suppe'."
+                },
+                {
+                    "id": "reading_04_07",
+                    "text": "Für einen einfachen Salat braucht man nur ein paar Zutaten. Man nimmt Tomaten, Gurken und Zwiebeln. Dann fügt man etwas Öl und Salz hinzu. Zum Schluss mischt man alles gut und der Salat ist fertig.",
+                    "questions": [
+                        {
+                            "q": "Was braucht man für den Salat?",
+                            "options": [
+                                "Nur wenige Zutaten",
+                                "Viele Zutaten",
+                                "Nur Fleisch"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was fügt man hinzu?",
+                            "options": [
+                                "Zucker",
+                                "Öl und Salz",
+                                "Nur Wasser"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht man zum Schluss?",
+                            "options": [
+                                "Man kocht alles",
+                                "Man mischt alles gut",
+                                "Man backt alles"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Man-Sätze: 'man nimmt', 'man fügt ... hinzu', 'man mischt'. 'ein paar Zutaten'. 'Zum Schluss'."
+                },
+                {
+                    "id": "reading_04_08",
+                    "text": "Ich gehe oft in die Bäckerei um die Ecke. Dort kaufe ich frische Brötchen und manchmal ein Stück Kuchen. Der Verkäufer ist sehr freundlich und kennt meinen Namen. In der Metzgerei nebenan kaufe ich Wurst und Käse.",
+                    "questions": [
+                        {
+                            "q": "Wo kauft die Person Brötchen?",
+                            "options": [
+                                "In der Bäckerei",
+                                "Im Supermarkt",
+                                "In der Metzgerei"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was kauft sie noch in der Bäckerei?",
+                            "options": [
+                                "Wurst",
+                                "Manchmal ein Stück Kuchen",
+                                "Nur Brot"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo ist die Metzgerei?",
+                            "options": [
+                                "Neben der Bäckerei",
+                                "Im Zentrum",
+                                "Weit weg"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'um die Ecke'. 'In der Metzgerei' – 'in' + Dativ. 'nebenan'. 'kennen' + Akk."
+                },
+                {
+                    "id": "reading_04_09",
+                    "text": "Am Freitag bestellen wir oft Essen online. Die Lieferung dauert etwa dreißig Minuten. Wir mögen asiatisches Essen besonders gern. Meistens bestellen wir Nudeln mit Hühnchen oder Sushi.",
+                    "questions": [
+                        {
+                            "q": "Wann bestellt die Person online?",
+                            "options": [
+                                "Am Montag",
+                                "Am Freitag",
+                                "Am Sonntag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange dauert die Lieferung?",
+                            "options": [
+                                "Zehn Minuten",
+                                "Dreißig Minuten",
+                                "Eine Stunde"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was bestellen sie meistens?",
+                            "options": [
+                                "Pizza",
+                                "Nudeln mit Hühnchen oder Sushi",
+                                "Salat"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'etwa'. 'besonders gern'. 'mögen' + Akk. 'Meistens' – Position 1 + Verb."
+                },
+                {
+                    "id": "reading_04_10",
+                    "text": "Ich versuche, gesünder zu essen. Deshalb esse ich mehr Obst und Gemüse und weniger Süßigkeiten. Wasser trinke ich jetzt statt Cola. Nach zwei Wochen fühle ich mich schon besser.",
+                    "questions": [
+                        {
+                            "q": "Was versucht die Person zu machen?",
+                            "options": [
+                                "Mehr Sport",
+                                "Gesünder zu essen",
+                                "Mehr zu schlafen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was isst sie jetzt mehr?",
+                            "options": [
+                                "Süßigkeiten",
+                                "Obst und Gemüse",
+                                "Fleisch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was trinkt sie statt Cola?",
+                            "options": [
+                                "Saft",
+                                "Wasser",
+                                "Tee"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'gesünder', 'mehr', 'weniger'. 'versuchen, ... zu essen'. 'statt' + Akk. 'sich fühlen' + Adverb."
+                }
+            ]
+        },
+        {
+            "id": "arbeit_schule",
+            "title": "Arbeit & Schule",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_05_01",
+                    "text": "Lisa macht eine Ausbildung als Krankenschwester. Sie arbeitet im Krankenhaus und lernt dort jeden Tag viel. Die Ausbildung dauert drei Jahre. Danach möchte sie in einer Kinderklinik arbeiten.",
+                    "questions": [
+                        {
+                            "q": "Was macht Lisa?",
+                            "options": [
+                                "Ein Studium",
+                                "Eine Ausbildung",
+                                "Ein Praktikum"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo arbeitet sie?",
+                            "options": [
+                                "In einer Schule",
+                                "Im Krankenhaus",
+                                "Im Büro"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange dauert die Ausbildung?",
+                            "options": [
+                                "Ein Jahr",
+                                "Zwei Jahre",
+                                "Drei Jahre"
+                            ],
+                            "answer": 2
+                        }
+                    ],
+                    "notes": "'eine Ausbildung machen'. 'als Krankenschwester' – Berufsbezeichnung. 'möchten' + Infinitiv. 'dauern' + Akk."
+                },
+                {
+                    "id": "reading_05_02",
+                    "text": "Mein erster Arbeitstag war sehr aufregend. Ich habe alle Kollegen kennengelernt und mein Büro gezeigt bekommen. Am Mittag haben wir zusammen gegessen. Am Abend war ich sehr müde, aber glücklich.",
+                    "questions": [
+                        {
+                            "q": "Wie war der erste Arbeitstag?",
+                            "options": [
+                                "Langweilig",
+                                "Aufregend",
+                                "Schlecht"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was hat die Person am Mittag gemacht?",
+                            "options": [
+                                "Sie hat allein gegessen",
+                                "Sie hat mit Kollegen gegessen",
+                                "Sie hat gearbeitet"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie war die Person am Abend?",
+                            "options": [
+                                "Müde, aber glücklich",
+                                "Traurig",
+                                "Wütend"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Perfekt: 'habe kennengelernt', 'haben gegessen', 'war'. 'gezeigt bekommen' – Konstruktion mit 'bekommen'. 'aber'."
+                },
+                {
+                    "id": "reading_05_03",
+                    "text": "In der Schule hat Tom viele Fächer. Mathematik und Englisch mag er besonders gern, aber Physik findet er schwierig. Nach dem Unterricht macht er oft Hausaufgaben in der Bibliothek. Um vier Uhr geht er nach Hause.",
+                    "questions": [
+                        {
+                            "q": "Welche Fächer mag Tom besonders?",
+                            "options": [
+                                "Mathematik und Englisch",
+                                "Physik und Chemie",
+                                "Nur Englisch"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Welches Fach findet er schwierig?",
+                            "options": [
+                                "Mathematik",
+                                "Physik",
+                                "Englisch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo macht er Hausaufgaben?",
+                            "options": [
+                                "Zu Hause",
+                                "In der Bibliothek",
+                                "Im Park"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'finden' + Akk. + Adjektiv. 'besonders gern'. 'nach dem Unterricht'. 'um vier Uhr'."
+                },
+                {
+                    "id": "reading_05_04",
+                    "text": "Frau Meier ist Lehrerin an einer Grundschule. Sie unterrichtet Deutsch und Kunst. Ihre Schüler sind zwischen sechs und zehn Jahre alt. Sie sagt, die Arbeit mit Kindern macht ihr viel Spaß.",
+                    "questions": [
+                        {
+                            "q": "Was unterrichtet Frau Meier?",
+                            "options": [
+                                "Mathe und Sport",
+                                "Deutsch und Kunst",
+                                "Nur Deutsch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie alt sind ihre Schüler?",
+                            "options": [
+                                "Zwischen 6 und 10",
+                                "Zwischen 10 und 14",
+                                "Zwischen 14 und 18"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Macht ihr die Arbeit Spaß?",
+                            "options": [
+                                "Nein, gar nicht",
+                                "Ja, viel",
+                                "Manchmal"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'an einer Grundschule' – 'an' + Dativ. 'unterrichten' + Akk. 'zwischen ... und ...'. 'Spaß machen' + Dativ. Indirekte Rede: 'Sie sagt, ...'."
+                },
+                {
+                    "id": "reading_05_05",
+                    "text": "Ich mache ein Praktikum in einer Werbeagentur. Ich arbeite dreimal pro Woche von neun bis fünf. Meine Aufgaben sind Recherche und Design. Ich lerne sehr viel und die Kollegen sind nett.",
+                    "questions": [
+                        {
+                            "q": "Wo macht die Person ein Praktikum?",
+                            "options": [
+                                "In einer Bank",
+                                "In einer Werbeagentur",
+                                "In einer Schule"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie oft arbeitet sie?",
+                            "options": [
+                                "Jeden Tag",
+                                "Dreimal pro Woche",
+                                "Einmal pro Woche"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie sind die Kollegen?",
+                            "options": [
+                                "Unfreundlich",
+                                "Nett",
+                                "Streng"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'ein Praktikum machen'. 'von neun bis fünf'. 'dreimal pro Woche'. 'nett sein'."
+                },
+                {
+                    "id": "reading_05_06",
+                    "text": "Die Prüfung ist nächste Woche. Anna lernt jeden Tag drei Stunden. Sie liest ihre Notizen und macht Übungen am Computer. Vor der Prüfung schläft sie früh, damit sie fit ist.",
+                    "questions": [
+                        {
+                            "q": "Wann ist die Prüfung?",
+                            "options": [
+                                "Heute",
+                                "Nächste Woche",
+                                "Nächsten Monat"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange lernt Anna täglich?",
+                            "options": [
+                                "Eine Stunde",
+                                "Zwei Stunden",
+                                "Drei Stunden"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Was macht sie vor der Prüfung?",
+                            "options": [
+                                "Sie schläft früh",
+                                "Sie lernt die ganze Nacht",
+                                "Sie geht aus"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'nächste Woche'. 'jeden Tag'. Nebensatz mit 'damit'. 'früh schlafen'."
+                },
+                {
+                    "id": "reading_05_07",
+                    "text": "Mein Vater arbeitet seit zwanzig Jahren als Mechaniker. Er hat eine eigene Werkstatt. Morgens fängt er um sieben Uhr an und abends hört er gegen sechs auf. Die Arbeit ist manchmal anstrengend, aber er mag sie.",
+                    "questions": [
+                        {
+                            "q": "Was ist der Vater von Beruf?",
+                            "options": [
+                                "Lehrer",
+                                "Mechaniker",
+                                "Koch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann fängt er morgens an?",
+                            "options": [
+                                "Um sieben Uhr",
+                                "Um acht Uhr",
+                                "Um neun Uhr"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie findet er die Arbeit?",
+                            "options": [
+                                "Anstrengend, aber er mag sie",
+                                "Nur langweilig",
+                                "Zu leicht"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'seit zwanzig Jahren'. 'als Mechaniker'. Trennbares: 'anfangen' → 'fängt ... an', 'aufhören' → 'hört ... auf'. 'gegen sechs'. 'aber'."
+                },
+                {
+                    "id": "reading_05_08",
+                    "text": "Nach dem Abitur möchte Maria studieren. Sie interessiert sich für Biologie und Medizin. Ihre Eltern unterstützen sie dabei. Für das Studium muss sie sich online bewerben.",
+                    "questions": [
+                        {
+                            "q": "Was möchte Maria nach dem Abitur machen?",
+                            "options": [
+                                "Arbeiten",
+                                "Studieren",
+                                "Reisen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wofür interessiert sie sich?",
+                            "options": [
+                                "Biologie und Medizin",
+                                "Nur Sport",
+                                "Nur Kunst"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie muss sie sich bewerben?",
+                            "options": [
+                                "Per Brief",
+                                "Online",
+                                "Persönlich"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'nach dem Abitur'. 'sich interessieren für' + Akk. 'sich bewerben' – reflexiv. 'müssen' + Infinitiv. 'dabei'."
+                },
+                {
+                    "id": "reading_05_09",
+                    "text": "Der Kurs beginnt um neun Uhr. Der Lehrer erklärt zuerst die Grammatik und dann machen wir Übungen. In der Pause sprechen die Teilnehmer miteinander. Am Ende gibt es Hausaufgaben.",
+                    "questions": [
+                        {
+                            "q": "Wann beginnt der Kurs?",
+                            "options": [
+                                "Um acht Uhr",
+                                "Um neun Uhr",
+                                "Um zehn Uhr"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht der Lehrer zuerst?",
+                            "options": [
+                                "Er erklärt die Grammatik",
+                                "Er gibt Hausaufgaben",
+                                "Er prüft"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was machen die Teilnehmer in der Pause?",
+                            "options": [
+                                "Sie sprechen miteinander",
+                                "Sie schlafen",
+                                "Sie lesen"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'zuerst' / 'dann' / 'am Ende'. 'miteinander'. 'Es gibt Hausaufgaben'. 'In der Pause' – 'in' + Dativ."
+                },
+                {
+                    "id": "reading_05_10",
+                    "text": "Ich habe letzte Woche ein Bewerbungsgespräch gehabt. Ich war sehr nervös, aber das Gespräch lief gut. Der Chef hat viele Fragen gestellt. Zwei Tage später habe ich die Zusage bekommen.",
+                    "questions": [
+                        {
+                            "q": "Wann hatte die Person das Gespräch?",
+                            "options": [
+                                "Letzte Woche",
+                                "Letzten Monat",
+                                "Gestern"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie war das Gespräch?",
+                            "options": [
+                                "Es lief gut",
+                                "Es war schlecht",
+                                "Es war langweilig"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was hat die Person später bekommen?",
+                            "options": [
+                                "Eine E-Mail",
+                                "Die Zusage",
+                                "Eine Absage"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Perfekt: 'habe ... gehabt', 'hat gestellt', 'habe ... bekommen'. 'lief' – Präteritum von 'laufen'. 'Zusage/Absage'."
+                }
+            ]
+        },
+        {
+            "id": "freizeit_hobbys",
+            "title": "Freizeit & Hobbys",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_06_01",
+                    "text": "In meiner Freizeit spiele ich gern Fußball. Ich bin in einem Verein und wir trainieren zweimal pro Woche. Am Wochenende haben wir oft ein Spiel. Danach gehen wir zusammen etwas trinken.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Person gern in der Freizeit?",
+                            "options": [
+                                "Sie liest",
+                                "Sie spielt Fußball",
+                                "Sie kocht"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie oft trainiert sie?",
+                            "options": [
+                                "Einmal pro Woche",
+                                "Zweimal pro Woche",
+                                "Jeden Tag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen sie nach dem Spiel?",
+                            "options": [
+                                "Sie gehen etwas trinken",
+                                "Sie fahren nach Hause",
+                                "Sie trainieren weiter"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'in meiner Freizeit'. 'gern'. 'im Verein sein' – 'in' + Dativ. 'zweimal pro Woche'. 'etwas trinken gehen'."
+                },
+                {
+                    "id": "reading_06_02",
+                    "text": "Meine Schwester hört sehr gern Musik. Sie spielt auch Klavier seit zehn Jahren. Jeden Abend übt sie eine halbe Stunde. Manchmal spielt sie mit einer kleinen Band im Café.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Schwester gern?",
+                            "options": [
+                                "Sie hört Musik und spielt Klavier",
+                                "Sie liest",
+                                "Sie malt"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie lange spielt sie schon Klavier?",
+                            "options": [
+                                "Zwei Jahre",
+                                "Zehn Jahre",
+                                "Zwanzig Jahre"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo spielt sie manchmal mit einer Band?",
+                            "options": [
+                                "Im Park",
+                                "Im Café",
+                                "In der Schule"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'sehr gern'. 'seit zehn Jahren'. 'eine halbe Stunde üben'. 'mit einer Band'. 'manchmal'."
+                },
+                {
+                    "id": "reading_06_03",
+                    "text": "Am Wochenende gehe ich oft wandern. Ich fahre früh mit dem Zug in die Berge. Die Wege sind manchmal schwierig, aber die Aussicht ist wunderschön. Nach drei Stunden mache ich eine Pause und esse ein Brot.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Person am Wochenende oft?",
+                            "options": [
+                                "Sie geht wandern",
+                                "Sie bleibt zu Hause",
+                                "Sie geht schwimmen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie fährt sie in die Berge?",
+                            "options": [
+                                "Mit dem Auto",
+                                "Mit dem Zug",
+                                "Mit dem Fahrrad"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie nach drei Stunden?",
+                            "options": [
+                                "Sie fährt nach Hause",
+                                "Sie macht eine Pause und isst",
+                                "Sie klettert weiter"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'wandern gehen'. 'mit dem Zug'. 'in die Berge' – Akk. 'Nach drei Stunden' – 'nach' + Dativ."
+                },
+                {
+                    "id": "reading_06_04",
+                    "text": "Ich lese jeden Abend vor dem Schlafen. Ich mag Krimis und Romane. Mein Lieblingsbuch habe ich schon dreimal gelesen. In der Bibliothek leihe ich neue Bücher aus.",
+                    "questions": [
+                        {
+                            "q": "Wann liest die Person?",
+                            "options": [
+                                "Morgens",
+                                "Jeden Abend vor dem Schlafen",
+                                "Nur im Urlaub"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Welche Bücher mag sie?",
+                            "options": [
+                                "Nur Sachbücher",
+                                "Krimis und Romane",
+                                "Nur Comics"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo bekommt sie neue Bücher?",
+                            "options": [
+                                "Im Internet",
+                                "In der Bibliothek",
+                                "Im Supermarkt"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'vor dem Schlafen' – 'vor' + Dativ. 'schon dreimal'. 'ausleihen' – trennbar. Perfekt: 'habe ... gelesen'."
+                },
+                {
+                    "id": "reading_06_05",
+                    "text": "Am Samstag waren wir im Kino. Der Film war spannend und die Schauspieler waren sehr gut. Danach sind wir noch in ein Restaurant gegangen. Es war ein schöner Abend.",
+                    "questions": [
+                        {
+                            "q": "Wann waren sie im Kino?",
+                            "options": [
+                                "Am Freitag",
+                                "Am Samstag",
+                                "Am Sonntag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie war der Film?",
+                            "options": [
+                                "Langweilig",
+                                "Spannend",
+                                "Traurig"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wohin sind sie danach gegangen?",
+                            "options": [
+                                "Nach Hause",
+                                "In ein Restaurant",
+                                "In einen Park"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Perfekt mit 'sein': 'sind ... gegangen'. 'war'. Adjektive nach 'sein'. 'ein schöner Abend' – Nominativ mask."
+                },
+                {
+                    "id": "reading_06_06",
+                    "text": "Mein Hobby ist Fotografieren. Ich mache Fotos von Tieren und Landschaften. Am Wochenende fahre ich oft mit dem Fahrrad in die Natur. Zu Hause bearbeite ich dann die Bilder am Computer.",
+                    "questions": [
+                        {
+                            "q": "Was ist das Hobby der Person?",
+                            "options": [
+                                "Malen",
+                                "Fotografieren",
+                                "Musik"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was fotografiert sie gern?",
+                            "options": [
+                                "Menschen",
+                                "Tiere und Landschaften",
+                                "Nur Gebäude"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo bearbeitet sie die Bilder?",
+                            "options": [
+                                "Am Computer zu Hause",
+                                "Im Fotostudio",
+                                "In der Schule"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Nominalisierung: 'das Fotografieren'. 'Fotos von ... machen'. 'in die Natur' – Akk. 'bearbeiten' + Akk."
+                },
+                {
+                    "id": "reading_06_07",
+                    "text": "Ich schwimme sehr gern. Zweimal pro Woche gehe ich ins Schwimmbad. Dort schwimme ich eine Stunde und danach sitze ich in der Sauna. Das entspannt mich total.",
+                    "questions": [
+                        {
+                            "q": "Wie oft geht die Person ins Schwimmbad?",
+                            "options": [
+                                "Einmal pro Woche",
+                                "Zweimal pro Woche",
+                                "Jeden Tag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange schwimmt sie?",
+                            "options": [
+                                "Eine halbe Stunde",
+                                "Eine Stunde",
+                                "Zwei Stunden"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie danach?",
+                            "options": [
+                                "Sie geht sofort nach Hause",
+                                "Sie sitzt in der Sauna",
+                                "Sie läuft"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'ins Schwimmbad gehen' – Akk. 'eine Stunde schwimmen'. 'entspannen' + Akk. 'total'."
+                },
+                {
+                    "id": "reading_06_08",
+                    "text": "Am Sonntag haben wir einen Ausflug an den See gemacht. Wir sind früh losgefahren und haben ein Picknick vorbereitet. Die Kinder haben im Wasser gespielt. Am Abend waren alle sehr müde.",
+                    "questions": [
+                        {
+                            "q": "Wohin sind sie gefahren?",
+                            "options": [
+                                "An den See",
+                                "In die Berge",
+                                "In die Stadt"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was haben sie vorbereitet?",
+                            "options": [
+                                "Ein Picknick",
+                                "Ein Spiel",
+                                "Nur Getränke"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie waren alle am Abend?",
+                            "options": [
+                                "Wütend",
+                                "Sehr müde",
+                                "Nicht zu Hause"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'an den See' – Akk. Perfekt: 'sind losgefahren', 'haben vorbereitet', 'haben gespielt'. 'losfahren' – trennbar."
+                },
+                {
+                    "id": "reading_06_09",
+                    "text": "Ich interessiere mich für Kochkurse. Einmal im Monat mache ich einen Kurs mit Freunden. Wir lernen neue Rezepte aus verschiedenen Ländern. Danach essen wir natürlich alles zusammen.",
+                    "questions": [
+                        {
+                            "q": "Wofür interessiert sich die Person?",
+                            "options": [
+                                "Für Sport",
+                                "Für Kochkurse",
+                                "Für Musik"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie oft macht sie einen Kurs?",
+                            "options": [
+                                "Jede Woche",
+                                "Einmal im Monat",
+                                "Jeden Tag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen sie nach dem Kurs?",
+                            "options": [
+                                "Sie essen zusammen",
+                                "Sie gehen nach Hause",
+                                "Sie kaufen Zutaten"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'sich interessieren für' + Akk. 'einmal im Monat'. 'aus verschiedenen Ländern' – 'aus' + Dativ. 'natürlich'."
+                },
+                {
+                    "id": "reading_06_10",
+                    "text": "Meine Großeltern spielen jeden Nachmittag Karten. Sie sitzen im Garten und lachen viel dabei. Manchmal kommen Nachbarn und spielen mit. Karten spielen ist ihr Lieblingshobby.",
+                    "questions": [
+                        {
+                            "q": "Was spielen die Großeltern?",
+                            "options": [
+                                "Fußball",
+                                "Karten",
+                                "Klavier"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo sitzen sie?",
+                            "options": [
+                                "Im Garten",
+                                "Im Wohnzimmer",
+                                "Im Café"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was ist ihr Lieblingshobby?",
+                            "options": [
+                                "Spazieren",
+                                "Karten spielen",
+                                "Lesen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'Karten spielen' – ohne Artikel. 'dabei'. 'manchmal'. 'mitspielen' – trennbar. Infinitiv als Subjekt: 'Karten spielen ist ...'."
+                }
+            ]
+        },
+        {
+            "id": "reisen_verkehr",
+            "title": "Reisen & Verkehr",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_07_01",
+                    "text": "Im Sommer fährt Familie Braun ans Meer. Sie fahren mit dem Auto nach Italien. Die Fahrt dauert ungefähr zehn Stunden. Unterwegs machen sie eine Pause und essen ein Eis.",
+                    "questions": [
+                        {
+                            "q": "Wohin fährt die Familie im Sommer?",
+                            "options": [
+                                "In die Berge",
+                                "Ans Meer",
+                                "In die Stadt"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie fahren sie?",
+                            "options": [
+                                "Mit dem Zug",
+                                "Mit dem Auto",
+                                "Mit dem Flugzeug"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen sie unterwegs?",
+                            "options": [
+                                "Sie schlafen",
+                                "Sie machen eine Pause und essen ein Eis",
+                                "Sie telefonieren"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'ans Meer' – Akk. 'mit dem Auto'. 'dauern' + Akk. 'unterwegs'."
+                },
+                {
+                    "id": "reading_07_02",
+                    "text": "Ich fahre oft mit dem Zug zur Arbeit. Der Zug fährt pünktlich um sieben Uhr ab. Ich kaufe die Fahrkarte online oder am Automaten. Manchmal ist der Zug voll und ich muss stehen.",
+                    "questions": [
+                        {
+                            "q": "Womit fährt die Person zur Arbeit?",
+                            "options": [
+                                "Mit dem Bus",
+                                "Mit dem Zug",
+                                "Mit dem Fahrrad"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann fährt der Zug ab?",
+                            "options": [
+                                "Um sieben Uhr",
+                                "Um acht Uhr",
+                                "Um neun Uhr"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wo kauft sie die Fahrkarte?",
+                            "options": [
+                                "Nur online",
+                                "Online oder am Automaten",
+                                "Nur im Büro"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'abfahren' – trennbar. 'pünktlich'. 'am Automaten' – 'an' + Dativ. 'muss stehen'."
+                },
+                {
+                    "id": "reading_07_03",
+                    "text": "Letzten Sommer war ich in Spanien. Ich habe dort eine Woche Urlaub gemacht. Ich habe viele Städte besucht und viel Paella gegessen. Das Wetter war toll und die Menschen waren freundlich.",
+                    "questions": [
+                        {
+                            "q": "Wo war die Person letzten Sommer?",
+                            "options": [
+                                "In Italien",
+                                "In Spanien",
+                                "In Griechenland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange war sie dort?",
+                            "options": [
+                                "Eine Woche",
+                                "Zwei Wochen",
+                                "Einen Monat"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was hat sie gegessen?",
+                            "options": [
+                                "Pizza",
+                                "Paella",
+                                "Sushi"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Perfekt: 'habe ... gemacht', 'habe ... besucht', 'habe ... gegessen', 'war'. 'letzten Sommer' – Akk. der Zeit."
+                },
+                {
+                    "id": "reading_07_04",
+                    "text": "Am Flughafen muss man früh sein. Ich bin zwei Stunden vor dem Abflug da. Zuerst gebe ich meinen Koffer ab und dann gehe ich durch die Sicherheitskontrolle. Danach warte ich am Gate.",
+                    "questions": [
+                        {
+                            "q": "Wie früh ist die Person am Flughafen?",
+                            "options": [
+                                "Eine Stunde vor dem Abflug",
+                                "Zwei Stunden vor dem Abflug",
+                                "Drei Stunden vor dem Abflug"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie zuerst?",
+                            "options": [
+                                "Sie geht durch die Kontrolle",
+                                "Sie gibt den Koffer ab",
+                                "Sie wartet am Gate"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo wartet sie danach?",
+                            "options": [
+                                "Am Gate",
+                                "Im Café",
+                                "Am Automaten"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'früh sein', 'da sein'. 'vor dem Abflug' – 'vor' + Dativ. 'abgeben' – trennbar. 'durch die Kontrolle' – 'durch' + Akk. 'zuerst' / 'dann' / 'danach'."
+                },
+                {
+                    "id": "reading_07_05",
+                    "text": "In der Stadt fahre ich gern mit der U-Bahn. Sie ist schnell und kommt alle fünf Minuten. Ich brauche nur eine halbe Stunde zur Arbeit. Mit dem Bus dauert es länger.",
+                    "questions": [
+                        {
+                            "q": "Womit fährt die Person gern?",
+                            "options": [
+                                "Mit dem Bus",
+                                "Mit der U-Bahn",
+                                "Mit dem Taxi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie oft kommt die U-Bahn?",
+                            "options": [
+                                "Alle fünf Minuten",
+                                "Alle zehn Minuten",
+                                "Jede Stunde"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was dauert länger?",
+                            "options": [
+                                "Die U-Bahn",
+                                "Der Bus",
+                                "Das Fahrrad"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'mit der U-Bahn' – Dativ fem. 'alle fünf Minuten'. 'brauchen' + Akk. 'länger' – Komparativ. 'es dauert'."
+                },
+                {
+                    "id": "reading_07_06",
+                    "text": "Am Wochenende machen wir einen Ausflug in die Berge. Wir fahren mit dem Bus bis zum Dorf und wandern dann drei Stunden. Unterwegs machen wir Fotos. Am Abend kehren wir müde nach Hause zurück.",
+                    "questions": [
+                        {
+                            "q": "Wohin machen sie einen Ausflug?",
+                            "options": [
+                                "Ans Meer",
+                                "In die Berge",
+                                "In die Stadt"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie kommen sie zum Dorf?",
+                            "options": [
+                                "Mit dem Auto",
+                                "Mit dem Bus",
+                                "Zu Fuß"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen sie unterwegs?",
+                            "options": [
+                                "Sie schlafen",
+                                "Sie machen Fotos",
+                                "Sie essen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'in die Berge' – Akk. 'bis zum Dorf' – 'bis' + Dativ. 'wandern'. 'zurückkehren' – trennbar."
+                },
+                {
+                    "id": "reading_07_07",
+                    "text": "Ich habe noch nie ein Flugzeug genommen. Ich habe ein bisschen Angst davor. Aber nächstes Jahr möchte ich nach Japan fliegen. Dafür muss ich ein Ticket kaufen und einen Pass beantragen.",
+                    "questions": [
+                        {
+                            "q": "Ist die Person schon einmal geflogen?",
+                            "options": [
+                                "Ja, oft",
+                                "Ja, einmal",
+                                "Nein, noch nie"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Wohin möchte sie nächstes Jahr fliegen?",
+                            "options": [
+                                "Nach Japan",
+                                "Nach Spanien",
+                                "Nach Amerika"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was muss sie beantragen?",
+                            "options": [
+                                "Ein Visum",
+                                "Einen Pass",
+                                "Ein Ticket"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'noch nie'. 'habe ... genommen'. 'Angst vor' + Dativ: 'davor'. 'nächstes Jahr'. 'beantragen' + Akk."
+                },
+                {
+                    "id": "reading_07_08",
+                    "text": "In der Stadtmitte gibt es viele Verkehrsmittel. Man kann mit dem Bus, mit der Straßenbahn oder mit dem Fahrrad fahren. Viele Menschen benutzen auch Carsharing. Das ist praktisch und oft günstig.",
+                    "questions": [
+                        {
+                            "q": "Welche Verkehrsmittel gibt es?",
+                            "options": [
+                                "Nur Bus",
+                                "Bus, Straßenbahn und Fahrrad",
+                                "Nur Fahrrad"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was benutzen viele Menschen auch?",
+                            "options": [
+                                "Carsharing",
+                                "Nur Taxis",
+                                "Nur Motorrad"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie findet die Person Carsharing?",
+                            "options": [
+                                "Teuer und unpraktisch",
+                                "Praktisch und oft günstig",
+                                "Schlecht"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'es gibt' + Akk. Pl. 'man kann' + Infinitiv. 'mit dem / mit der'. 'benutzen' + Akk. 'praktisch', 'günstig'."
+                },
+                {
+                    "id": "reading_07_09",
+                    "text": "Gestern bin ich zu spät gekommen. Ich wollte den Bus nehmen, aber er ist vor meiner Nase abgefahren. Dann musste ich ein Taxi nehmen. Das war teuer, aber ich war pünktlich im Büro.",
+                    "questions": [
+                        {
+                            "q": "Warum kam die Person zu spät?",
+                            "options": [
+                                "Sie hat verschlafen",
+                                "Der Bus ist abgefahren",
+                                "Sie hatte kein Geld"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was hat sie dann genommen?",
+                            "options": [
+                                "Ein Taxi",
+                                "Ein Fahrrad",
+                                "Den Zug"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "War sie am Ende pünktlich?",
+                            "options": [
+                                "Nein, immer noch spät",
+                                "Ja, im Büro",
+                                "Nein, sie blieb zu Hause"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Präteritum Modalverben: 'wollte', 'musste' (+ Infinitiv am Ende). Perfekt: 'ist ... abgefahren'. 'vor meiner Nase'. 'zu spät kommen'."
+                },
+                {
+                    "id": "reading_07_10",
+                    "text": "Ich reise gern mit dem Fahrrad. Letzten Urlaub bin ich von München bis zum Bodensee gefahren. Ich hatte einen Rucksack und ein kleines Zelt. Es war anstrengend, aber ich habe viele schöne Orte gesehen.",
+                    "questions": [
+                        {
+                            "q": "Wie reist die Person gern?",
+                            "options": [
+                                "Mit dem Auto",
+                                "Mit dem Fahrrad",
+                                "Mit dem Zug"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wohin ist sie letzten Urlaub gefahren?",
+                            "options": [
+                                "Von Berlin nach Hamburg",
+                                "Von München bis zum Bodensee",
+                                "Von Wien nach Salzburg"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was hat sie dabei gehabt?",
+                            "options": [
+                                "Einen Rucksack und ein Zelt",
+                                "Nur einen Koffer",
+                                "Nichts"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'von ... bis ...'. Perfekt: 'bin ... gefahren', 'habe ... gesehen', 'hatte'. 'Es war anstrengend'. 'schöne Orte' – Akk. Pl."
+                }
+            ]
+        },
+        {
+            "id": "gesundheit_koerper",
+            "title": "Gesundheit & Körper",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_08_01",
+                    "text": "Gestern war ich beim Arzt, weil ich Halsschmerzen hatte. Der Arzt hat mich untersucht und meine Temperatur gemessen. Er hat gesagt, ich soll viel trinken und im Bett bleiben. Heute fühle ich mich schon besser.",
+                    "questions": [
+                        {
+                            "q": "Warum war die Person beim Arzt?",
+                            "options": [
+                                "Wegen Bauchschmerzen",
+                                "Wegen Halsschmerzen",
+                                "Wegen Fieber"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was soll die Person machen?",
+                            "options": [
+                                "Viel trinken und im Bett bleiben",
+                                "Sport machen",
+                                "Zur Arbeit gehen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie fühlt sie sich heute?",
+                            "options": [
+                                "Schlechter",
+                                "Schon besser",
+                                "Genauso"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'beim Arzt' – 'bei' + Dativ. Nebensatz mit 'weil'. Perfekt: 'hat untersucht', 'hat gemessen', 'hat gesagt'. 'soll' – indirekte Rede. 'sich fühlen'."
+                },
+                {
+                    "id": "reading_08_02",
+                    "text": "In der Apotheke kann man Medikamente kaufen. Für Kopfschmerzen nehme ich manchmal Tabletten. Aber ich gehe zuerst immer zum Arzt. Er sagt mir, was ich nehmen darf.",
+                    "questions": [
+                        {
+                            "q": "Wo kauft man Medikamente?",
+                            "options": [
+                                "Im Supermarkt",
+                                "In der Apotheke",
+                                "In der Bäckerei"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was nimmt die Person bei Kopfschmerzen?",
+                            "options": [
+                                "Tee",
+                                "Manchmal Tabletten",
+                                "Nichts"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Zu wem geht sie zuerst?",
+                            "options": [
+                                "Zum Arzt",
+                                "Zur Apotheke",
+                                "Zur Schule"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'man kann' + Infinitiv. 'für Kopfschmerzen'. 'Tabletten nehmen'. Indirekte Frage mit 'was'. 'dürfen'."
+                },
+                {
+                    "id": "reading_08_03",
+                    "text": "Ich treibe dreimal pro Woche Sport. Ich gehe joggen oder schwimmen. Das ist gut für meinen Körper und meinen Kopf. Nach dem Sport fühle ich mich immer besser.",
+                    "questions": [
+                        {
+                            "q": "Wie oft treibt die Person Sport?",
+                            "options": [
+                                "Einmal pro Woche",
+                                "Dreimal pro Woche",
+                                "Jeden Tag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Welchen Sport macht sie?",
+                            "options": [
+                                "Nur Fußball",
+                                "Joggen oder Schwimmen",
+                                "Nur Yoga"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie fühlt sie sich nach dem Sport?",
+                            "options": [
+                                "Müde",
+                                "Besser",
+                                "Krank"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'Sport treiben'. 'gut für' + Akk. 'dreimal pro Woche'. 'nach dem Sport' – 'nach' + Dativ."
+                },
+                {
+                    "id": "reading_08_04",
+                    "text": "Meine Mutter hat seit drei Tagen Rückenschmerzen. Sie hat einen Termin beim Orthopäden gemacht. Der Arzt hat ihr Übungen gezeigt. Jetzt macht sie jeden Morgen ihre Übungen zu Hause.",
+                    "questions": [
+                        {
+                            "q": "Was hat die Mutter?",
+                            "options": [
+                                "Kopfschmerzen",
+                                "Rückenschmerzen",
+                                "Halsschmerzen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Bei welchem Arzt hat sie einen Termin?",
+                            "options": [
+                                "Beim Zahnarzt",
+                                "Beim Orthopäden",
+                                "Beim Hausarzt"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie jeden Morgen?",
+                            "options": [
+                                "Sie schläft länger",
+                                "Sie macht Übungen",
+                                "Sie geht joggen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'seit drei Tagen'. 'einen Termin machen'. 'beim Orthopäden' – 'bei' + Dativ. Perfekt: 'hat gezeigt' + Dativobjekt 'ihr'. 'zu Hause'."
+                },
+                {
+                    "id": "reading_08_05",
+                    "text": "Wenn man Fieber hat, sollte man zu Hause bleiben. Man trinkt viel Wasser und schläft viel. Bei hohem Fieber geht man zum Arzt. Man darf nicht zur Arbeit gehen, damit andere nicht krank werden.",
+                    "questions": [
+                        {
+                            "q": "Was sollte man bei Fieber machen?",
+                            "options": [
+                                "Sport machen",
+                                "Zu Hause bleiben",
+                                "Zur Arbeit gehen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann geht man zum Arzt?",
+                            "options": [
+                                "Bei leichtem Fieber",
+                                "Bei hohem Fieber",
+                                "Nie"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Warum darf man nicht zur Arbeit gehen?",
+                            "options": [
+                                "Damit andere nicht krank werden",
+                                "Weil es verboten ist",
+                                "Weil man müde ist"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "Man-Sätze: 'sollte man', 'man darf nicht'. 'wenn' – Verb am Ende. 'Bei hohem Fieber' – 'bei' + Dativ. 'damit' (Ziel)."
+                },
+                {
+                    "id": "reading_08_06",
+                    "text": "Ich habe einen gesunden Lebensstil. Ich esse viel Obst und Gemüse und wenig Zucker. Ich schlafe sieben bis acht Stunden pro Nacht. Ich trinke keinen Alkohol und rauche nicht.",
+                    "questions": [
+                        {
+                            "q": "Was isst die Person viel?",
+                            "options": [
+                                "Zucker",
+                                "Obst und Gemüse",
+                                "Fleisch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange schläft sie pro Nacht?",
+                            "options": [
+                                "Vier bis fünf Stunden",
+                                "Sieben bis acht Stunden",
+                                "Zehn Stunden"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was trinkt sie nicht?",
+                            "options": [
+                                "Wasser",
+                                "Alkohol",
+                                "Tee"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'kein' + Akk.: 'keinen Alkohol'. 'viel / wenig'. 'pro Nacht'. 'rauchen' – ohne Artikel."
+                },
+                {
+                    "id": "reading_08_07",
+                    "text": "Mein Bruder hat sich gestern das Bein gebrochen. Er ist beim Fußball gefallen. Jetzt hat er einen Gips und muss zu Hause bleiben. Zum Glück ist es nicht so schlimm.",
+                    "questions": [
+                        {
+                            "q": "Was hat sich der Bruder gebrochen?",
+                            "options": [
+                                "Den Arm",
+                                "Das Bein",
+                                "Die Hand"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie ist es passiert?",
+                            "options": [
+                                "Beim Fußball",
+                                "Beim Fahrradfahren",
+                                "Zu Hause"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was muss er jetzt machen?",
+                            "options": [
+                                "Er muss zu Hause bleiben",
+                                "Er muss arbeiten",
+                                "Er muss Sport machen"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'sich das Bein brechen' – reflexiv + Akk. Perfekt: 'ist ... gefallen'. 'beim Fußball'. 'Zum Glück'."
+                },
+                {
+                    "id": "reading_08_08",
+                    "text": "Ich mache jeden Abend zehn Minuten Yoga. Das hilft mir beim Entspannen. Meine Muskeln sind nicht mehr so verspannt. Vor dem Schlafen fühle ich mich viel ruhiger.",
+                    "questions": [
+                        {
+                            "q": "Wann macht die Person Yoga?",
+                            "options": [
+                                "Morgens",
+                                "Jeden Abend",
+                                "Nur am Wochenende"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange macht sie Yoga?",
+                            "options": [
+                                "Zehn Minuten",
+                                "Dreißig Minuten",
+                                "Eine Stunde"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie fühlt sie sich vor dem Schlafen?",
+                            "options": [
+                                "Nervöser",
+                                "Ruhiger",
+                                "Müder"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'helfen bei' + Dativ: 'beim Entspannen'. 'nicht mehr so ...'. 'ruhiger' – Komparativ. 'sich fühlen'. 'Vor dem Schlafen'."
+                },
+                {
+                    "id": "reading_08_09",
+                    "text": "Beim Arzt muss man oft lange warten. Deshalb nehme ich immer ein Buch mit. Im Wartezimmer sitzen viele Menschen. Nach zehn Minuten ruft die Ärztin meinen Namen.",
+                    "questions": [
+                        {
+                            "q": "Was muss man beim Arzt oft machen?",
+                            "options": [
+                                "Sport",
+                                "Lange warten",
+                                "Nichts"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was nimmt die Person mit?",
+                            "options": [
+                                "Ein Buch",
+                                "Ein Handy",
+                                "Einen Kaffee"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wer ruft ihren Namen?",
+                            "options": [
+                                "Der Arzt",
+                                "Die Ärztin",
+                                "Die Apothekerin"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'beim Arzt'. 'Deshalb'. 'mitnehmen' – trennbar. 'im Wartezimmer'. 'Nach zehn Minuten'. Berufsbezeichnung mit -in: 'Ärztin'."
+                },
+                {
+                    "id": "reading_08_10",
+                    "text": "Ich versuche, weniger Stress zu haben. Ich mache Pausen bei der Arbeit und gehe mittags spazieren. Am Wochenende schalte ich das Handy oft aus. Das tut mir sehr gut.",
+                    "questions": [
+                        {
+                            "q": "Was versucht die Person zu reduzieren?",
+                            "options": [
+                                "Sport",
+                                "Stress",
+                                "Schlaf"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie bei der Arbeit?",
+                            "options": [
+                                "Sie macht Pausen",
+                                "Sie arbeitet länger",
+                                "Sie telefoniert"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was macht sie am Wochenende mit dem Handy?",
+                            "options": [
+                                "Sie kauft ein neues",
+                                "Sie schaltet es oft aus",
+                                "Sie verliert es"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'versuchen, ... zu haben'. 'weniger'. 'bei der Arbeit'. 'ausschalten' – trennbar. 'Das tut mir gut' + Dativ."
+                }
+            ]
+        },
+        {
+            "id": "feste_kultur",
+            "title": "Feste & Kultur",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_09_01",
+                    "text": "Nächste Woche hat Anna Geburtstag. Sie wird 25 Jahre alt und möchte eine Party feiern. Sie lädt ihre Freunde und ihre Familie ein. Alle bringen etwas zu essen oder zu trinken mit.",
+                    "questions": [
+                        {
+                            "q": "Wie alt wird Anna?",
+                            "options": [
+                                "20",
+                                "25",
+                                "30"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was möchte sie machen?",
+                            "options": [
+                                "Eine Reise",
+                                "Eine Party feiern",
+                                "Arbeiten"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was bringen die Gäste mit?",
+                            "options": [
+                                "Geschenke und Essen",
+                                "Nur Getränke",
+                                "Nichts"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'Geburtstag haben'. 'nächste Woche'. 'eine Party feiern'. Trennbar: 'einladen', 'mitbringen'. 'etwas zu essen/trinken'."
+                },
+                {
+                    "id": "reading_09_02",
+                    "text": "Weihnachten feiern wir traditionell mit der Familie. Am 24. Dezember schmücken wir den Baum und essen zusammen. Die Kinder bekommen Geschenke. Danach singen wir Lieder und trinken Tee.",
+                    "questions": [
+                        {
+                            "q": "Wann feiern sie Weihnachten?",
+                            "options": [
+                                "Am 23. Dezember",
+                                "Am 24. Dezember",
+                                "Am 25. Dezember"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was schmücken sie?",
+                            "options": [
+                                "Den Baum",
+                                "Die Tür",
+                                "Das Auto"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was machen sie nach dem Essen?",
+                            "options": [
+                                "Sie schlafen",
+                                "Sie singen Lieder und trinken Tee",
+                                "Sie gehen spazieren"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'Am 24. Dezember' – Datum mit 'am'. Akk.: 'den Baum schmücken'. 'bekommen' + Akk. 'danach'. 'Lieder singen'."
+                },
+                {
+                    "id": "reading_09_03",
+                    "text": "Silvester feiern viele Menschen mit Freunden. Sie essen gut und trinken Sekt. Um Mitternacht schauen alle Feuerwerk an. Danach wünschen sie sich ein frohes neues Jahr.",
+                    "questions": [
+                        {
+                            "q": "Mit wem feiern viele Menschen Silvester?",
+                            "options": [
+                                "Mit der Familie",
+                                "Mit Freunden",
+                                "Allein"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was schauen sie um Mitternacht an?",
+                            "options": [
+                                "Einen Film",
+                                "Feuerwerk",
+                                "Die Uhr"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was wünschen sie sich danach?",
+                            "options": [
+                                "Ein frohes neues Jahr",
+                                "Urlaub",
+                                "Geld"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'mit Freunden'. 'Um Mitternacht'. 'anschauen' – trennbar. 'sich etwas wünschen' – reflexiv + Akk. 'ein frohes neues Jahr'."
+                },
+                {
+                    "id": "reading_09_04",
+                    "text": "Ostern ist im Frühling. Viele Familien bemalen Eier und verstecken sie im Garten. Die Kinder suchen die Eier und freuen sich sehr. Am Abend essen alle zusammen.",
+                    "questions": [
+                        {
+                            "q": "Wann ist Ostern?",
+                            "options": [
+                                "Im Winter",
+                                "Im Frühling",
+                                "Im Herbst"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Familien mit den Eiern?",
+                            "options": [
+                                "Sie essen sie sofort",
+                                "Sie bemalen und verstecken sie",
+                                "Sie werfen sie weg"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Kinder?",
+                            "options": [
+                                "Sie suchen die Eier",
+                                "Sie schlafen",
+                                "Sie kochen"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'im Frühling' – 'in' + Dativ. 'bemalen', 'verstecken' + Akk. 'sich freuen' – reflexiv. 'suchen' + Akk."
+                },
+                {
+                    "id": "reading_09_05",
+                    "text": "Auf einer Hochzeit feiern Braut und Bräutigam ihre Liebe. Gäste bringen Geschenke und wünschen dem Paar Glück. Es gibt oft Musik und Tanz. Die Feier dauert manchmal bis spät in die Nacht.",
+                    "questions": [
+                        {
+                            "q": "Wer feiert auf einer Hochzeit?",
+                            "options": [
+                                "Nur die Familie",
+                                "Braut und Bräutigam",
+                                "Nur die Freunde"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was bringen die Gäste?",
+                            "options": [
+                                "Blumen",
+                                "Geschenke",
+                                "Nichts"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie lange dauert die Feier manchmal?",
+                            "options": [
+                                "Eine Stunde",
+                                "Bis spät in die Nacht",
+                                "Eine Woche"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'auf einer Hochzeit' – 'auf' + Dativ. 'dem Paar Glück wünschen' – Dativ + Akk. 'es gibt'. 'bis spät in die Nacht'."
+                },
+                {
+                    "id": "reading_09_06",
+                    "text": "Karneval ist eine große Party in vielen Städten. Die Menschen tragen bunte Kostüme und Masken. Auf den Straßen gibt es Musik und Tanz. Alle singen und lachen zusammen.",
+                    "questions": [
+                        {
+                            "q": "Was ist Karneval?",
+                            "options": [
+                                "Ein Fest",
+                                "Eine große Party",
+                                "Ein Konzert"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was tragen die Menschen?",
+                            "options": [
+                                "Anzüge",
+                                "Kostüme und Masken",
+                                "Sportkleidung"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was gibt es auf den Straßen?",
+                            "options": [
+                                "Nur Essen",
+                                "Musik und Tanz",
+                                "Nur Stille"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'tragen' + Akk. 'auf den Straßen' – 'auf' + Dativ Pl. 'es gibt'. 'Alle singen und lachen'."
+                },
+                {
+                    "id": "reading_09_07",
+                    "text": "Zu einer Einladung bringt man in Deutschland oft Blumen oder Wein mit. Man kommt pünktlich oder ein paar Minuten später. Am Anfang sagt man 'Guten Tag' und gibt die Hand. Am Ende bedankt man sich beim Gastgeber.",
+                    "questions": [
+                        {
+                            "q": "Was bringt man zu einer Einladung mit?",
+                            "options": [
+                                "Nur Essen",
+                                "Blumen oder Wein",
+                                "Nichts"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann kommt man?",
+                            "options": [
+                                "Sehr früh",
+                                "Pünktlich oder ein paar Minuten später",
+                                "Sehr spät"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht man am Ende?",
+                            "options": [
+                                "Man geht ohne Abschied",
+                                "Man bedankt sich beim Gastgeber",
+                                "Man schläft dort"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'zu einer Einladung'. 'mitbringen' – trennbar. 'pünktlich'. 'am Anfang' / 'am Ende'. 'sich bedanken bei' + Dativ."
+                },
+                {
+                    "id": "reading_09_08",
+                    "text": "In meiner Heimat gibt es ein großes Erntedankfest. Es findet im Herbst statt. Die Menschen danken für die Ernte und feiern auf dem Marktplatz. Es gibt traditionelles Essen und Musik.",
+                    "questions": [
+                        {
+                            "q": "Wann findet das Erntedankfest statt?",
+                            "options": [
+                                "Im Frühling",
+                                "Im Herbst",
+                                "Im Winter"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wo feiern die Menschen?",
+                            "options": [
+                                "In der Kirche",
+                                "Auf dem Marktplatz",
+                                "Zu Hause"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was gibt es beim Fest?",
+                            "options": [
+                                "Nur Musik",
+                                "Traditionelles Essen und Musik",
+                                "Nur Essen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'es gibt' + Akk. 'stattfinden' – trennbar. 'im Herbst'. 'auf dem Marktplatz' – 'auf' + Dativ. 'danken für' + Akk."
+                },
+                {
+                    "id": "reading_09_09",
+                    "text": "In Deutschland gibt es viele Feiertage. An Weihnachten und Ostern sind die Geschäfte geschlossen. Am 1. Mai ist Tag der Arbeit. An diesen Tagen haben die meisten Menschen frei.",
+                    "questions": [
+                        {
+                            "q": "Wann sind die Geschäfte geschlossen?",
+                            "options": [
+                                "An Weihnachten und Ostern",
+                                "Jeden Tag",
+                                "Im Sommer"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was ist am 1. Mai?",
+                            "options": [
+                                "Weihnachten",
+                                "Tag der Arbeit",
+                                "Silvester"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was haben die meisten Menschen an Feiertagen?",
+                            "options": [
+                                "Frei",
+                                "Urlaub im Ausland",
+                                "Mehr Arbeit"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'es gibt' + Akk. 'An Weihnachten' – 'an' + Dativ. 'geschlossen sein'. 'frei haben'. 'die meisten Menschen'."
+                },
+                {
+                    "id": "reading_09_10",
+                    "text": "Meine Freundin heiratet nächsten Monat. Sie hat mich zur Hochzeit eingeladen. Ich muss noch ein Geschenk kaufen. Ich denke, ich schenke ihr etwas für die neue Wohnung.",
+                    "questions": [
+                        {
+                            "q": "Was macht die Freundin nächsten Monat?",
+                            "options": [
+                                "Sie zieht um",
+                                "Sie heiratet",
+                                "Sie feiert Geburtstag"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wozu hat sie die Person eingeladen?",
+                            "options": [
+                                "Zur Hochzeit",
+                                "Zum Geburtstag",
+                                "Zum Umzug"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was möchte die Person schenken?",
+                            "options": [
+                                "Etwas für die neue Wohnung",
+                                "Geld",
+                                "Blumen"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'heiraten' – ohne Präposition + Akk. 'nächsten Monat'. Perfekt: 'hat eingeladen'. 'schenken' + Dativ + Akk.: 'ich schenke ihr etwas'. 'Ich denke, ...'."
+                }
+            ]
+        },
+        {
+            "id": "wetter_jahreszeiten",
+            "title": "Wetter & Jahreszeiten",
+            "level": "A1",
+            "texts": [
+                {
+                    "id": "reading_10_01",
+                    "text": "Im Frühling wird es langsam wärmer. Die Bäume bekommen grüne Blätter und viele Blumen blühen. Die Menschen gehen wieder öfter draußen spazieren. Aber es regnet auch oft.",
+                    "questions": [
+                        {
+                            "q": "Wie wird das Wetter im Frühling?",
+                            "options": [
+                                "Kälter",
+                                "Wärmer",
+                                "Gleich"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was passiert mit den Bäumen?",
+                            "options": [
+                                "Sie verlieren Blätter",
+                                "Sie bekommen grüne Blätter",
+                                "Sie werden grau"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen die Menschen oft?",
+                            "options": [
+                                "Sie bleiben zu Hause",
+                                "Sie gehen spazieren",
+                                "Sie schlafen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'Es wird wärmer' – 'werden' + Komparativ. 'grüne Blätter bekommen' – Akk. Pl. 'blühen'. 'draußen'. 'öfter'."
+                },
+                {
+                    "id": "reading_10_02",
+                    "text": "Im Sommer ist es oft sehr heiß. Die Temperaturen liegen manchmal über 30 Grad. Viele Menschen gehen ins Schwimmbad oder an den See. Am Abend wird es dann etwas kühler.",
+                    "questions": [
+                        {
+                            "q": "Wie ist es im Sommer oft?",
+                            "options": [
+                                "Kalt",
+                                "Sehr heiß",
+                                "Windig"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wohin gehen viele Menschen?",
+                            "options": [
+                                "Ins Kino",
+                                "Ins Schwimmbad oder an den See",
+                                "In die Berge"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie ist es am Abend?",
+                            "options": [
+                                "Wärmer",
+                                "Etwas kühler",
+                                "Genauso heiß"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'Es ist heiß' – unpersönlich. 'über 30 Grad'. 'ins Schwimmbad / an den See' – Akk. 'etwas kühler'. 'werden' + Adjektiv."
+                },
+                {
+                    "id": "reading_10_03",
+                    "text": "Im Herbst fallen die Blätter von den Bäumen. Es wird kühler und es regnet mehr. Die Tage werden kürzer und die Nächte länger. Viele Menschen trinken jetzt wieder Tee.",
+                    "questions": [
+                        {
+                            "q": "Was passiert im Herbst mit den Blättern?",
+                            "options": [
+                                "Sie wachsen",
+                                "Sie fallen von den Bäumen",
+                                "Sie werden grün"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie werden die Tage?",
+                            "options": [
+                                "Länger",
+                                "Kürzer",
+                                "Gleich"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was trinken viele Menschen im Herbst?",
+                            "options": [
+                                "Kaffee",
+                                "Tee",
+                                "Saft"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'von den Bäumen fallen'. 'es regnet mehr'. 'kürzer / länger' – Komparative. 'werden' + Adjektiv. 'wieder'."
+                },
+                {
+                    "id": "reading_10_04",
+                    "text": "Im Winter ist es oft kalt und es schneit. Die Straßen sind manchmal glatt, deshalb muss man vorsichtig fahren. Viele Kinder bauen einen Schneemann. Am Abend sitzen die Familien gemütlich zu Hause.",
+                    "questions": [
+                        {
+                            "q": "Wie ist das Wetter im Winter oft?",
+                            "options": [
+                                "Warm und sonnig",
+                                "Kalt und es schneit",
+                                "Nur windig"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Warum muss man vorsichtig fahren?",
+                            "options": [
+                                "Weil die Straßen glatt sind",
+                                "Weil es dunkel ist",
+                                "Weil es regnet"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Was bauen viele Kinder?",
+                            "options": [
+                                "Ein Haus",
+                                "Einen Schneemann",
+                                "Ein Auto"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'es schneit', 'es regnet'. 'glatt sein'. 'deshalb' – Verb an Position 2. 'vorsichtig fahren'. 'gemütlich'. 'zu Hause'."
+                },
+                {
+                    "id": "reading_10_05",
+                    "text": "Gestern war das Wetter schlecht. Es hat den ganzen Tag geregnet und war windig. Ich bin zu Hause geblieben und habe gelesen. Heute scheint wieder die Sonne.",
+                    "questions": [
+                        {
+                            "q": "Wie war das Wetter gestern?",
+                            "options": [
+                                "Sonnig",
+                                "Schlecht",
+                                "Warm"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was hat die Person zu Hause gemacht?",
+                            "options": [
+                                "Sie hat gelesen",
+                                "Sie hat ferngesehen",
+                                "Sie hat gekocht"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wie ist das Wetter heute?",
+                            "options": [
+                                "Es regnet",
+                                "Die Sonne scheint",
+                                "Es schneit"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "Perfekt: 'hat geregnet', 'ist geblieben', 'habe gelesen'. 'den ganzen Tag'. 'die Sonne scheint'."
+                },
+                {
+                    "id": "reading_10_06",
+                    "text": "Im Wetterbericht sagt man, wie das Wetter morgen wird. Für morgen erwarten sie Sonne und Wolken. Die Temperaturen liegen zwischen 15 und 20 Grad. Am Nachmittag kann es regnen.",
+                    "questions": [
+                        {
+                            "q": "Was sagt man im Wetterbericht?",
+                            "options": [
+                                "Was gestern war",
+                                "Wie das Wetter morgen wird",
+                                "Nur die Uhrzeit"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Welche Temperaturen erwarten sie morgen?",
+                            "options": [
+                                "5 und 10 Grad",
+                                "15 und 20 Grad",
+                                "25 und 30 Grad"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wann kann es regnen?",
+                            "options": [
+                                "Am Morgen",
+                                "Am Nachmittag",
+                                "In der Nacht"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'im Wetterbericht'. 'wie das Wetter wird' – indirekte Frage. 'zwischen ... und ...'. 'kann es regnen'."
+                },
+                {
+                    "id": "reading_10_07",
+                    "text": "Bei Regen brauche ich immer einen Regenschirm. Wenn es stark regnet, bleibe ich manchmal zu Hause. Bei schönem Wetter gehe ich gern spazieren. Regen finde ich okay, aber Sonne ist mir lieber.",
+                    "questions": [
+                        {
+                            "q": "Was braucht die Person bei Regen?",
+                            "options": [
+                                "Eine Jacke",
+                                "Einen Regenschirm",
+                                "Einen Hut"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was macht sie bei schönem Wetter?",
+                            "options": [
+                                "Sie bleibt zu Hause",
+                                "Sie geht spazieren",
+                                "Sie schläft"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was ist ihr lieber?",
+                            "options": [
+                                "Regen",
+                                "Sonne",
+                                "Schnee"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'bei Regen' – 'bei' + Dativ. 'wenn' – Verb am Ende. 'gern spazieren gehen'. 'lieber' – Komparativ von 'gern'. 'finde ich okay'."
+                },
+                {
+                    "id": "reading_10_08",
+                    "text": "In den Alpen schneit es im Winter sehr viel. Viele Menschen fahren zum Skifahren dorthin. Aber es gibt auch Gefahren: Es können Lawinen passieren. Deshalb muss man auf die Warnungen achten.",
+                    "questions": [
+                        {
+                            "q": "Wo schneit es im Winter viel?",
+                            "options": [
+                                "Am Meer",
+                                "In den Alpen",
+                                "In der Stadt"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was machen viele Menschen dort?",
+                            "options": [
+                                "Sie schwimmen",
+                                "Sie fahren Ski",
+                                "Sie wandern im Schnee"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Worauf muss man achten?",
+                            "options": [
+                                "Auf die Warnungen",
+                                "Auf das Essen",
+                                "Auf die Kleidung"
+                            ],
+                            "answer": 0
+                        }
+                    ],
+                    "notes": "'in den Alpen' – 'in' + Dativ Pl. 'zum Skifahren'. 'es gibt' + Akk. 'auf etwas achten' – 'auf' + Akk. 'Deshalb'."
+                },
+                {
+                    "id": "reading_10_09",
+                    "text": "Im Herbst und Winter trage ich warme Kleidung. Ich brauche eine Jacke, einen Schal und Handschuhe. Bei Kälte ziehe ich mich warm an. Im Sommer reichen dann ein T-Shirt und eine kurze Hose.",
+                    "questions": [
+                        {
+                            "q": "Wann trägt die Person warme Kleidung?",
+                            "options": [
+                                "Im Sommer",
+                                "Im Herbst und Winter",
+                                "Im Frühling"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was braucht sie im Winter?",
+                            "options": [
+                                "Ein T-Shirt",
+                                "Jacke, Schal und Handschuhe",
+                                "Nur Sandalen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Was reicht im Sommer?",
+                            "options": [
+                                "Ein Mantel",
+                                "Ein T-Shirt und eine kurze Hose",
+                                "Stiefel"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'tragen' + Akk. 'sich anziehen' – reflexiv. 'warme Kleidung'. Akk. mask.: 'einen Schal'. 'reichen'."
+                },
+                {
+                    "id": "reading_10_10",
+                    "text": "Letzten Sommer war das Wetter fantastisch. Wir hatten fast jeden Tag Sonne und 28 Grad. Ich habe viel Zeit am See verbracht. Dieses Jahr hoffe ich auf ähnlich gutes Wetter.",
+                    "questions": [
+                        {
+                            "q": "Wie war das Wetter letzten Sommer?",
+                            "options": [
+                                "Schlecht",
+                                "Fantastisch",
+                                "Kalt"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Wie viele Grad hatten sie?",
+                            "options": [
+                                "18",
+                                "28",
+                                "38"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Worauf hofft die Person dieses Jahr?",
+                            "options": [
+                                "Auf Schnee",
+                                "Auf ähnlich gutes Wetter",
+                                "Auf Regen"
+                            ],
+                            "answer": 1
+                        }
+                    ],
+                    "notes": "'hatten' – Präteritum 'haben' + Perfekt 'habe ... verbracht'. 'fast jeden Tag' – Akk. der Zeit. 'hoffen auf' + Akk. 'ähnlich gutes Wetter'."
+                }
+            ]
+        }
+    ]
+}

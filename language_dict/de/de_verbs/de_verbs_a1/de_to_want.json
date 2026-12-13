@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_want/audio_ihr_wolltet_f.mp3",
         "audio/de/verbs/de_audio_to_want/audio_sie_wollten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_want/ex_ich_wollte_ein_eis_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_du_wolltest_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_er_wollte_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_wir_wollten_eine_pause_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_ihr_wolltet_einen_snack_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_sie_wollten_ein_getraenk_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_want/ex_ich_wollte_ein_eis_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_du_wolltest_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_er_wollte_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_wir_wollten_eine_pause_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_ihr_wolltet_einen_snack_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_sie_wollten_ein_getraenk_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_want/audio_ihr_wollt_f.mp3",
         "audio/de/verbs/de_audio_to_want/audio_sie_wollen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_want/ex_ich_will_ein_eis_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_du_willst_ein_buch_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_er_will_ein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_wir_wollen_eine_pause_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_ihr_wollt_einen_snack_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_sie_wollen_ein_getraenk_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_want/ex_ich_will_ein_eis_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_du_willst_ein_buch_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_er_will_ein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_wir_wollen_eine_pause_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_ihr_wollt_einen_snack_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_sie_wollen_ein_getraenk_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_want/audio_ihr_werdet_wollen_f.mp3",
         "audio/de/verbs/de_audio_to_want/audio_sie_werden_wollen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_want/ex_ich_werde_ein_eis_wollen_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_du_wirst_ein_buch_wollen_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_er_wird_ein_auto_wollen_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_wir_werden_eine_pause_wollen_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_ihr_werdet_einen_snack_wollen_m.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_sie_werden_ein_getraenk_wollen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_want/ex_ich_werde_ein_eis_wollen_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_du_wirst_ein_buch_wollen_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_er_wird_ein_auto_wollen_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_wir_werden_eine_pause_wollen_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_ihr_werdet_einen_snack_wollen_f.mp3",
+        "audio/de/verbs/de_audio_to_want/ex_sie_werden_ein_getraenk_wollen_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_begin/audio_ihr_begannt_f.mp3",
         "audio/de/verbs/de_audio_to_begin/audio_sie_begannen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_begin/ex_ich_begann_das_projekt_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_du_begannst_die_besprechung_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_er_begann_das_rennen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_wir_begannen_die_party_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_ihr_begannt_das_spiel_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_sie_begannen_das_konzert_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_begin/ex_ich_begann_das_projekt_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_du_begannst_die_besprechung_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_er_begann_das_rennen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_wir_begannen_die_party_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_ihr_begannt_das_spiel_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_sie_begannen_das_konzert_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_begin/audio_ihr_beginnt_f.mp3",
         "audio/de/verbs/de_audio_to_begin/audio_sie_beginnen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_begin/ex_ich_beginne_das_projekt_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_du_beginnst_die_besprechung_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_er_beginnt_das_rennen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_wir_beginnen_die_party_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_ihr_beginnt_das_spiel_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_sie_beginnen_das_konzert_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_begin/ex_ich_beginne_das_projekt_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_du_beginnst_die_besprechung_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_er_beginnt_das_rennen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_wir_beginnen_die_party_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_ihr_beginnt_das_spiel_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_sie_beginnen_das_konzert_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_begin/audio_ihr_werdet_beginnen_f.mp3",
         "audio/de/verbs/de_audio_to_begin/audio_sie_werden_beginnen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_begin/ex_ich_werde_das_projekt_beginnen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_du_wirst_die_besprechung_beginnen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_er_wird_das_rennen_beginnen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_wir_werden_die_party_beginnen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_ihr_werdet_das_spiel_beginnen_m.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_sie_werden_das_konzert_beginnen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_begin/ex_ich_werde_das_projekt_beginnen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_du_wirst_die_besprechung_beginnen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_er_wird_das_rennen_beginnen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_wir_werden_die_party_beginnen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_ihr_werdet_das_spiel_beginnen_f.mp3",
+        "audio/de/verbs/de_audio_to_begin/ex_sie_werden_das_konzert_beginnen_f.mp3"
+      ]
+    }
   }
 }

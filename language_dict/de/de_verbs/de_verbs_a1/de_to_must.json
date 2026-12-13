@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_must/audio_ihr_musstet_f.mp3",
         "audio/de/verbs/de_audio_to_must/audio_sie_mussten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_must/ex_ich_musste_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_du_musstest_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_er_musste_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_wir_mussten_warten_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_ihr_musstet_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_sie_mussten_bleiben_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_must/ex_ich_musste_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_du_musstest_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_er_musste_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_wir_mussten_warten_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_ihr_musstet_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_sie_mussten_bleiben_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_must/audio_ihr_muesst_f.mp3",
         "audio/de/verbs/de_audio_to_must/audio_sie_muessen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_must/ex_ich_muss_arbeiten_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_du_musst_lernen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_er_muss_gehen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_wir_muessen_warten_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_ihr_muesst_helfen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_sie_muessen_bleiben_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_must/ex_ich_muss_arbeiten_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_du_musst_lernen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_er_muss_gehen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_wir_muessen_warten_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_ihr_muesst_helfen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_sie_muessen_bleiben_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_must/audio_ihr_werdet_muessen_f.mp3",
         "audio/de/verbs/de_audio_to_must/audio_sie_werden_muessen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_must/ex_ich_werde_arbeiten_muessen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_du_wirst_lernen_muessen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_er_wird_gehen_muessen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_wir_werden_warten_muessen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_ihr_werdet_helfen_muessen_m.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_sie_werden_bleiben_muessen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_must/ex_ich_werde_arbeiten_muessen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_du_wirst_lernen_muessen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_er_wird_gehen_muessen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_wir_werden_warten_muessen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_ihr_werdet_helfen_muessen_f.mp3",
+        "audio/de/verbs/de_audio_to_must/ex_sie_werden_bleiben_muessen_f.mp3"
+      ]
+    }
   }
 }

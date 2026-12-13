@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_can/audio_ihr_konntet_f.mp3",
         "audio/de/verbs/de_audio_to_can/audio_sie_konnten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_can/ex_ich_konnte_schwimmen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_du_konntest_tanzen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_er_konnte_singen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_wir_konnten_spielen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_ihr_konntet_rennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_sie_konnten_lachen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_can/ex_ich_konnte_schwimmen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_du_konntest_tanzen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_er_konnte_singen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_wir_konnten_spielen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_ihr_konntet_rennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_sie_konnten_lachen_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_can/audio_ihr_koennt_f.mp3",
         "audio/de/verbs/de_audio_to_can/audio_sie_koennen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_can/ex_ich_kann_schwimmen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_du_kannst_tanzen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_er_kann_singen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_wir_koennen_spielen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_ihr_koennt_rennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_sie_koennen_lachen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_can/ex_ich_kann_schwimmen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_du_kannst_tanzen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_er_kann_singen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_wir_koennen_spielen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_ihr_koennt_rennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_sie_koennen_lachen_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_can/audio_ihr_werdet_koennen_f.mp3",
         "audio/de/verbs/de_audio_to_can/audio_sie_werden_koennen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_can/ex_ich_werde_schwimmen_koennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_du_wirst_tanzen_koennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_er_wird_singen_koennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_wir_werden_spielen_koennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_ihr_werdet_rennen_koennen_m.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_sie_werden_lachen_koennen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_can/ex_ich_werde_schwimmen_koennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_du_wirst_tanzen_koennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_er_wird_singen_koennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_wir_werden_spielen_koennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_ihr_werdet_rennen_koennen_f.mp3",
+        "audio/de/verbs/de_audio_to_can/ex_sie_werden_lachen_koennen_f.mp3"
+      ]
+    }
   }
 }

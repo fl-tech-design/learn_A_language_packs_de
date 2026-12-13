@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_end/audio_ihr_endetet_f.mp3",
         "audio/de/verbs/de_audio_to_end/audio_sie_endeten_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_end/ex_ich_endete_die_besprechung_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_du_endetest_das_gespraech_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_er_endete_die_show_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_wir_endeten_die_party_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_ihr_endetet_das_spiel_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_sie_endeten_die_veranstaltung_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_end/ex_ich_endete_die_besprechung_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_du_endetest_das_gespraech_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_er_endete_die_show_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_wir_endeten_die_party_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_ihr_endetet_das_spiel_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_sie_endeten_die_veranstaltung_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_end/audio_ihr_endet_f.mp3",
         "audio/de/verbs/de_audio_to_end/audio_sie_enden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_end/ex_ich_ende_die_besprechung_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_du_endest_das_gespraech_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_er_endet_die_show_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_wir_enden_die_party_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_ihr_endet_das_spiel_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_sie_enden_die_veranstaltung_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_end/ex_ich_ende_die_besprechung_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_du_endest_das_gespraech_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_er_endet_die_show_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_wir_enden_die_party_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_ihr_endet_das_spiel_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_sie_enden_die_veranstaltung_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_end/audio_ihr_werdet_enden_f.mp3",
         "audio/de/verbs/de_audio_to_end/audio_sie_werden_enden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_end/ex_ich_werde_die_besprechung_beenden_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_du_wirst_das_gespraech_beenden_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_er_wird_die_show_beenden_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_wir_werden_die_party_beenden_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_ihr_werdet_das_spiel_beenden_m.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_sie_werden_die_veranstaltung_beenden_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_end/ex_ich_werde_die_besprechung_beenden_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_du_wirst_das_gespraech_beenden_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_er_wird_die_show_beenden_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_wir_werden_die_party_beenden_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_ihr_werdet_das_spiel_beenden_f.mp3",
+        "audio/de/verbs/de_audio_to_end/ex_sie_werden_die_veranstaltung_beenden_f.mp3"
+      ]
+    }
   }
 }

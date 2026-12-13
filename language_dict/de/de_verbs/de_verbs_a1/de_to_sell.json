@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_sell/audio_ihr_verkauftet_f.mp3",
         "audio/de/verbs/de_audio_to_sell/audio_sie_verkauften_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_sell/ex_ich_verkaufte_mein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_du_verkauftest_dein_handy_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_er_verkaufte_sein_fahrrad_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_wir_verkauften_unser_haus_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_ihr_verkauftet_eure_moebel_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_sie_verkauften_ihr_auto_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_sell/ex_ich_verkaufte_mein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_du_verkauftest_dein_handy_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_er_verkaufte_sein_fahrrad_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_wir_verkauften_unser_haus_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_ihr_verkauftet_eure_moebel_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_sie_verkauften_ihr_auto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_sell/audio_ihr_verkauft_f.mp3",
         "audio/de/verbs/de_audio_to_sell/audio_sie_verkaufen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_sell/ex_ich_verkaufe_mein_auto_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_du_verkaufst_dein_handy_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_er_verkauft_sein_fahrrad_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_wir_verkaufen_unser_haus_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_ihr_verkauft_eure_moebel_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_sie_verkaufen_ihr_auto_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_sell/ex_ich_verkaufe_mein_auto_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_du_verkaufst_dein_handy_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_er_verkauft_sein_fahrrad_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_wir_verkaufen_unser_haus_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_ihr_verkauft_eure_moebel_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_sie_verkaufen_ihr_auto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_sell/audio_ihr_werdet_verkaufen_f.mp3",
         "audio/de/verbs/de_audio_to_sell/audio_sie_werden_verkaufen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_sell/ex_ich_werde_mein_auto_verkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_du_wirst_dein_handy_verkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_er_wird_sein_fahrrad_verkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_wir_werden_unser_haus_verkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_ihr_werdet_eure_moebel_verkaufen_m.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_sie_werden_ihr_auto_verkaufen_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_sell/ex_ich_werde_mein_auto_verkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_du_wirst_dein_handy_verkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_er_wird_sein_fahrrad_verkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_wir_werden_unser_haus_verkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_ihr_werdet_eure_moebel_verkaufen_f.mp3",
+        "audio/de/verbs/de_audio_to_sell/ex_sie_werden_ihr_auto_verkaufen_f.mp3"
+      ]
+    }
   }
 }

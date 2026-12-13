@@ -58,7 +58,25 @@
         "audio/de/verbs/de_audio_to_find/audio_ihr_fandet_f.mp3",
         "audio/de/verbs/de_audio_to_find/audio_sie_fanden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_find/ex_ich_fand_meinen_schluessel_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_du_fandest_dein_handy_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_er_fand_seine_brieftasche_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_wir_fanden_die_loesung_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_ihr_fandet_die_schluessel_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_sie_fanden_die_katze_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_find/ex_ich_fand_meinen_schluessel_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_du_fandest_dein_handy_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_er_fand_seine_brieftasche_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_wir_fanden_die_loesung_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_ihr_fandet_die_schluessel_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_sie_fanden_die_katze_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/de/verbs/de_audio_to_find/audio_ihr_findet_f.mp3",
         "audio/de/verbs/de_audio_to_find/audio_sie_finden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_find/ex_ich_finde_meinen_schluessel_nicht_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_du_findest_dein_handy_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_er_findet_seine_brieftasche_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_wir_finden_die_loesung_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_ihr_findet_die_schluessel_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_sie_finden_die_katze_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_find/ex_ich_finde_meinen_schluessel_nicht_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_du_findest_dein_handy_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_er_findet_seine_brieftasche_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_wir_finden_die_loesung_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_ihr_findet_die_schluessel_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_sie_finden_die_katze_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/de/verbs/de_audio_to_find/audio_ihr_werdet_finden_f.mp3",
         "audio/de/verbs/de_audio_to_find/audio_sie_werden_finden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/de/verbs/de_audio_to_find/ex_ich_werde_meinen_schluessel_finden_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_du_wirst_dein_handy_finden_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_er_wird_seine_brieftasche_finden_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_wir_werden_die_loesung_finden_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_ihr_werdet_die_schluessel_finden_m.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_sie_werden_die_katze_finden_m.mp3"
+      ],
+      "female": [
+        "audio/de/verbs/de_audio_to_find/ex_ich_werde_meinen_schluessel_finden_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_du_wirst_dein_handy_finden_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_er_wird_seine_brieftasche_finden_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_wir_werden_die_loesung_finden_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_ihr_werdet_die_schluessel_finden_f.mp3",
+        "audio/de/verbs/de_audio_to_find/ex_sie_werden_die_katze_finden_f.mp3"
+      ]
+    }
   }
 }
