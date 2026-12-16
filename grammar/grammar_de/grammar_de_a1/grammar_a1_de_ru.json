@@ -1,0 +1,2942 @@
+{
+    "schema_version": "2.0.0",
+    "content_version": "0.1.0",
+    "generated": "2026-12-17",
+    "direction": {
+        "l1": "de",
+        "l2": "ru"
+    },
+    "l1_variant": "de-CH",
+    "l2_variant": "ru-RU",
+    "ui_languages": [
+        "de"
+    ],
+    "content_status": "draft",
+    "review": {
+        "status": "draft",
+        "reviewed_by": null,
+        "reviewed_at": null
+    },
+    "sources": [
+        "CEFR A1 descriptors",
+        "telc Russisch A1",
+        "TORFL Elementary (TEL/A1)"
+    ],
+    "levels_info": {
+        "level": "A1",
+        "title": {
+            "de": "Erste Schritte"
+        },
+        "can_do": {
+            "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+        },
+        "exams": [
+            "telc Russisch A1",
+            "TORFL Elementary (TEL/A1)"
+        ]
+    },
+    "field_docs": {
+        "schema_version": "Version des Datenschemas.",
+        "content_version": "Version des Inhalts dieser Datei.",
+        "generated": "Erstellungsdatum im Format JJJJ-MM-TT.",
+        "direction": "Sprachpaar: l1 ist die Ausgangssprache, l2 die Zielsprache.",
+        "l1_variant": "Variante der Ausgangssprache, hier Schweizer Standarddeutsch.",
+        "l2_variant": "Variante der Zielsprache, hier Standardrussisch in der Standardschulvariante.",
+        "ui_languages": "Sprachen, in denen die Erklärungstexte vorliegen.",
+        "content_status": "Redaktioneller Stand des Inhalts.",
+        "review": "Prüfvermerk mit status, reviewed_by und reviewed_at.",
+        "sources": "Referenzen für Niveau und Prüfungsausrichtung.",
+        "levels_info": "Niveauangaben mit level, title, can_do und exams.",
+        "categories": "Liste der Kategorien mit id, title, scope und parent; scope shared bedeutet in allen Sprachpaaren vorhanden, scope ru bedeutet russisch-spezifisch; parent ist bei Wurzelkategorien null.",
+        "blocks": "Liste der Grammatikblöcke.",
+        "block.id": "Eindeutige Block-ID mit Präfix gr_a1_ru_, zum Beispiel gr_a1_ru_syn_001.",
+        "block.category": "ID der Kategorie, zu der der Block gehört.",
+        "block.level": "GER-Niveau des Blocks, hier A1.",
+        "block.title": "Kurztitel als Objekt mit de.",
+        "block.summary": "Überblick in ein bis zwei Sätzen als Objekt mit de.",
+        "block.explanation": "Erklärung in einfachen deutschen Sätzen als Objekt mit de.",
+        "block.contrast": "Vergleich mit dem Deutschen als Objekt mit de.",
+        "block.examples": "Liste von Beispielen mit l1 (deutscher Satz), l2 (russischer Satz in Kyrillisch) und optionalem hint als Objekt mit de; Aussprache und Betonung werden nur im hint beschrieben.",
+        "block.pitfall": "Typischer Transferfehler aus dem Deutschen: wrong und correct sind russische Sätze in Kyrillisch, why ist ein einfacher deutscher String.",
+        "block.quick_check": "Kurze Übung: task als Objekt mit de, solution auf Russisch, accepted als Liste echter Varianten auf Russisch, sonst leere Liste.",
+        "block.exam_focus": "Hinweis zur Prüfungsrelevanz als Objekt mit de, inklusive Einschränkung auf rezeptiv, wo nötig.",
+        "block.prerequisites": "IDs von Blöcken, die vorher gelesen sein sollten; keine Zyklen."
+    },
+    "categories": [
+        {
+            "id": "sentence_structure",
+            "title": {
+                "de": "Satzbau und Wortstellung"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "questions_negation",
+            "title": {
+                "de": "Fragen und Verneinung"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "verbs_tenses",
+            "title": {
+                "de": "Verben und Zeiten"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "nouns_articles",
+            "title": {
+                "de": "Nomen und Artikel"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "determiners_quantifiers",
+            "title": {
+                "de": "Begleiter und Mengenwörter"
+            },
+            "scope": "shared",
+            "parent": "nouns_articles"
+        },
+        {
+            "id": "pronouns",
+            "title": {
+                "de": "Pronomen"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "adjectives_adverbs",
+            "title": {
+                "de": "Adjektive, Adverbien, Steigerung"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "prepositions",
+            "title": {
+                "de": "Präpositionen"
+            },
+            "scope": "shared",
+            "parent": null
+        },
+        {
+            "id": "conjunctions",
+            "title": {
+                "de": "Konjunktionen"
+            },
+            "scope": "shared",
+            "parent": "sentence_structure"
+        },
+        {
+            "id": "cases",
+            "title": {
+                "de": "Die sechs Kasus und ihre A1-Nutzung"
+            },
+            "scope": "ru",
+            "parent": "nouns_articles"
+        },
+        {
+            "id": "verb_aspect",
+            "title": {
+                "de": "Imperfektiv und perfektiv"
+            },
+            "scope": "ru",
+            "parent": "verbs_tenses"
+        }
+    ],
+    "blocks": [
+        {
+            "id": "gr_a1_ru_syn_001",
+            "category": "sentence_structure",
+            "level": "A1",
+            "title": {
+                "de": "Grundstellung: Subjekt – Verb – Objekt"
+            },
+            "summary": {
+                "de": "Der neutrale russische Satz folgt Subjekt – Verb – Objekt. Weil die Endungen die Rollen zeigen, sind andere Reihenfolgen möglich."
+            },
+            "explanation": {
+                "de": "Die Grundstellung ist wie im Deutschen: Я читаю книгу heisst «ich lese ein Buch». Das Objekt erkennst du nicht an der Position, sondern an der Endung: книга wird zu книгу. Deshalb kannst du umstellen: Книгу читаю я heisst immer noch «das Buch lese ich». Die Wortstellung ändert die Betonung, nicht die grammatische Rolle; was neu oder wichtig ist, steht meist am Ende. Artikel gibt es nicht, die Arbeit von der, die, das übernehmen die Endungen. Wichtig ist ausserdem: Nach einer Zeitangabe am Satzanfang rückt das Verb nicht an die zweite Stelle wie im Deutschen."
+            },
+            "contrast": {
+                "de": "Im Deutschen steht das finite Verb im Hauptsatz an zweiter Stelle, und der Artikel zeigt den Fall («Den Hund sieht der Mann»). Im Russischen gibt es diese Zweite-Stellung-Regel nicht und keine Artikel; die Rollen stehen in den Endungen. Das ist zuerst ungewohnt, macht die Wortstellung aber flexibler."
+            },
+            "examples": [
+                {
+                    "l1": "Ich lese ein Buch.",
+                    "l2": "Я читаю книгу.",
+                    "hint": {
+                        "de": "Neutrale Reihenfolge Subjekt – Verb – Objekt. книгу ist die Akkusativform von книга."
+                    }
+                },
+                {
+                    "l1": "Das Buch lese ich, nicht die Zeitung.",
+                    "l2": "Книгу читаю я.",
+                    "hint": {
+                        "de": "Dieselben Rollen wie oben: Das Objekt steht vorn, das Subjekt hinten. Die Endung -у zeigt weiterhin das Objekt."
+                    }
+                },
+                {
+                    "l1": "Anna sieht den Hund.",
+                    "l2": "Анна видит собаку.",
+                    "hint": {
+                        "de": "собака wird zu собаку. Auch ohne Artikel ist klar, wer wen sieht."
+                    }
+                },
+                {
+                    "l1": "Heute lese ich ein Buch.",
+                    "l2": "Сегодня я читаю книгу.",
+                    "hint": {
+                        "de": "Zeitangaben stehen oft am Anfang, das Subjekt bleibt vor dem Verb. Kein Verb an zweiter Stelle wie im Deutschen."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Сегодня читаю я книгу.",
+                "correct": "Сегодня я читаю книгу.",
+                "why": "Nach einer Voranstellung verlangt das Deutsche das Verb an zweiter Stelle («Heute lese ich ein Buch»). Diese Regel gibt es im Russischen nicht: Das Subjekt bleibt vor dem Verb."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Stelle den Satz um, sodass das Objekt am Anfang steht: Я читаю книгу."
+                },
+                "solution": "Книгу читаю я.",
+                "accepted": [
+                    "Книгу я читаю."
+                ]
+            },
+            "exam_focus": {
+                "de": "In telc Russisch A1 und TORFL Elementary (TEL/A1) wird die neutrale Reihenfolge Subjekt – Verb – Objekt erwartet; abweichende Stellungen musst du vor allem im Hörverstehen erkennen."
+            },
+            "prerequisites": []
+        },
+        {
+            "id": "gr_a1_ru_syn_002",
+            "category": "sentence_structure",
+            "level": "A1",
+            "title": {
+                "de": "Präsens ohne «sein»"
+            },
+            "summary": {
+                "de": "Im russischen Präsens entfällt das Verb «sein»: Я студент. Zwischen zwei Nomen steht ein Gedankenstrich."
+            },
+            "explanation": {
+                "de": "Im Präsens fehlt das Verb «sein»: Я студент (ich bin Student), Это мой дом (das ist mein Haus), Мы дома (wir sind zu Hause). Zwischen zwei Nomen steht in der Schriftsprache ein Gedankenstrich: Москва — большой город. Bei einem Pronomen als Subjekt steht normalerweise kein Strich: Я студент. Das fehlende «sein» ist die grösste Erleichterung im russischen Satzbau und gleichzeitig die häufigste Fehlerquelle. In der Vergangenheit und in der Zukunft erscheint быть dann doch: Я был дома, Я буду дома."
+            },
+            "contrast": {
+                "de": "Deutsch verlangt in jedem Präsenssatz ein finites Verb, also «bin», «ist», «sind». Russisch lässt es weg, und der Gedankenstrich ersetzt es beim Nomen-Prädikat. Achtung: есть ist kein «ist», sondern heisst «es gibt» oder «ich esse»."
+            },
+            "examples": [
+                {
+                    "l1": "Ich bin Student.",
+                    "l2": "Я студент.",
+                    "hint": {
+                        "de": "Kein Verb für «bin», wörtlich «ich Student»."
+                    }
+                },
+                {
+                    "l1": "Das ist mein Haus.",
+                    "l2": "Это мой дом.",
+                    "hint": {
+                        "de": "это zeigt auf etwas; auch hier fehlt das Verb «ist»."
+                    }
+                },
+                {
+                    "l1": "Moskau ist eine grosse Stadt.",
+                    "l2": "Москва — большой город.",
+                    "hint": {
+                        "de": "Zwischen zwei Nomen steht ein Gedankenstrich. Er ersetzt das fehlende «ist»."
+                    }
+                },
+                {
+                    "l1": "Sie ist Ärztin.",
+                    "l2": "Она врач.",
+                    "hint": {
+                        "de": "Auch bei Berufen kein «sein»: nur она врач."
+                    }
+                },
+                {
+                    "l1": "Wir sind zu Hause.",
+                    "l2": "Мы дома.",
+                    "hint": {
+                        "de": "дома heisst «zu Hause»; ein Verb ist nicht nötig."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я есть студент.",
+                "correct": "Я студент.",
+                "why": "Aus «Ich bin Student» wird ein Verb eingesetzt. Im russischen Präsens steht kein «sein»; есть bedeutet «es gibt» oder «ich esse» und ist hier falsch."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze ohne «sein»: «Mein Bruder ist Lehrer.»"
+                },
+                "solution": "Мой брат — учитель.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Sätze ohne «sein» gehören zum Kernstoff von telc Russisch A1 und TORFL Elementary; der Gedankenstrich zwischen zwei Nomen wird in schriftlichen Aufgaben erwartet."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_syn_003",
+            "category": "sentence_structure",
+            "level": "A1",
+            "title": {
+                "de": "Unpersönliche Sätze ohne Subjekt"
+            },
+            "summary": {
+                "de": "Zustände und Notwendigkeit stehen ohne Subjekt: Холодно, Мне холодно, Нужно. Ein Platzhalter-«es» fehlt."
+            },
+            "explanation": {
+                "de": "Zustände stehen ohne Subjekt: Холодно (es ist kalt), Тепло (es ist warm), Можно? (darf ich?), Нужно (man muss). Die Person, die etwas erlebt, steht im Dativ: Мне холодно (mir ist kalt), Мне нужно работать (ich muss arbeiten). Bei Wettererscheinungen steht das Verb oft vorn: Идёт дождь, wörtlich «es geht Regen». Ein Platzhalter-«es» wie im Deutschen gibt es nicht; ein russischer Satz kann aus einem einzigen Wort bestehen."
+            },
+            "contrast": {
+                "de": "Deutsch braucht ein Subjekt, notfalls das leere «es» («es regnet»). Russisch kommt ohne es aus. Die Dativ-Konstruktion kennst du von «mir ist kalt»; neu ist, dass sie auch für Alter, Gefallen und Notwendigkeit benutzt wird."
+            },
+            "examples": [
+                {
+                    "l1": "Es ist kalt.",
+                    "l2": "Холодно.",
+                    "hint": {
+                        "de": "Ein einziges Wort genügt. Das deutsche Platzhalter-«es» entfällt."
+                    }
+                },
+                {
+                    "l1": "Mir ist kalt.",
+                    "l2": "Мне холодно.",
+                    "hint": {
+                        "de": "мне ist die Dativform von я, wörtlich «mir kalt»."
+                    }
+                },
+                {
+                    "l1": "Es regnet.",
+                    "l2": "Идёт дождь.",
+                    "hint": {
+                        "de": "Wörtlich «es geht Regen». Das Verb steht vorn, ein Subjekt-«es» gibt es nicht."
+                    }
+                },
+                {
+                    "l1": "Darf ich?",
+                    "l2": "Можно?",
+                    "hint": {
+                        "de": "можно heisst «es ist möglich, es ist erlaubt», ohne Subjekt und ohne «sein»."
+                    }
+                },
+                {
+                    "l1": "Ich muss arbeiten.",
+                    "l2": "Мне нужно работать.",
+                    "hint": {
+                        "de": "Wörtlich «mir ist nötig zu arbeiten». Die Person steht im Dativ, danach folgt der Infinitiv."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Оно холодно.",
+                "correct": "Холодно.",
+                "why": "Das deutsche Platzhalter-«es» wird als Pronomen übersetzt. Russische Zustandswörter stehen allein, ohne Subjekt und ohne «sein»."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze ohne Subjekt: «Mir ist langweilig.»"
+                },
+                "solution": "Мне скучно.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Formeln Холодно, Можно?, Нужно und Мне plus Dativ sind in telc Russisch A1 und TORFL Elementary produktiv wichtig; längere unpersönliche Konstruktionen bleiben rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_qst_001",
+            "category": "questions_negation",
+            "level": "A1",
+            "title": {
+                "de": "Ja/Nein-Fragen nur durch Intonation"
+            },
+            "summary": {
+                "de": "Eine Ja/Nein-Frage unterscheidet sich vom Aussagesatz nur durch die Stimme: Ты говоришь по-русски? Keine Inversion, kein Hilfsverb."
+            },
+            "explanation": {
+                "de": "Die Wortstellung bleibt wie im Aussagesatz, es gibt keine Inversion und kein Hilfsverb. Im Gespräch steigt die Stimme auf dem Wort, um das es geht; in der Schrift steht ein Fragezeichen. Kurzantworten sind да und нет, oft mit einer kurzen Wiederholung: Да, я говорю. Die Partikel ли begegnet dir in indirekten Fragen und in gehobener Sprache; auf A1 musst du sie nur erkennen, nicht bilden."
+            },
+            "contrast": {
+                "de": "Deutsch stellt das Verb nach vorn («Sprichst du Russisch?»). Russisch verändert nichts ausser der Intonation. Das ist eine echte Erleichterung, verlangt aber Aufmerksamkeit beim Hören, weil man die Frage erst am Ton erkennt."
+            },
+            "examples": [
+                {
+                    "l1": "Sprichst du Russisch?",
+                    "l2": "Ты говоришь по-русски?",
+                    "hint": {
+                        "de": "Gleiche Wortstellung wie im Aussagesatz, nur die Stimme steigt. по-русски wird mit Bindestrich geschrieben."
+                    }
+                },
+                {
+                    "l1": "Ist das dein Haus?",
+                    "l2": "Это твой дом?",
+                    "hint": {
+                        "de": "Kein «ist» und keine Umstellung; nur Fragezeichen und Intonation machen die Frage."
+                    }
+                },
+                {
+                    "l1": "Arbeitest du heute?",
+                    "l2": "Ты работаешь сегодня?",
+                    "hint": {
+                        "de": "Kein Hilfsverb wie englisch «do»; das Subjekt bleibt vor dem Verb."
+                    }
+                },
+                {
+                    "l1": "Ja, ich spreche Russisch.",
+                    "l2": "Да, я говорю по-русски.",
+                    "hint": {
+                        "de": "Kurzantwort mit да; ein blosses Да genügt auch."
+                    }
+                },
+                {
+                    "l1": "Nein, ich spreche kein Russisch.",
+                    "l2": "Нет, я не говорю по-русски.",
+                    "hint": {
+                        "de": "нет als Antwortwort, не direkt vor dem Verb."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Говоришь ты по-русски?",
+                "correct": "Ты говоришь по-русски?",
+                "why": "Die deutsche Inversion wird übernommen. Die neutrale russische Frage behält die Reihenfolge Subjekt – Verb; nur die Intonation macht sie zur Frage."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Mache daraus eine Frage, ohne die Wortstellung zu ändern: Ты живёшь в Москве."
+                },
+                "solution": "Ты живёшь в Москве?",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Im Hörverstehen von telc Russisch A1 und TORFL Elementary musst du Fragen ohne Fragewort an der Intonation erkennen; produktiv genügt die Aussagewortstellung mit Fragezeichen."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_qst_002",
+            "category": "questions_negation",
+            "level": "A1",
+            "title": {
+                "de": "W-Fragen: кто, что, где, куда"
+            },
+            "summary": {
+                "de": "Fragewörter stehen am Satzanfang; где fragt nach dem Ort, куда nach dem Ziel, откуда nach der Herkunft."
+            },
+            "explanation": {
+                "de": "Die wichtigsten Fragewörter sind кто (wer), что (was), где (wo), куда (wohin), откуда (woher), когда (wann), как (wie), почему (warum), сколько (wie viel) und какой (welcher). Sie stehen am Anfang, danach folgt die normale Reihenfolge Subjekt – Verb. Der Unterschied где und куда entspricht dem deutschen wo und wohin: Где ты живёшь? fragt nach dem Ort, Куда ты идёшь? nach dem Ziel. Zwei A1-Formeln laufen anders als im Deutschen: Сколько тебе лет? wörtlich «wie viele Jahre sind dir?» und Как тебя зовут? wörtlich «wie nennt man dich?»."
+            },
+            "contrast": {
+                "de": "Deutsch hat dieselbe Unterscheidung wo, wohin, woher, das hilft. Anders ist die Wortstellung: Nach dem Fragewort steht im Deutschen das Verb («Wo wohnst du?»), im Russischen das Subjekt. Alter und Name werden ohne «sein» und mit Dativ oder Akkusativ gefragt."
+            },
+            "examples": [
+                {
+                    "l1": "Wo wohnst du?",
+                    "l2": "Где ты живёшь?",
+                    "hint": {
+                        "de": "где fragt nach dem Ort. Nach dem Fragewort bleibt Subjekt – Verb."
+                    }
+                },
+                {
+                    "l1": "Wohin gehst du?",
+                    "l2": "Куда ты идёшь?",
+                    "hint": {
+                        "de": "куда fragt nach dem Ziel, wie deutsch «wohin»."
+                    }
+                },
+                {
+                    "l1": "Woher bist du?",
+                    "l2": "Откуда ты?",
+                    "hint": {
+                        "de": "откуда heisst «woher»; auch hier kein Verb «sein»."
+                    }
+                },
+                {
+                    "l1": "Wie alt bist du?",
+                    "l2": "Сколько тебе лет?",
+                    "hint": {
+                        "de": "Wörtlich «wie viele Jahre sind dir?». тебе ist Dativ, лет ist Genitiv Plural von год."
+                    }
+                },
+                {
+                    "l1": "Wie heisst du?",
+                    "l2": "Как тебя зовут?",
+                    "hint": {
+                        "de": "Wörtlich «wie nennt man dich?». тебя ist Akkusativ von ты."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Где ты идёшь?",
+                "correct": "Куда ты идёшь?",
+                "why": "Umgangsdeutsch «Wo gehst du hin?» lässt «wo» zu. Russisch trennt strikt: где für den Ort, куда für das Ziel einer Bewegung."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze das Fragewort für «wohin»: ... ты идёшь?"
+                },
+                "solution": "Куда ты идёшь?",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Fragewörter gehören zum Pflichtstoff beider Prüfungen; besonders где, куда, откуда und die Formeln Сколько тебе лет? und Как тебя зовут? werden produktiv verlangt."
+            },
+            "prerequisites": [
+                "gr_a1_ru_qst_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_qst_003",
+            "category": "questions_negation",
+            "level": "A1",
+            "title": {
+                "de": "Verneinung mit не und нет"
+            },
+            "summary": {
+                "de": "не steht direkt vor dem verneinten Wort, meist vor dem Verb. нет verneint das Vorhandensein und verlangt den Genitiv."
+            },
+            "explanation": {
+                "de": "не steht direkt vor dem Wort, das verneint wird, meist vor dem Verb: Я не говорю по-немецки. Auch ohne Verb steht не vor dem verneinten Teil: Это не мой дом. Für «nicht vorhanden» und «kein» benutzt du нет, und danach steht der Genitiv: У меня нет времени, У меня нет машины. Die positive Form ist У меня есть книга. Die Verneinung von есть ist also nicht не есть, sondern нет. Gleichzeitig ist нет das Antwortwort «nein»."
+            },
+            "contrast": {
+                "de": "Deutsch unterscheidet «nicht» und «kein» und behält das Verb «haben». Russisch unterscheidet не für Tätigkeit oder Eigenschaft und нет plus Genitiv für Vorhandensein. Besitz wird nicht mit einem Verb für «haben» ausgedrückt, sondern mit у plus Genitiv plus есть oder нет."
+            },
+            "examples": [
+                {
+                    "l1": "Ich spreche kein Deutsch.",
+                    "l2": "Я не говорю по-немецки.",
+                    "hint": {
+                        "de": "не direkt vor dem Verb. «kein» wird hier zu не, weil eine Tätigkeit verneint wird."
+                    }
+                },
+                {
+                    "l1": "Ich habe keine Zeit.",
+                    "l2": "У меня нет времени.",
+                    "hint": {
+                        "de": "Wörtlich «bei mir gibt es nicht Zeit». времени ist Genitiv von время."
+                    }
+                },
+                {
+                    "l1": "Ich habe ein Buch.",
+                    "l2": "У меня есть книга.",
+                    "hint": {
+                        "de": "есть zeigt Besitz an, die Sache steht im Nominativ."
+                    }
+                },
+                {
+                    "l1": "Ich habe kein Auto.",
+                    "l2": "У меня нет машины.",
+                    "hint": {
+                        "de": "Nach нет steht der Genitiv: машина wird zu машины."
+                    }
+                },
+                {
+                    "l1": "Das ist nicht mein Haus.",
+                    "l2": "Это не мой дом.",
+                    "hint": {
+                        "de": "Auch ohne Verb steht не vor dem verneinten Teil."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "У меня не есть времени.",
+                "correct": "У меня нет времени.",
+                "why": "«Ich habe keine Zeit» wird mit не есть verneint. Die Verneinung von есть lautet нет, und das Nomen steht danach im Genitiv."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Verneine den Satz: У меня есть машина."
+                },
+                "solution": "У меня нет машины.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "не vor dem Verb und нет plus Genitiv sind in telc Russisch A1 und TORFL Elementary produktiv Pflicht, vor allem in den Formeln У меня есть und У меня нет."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_qst_004",
+            "category": "questions_negation",
+            "level": "A1",
+            "title": {
+                "de": "Doppelte Verneinung: ничего не"
+            },
+            "summary": {
+                "de": "Negative Pronomen und Adverbien verlangen zusätzlich не vor dem Verb: Ничего не понимаю."
+            },
+            "explanation": {
+                "de": "Negative Wörter wie ничего (nichts), никто (niemand), никогда (nie), нигде (nirgends) und никуда (nirgendwohin) verlangen zusätzlich не vor dem Verb: Я ничего не понимаю, wörtlich «ich nichts nicht verstehe». Regel: Ohne не darf kein negatives Pronomen im Satz stehen. Das negative Wort steht meist vor dem Verb, не bleibt direkt am Verb. Als kurze Antwort steht es allein: Ничего. Die doppelte Verneinung ist keine Verstärkung, sondern normale Grammatik."
+            },
+            "contrast": {
+                "de": "Deutsch verneint einfach («Ich verstehe nichts») und behandelt zwei Verneinungen als Fehler oder als Verstärkung. Im Russischen sind beide Teile Pflicht; ein Satz wie Я ничего понимаю ist falsch."
+            },
+            "examples": [
+                {
+                    "l1": "Ich verstehe nichts.",
+                    "l2": "Я ничего не понимаю.",
+                    "hint": {
+                        "de": "Beide Verneinungen sind Pflicht: nichts und nicht."
+                    }
+                },
+                {
+                    "l1": "Ich war nie in Moskau.",
+                    "l2": "Я никогда не был в Москве.",
+                    "hint": {
+                        "de": "никогда heisst «nie», dazu kommt не. был ist die Vergangenheit von быть."
+                    }
+                },
+                {
+                    "l1": "Niemand weiss es.",
+                    "l2": "Никто не знает.",
+                    "hint": {
+                        "de": "никто heisst «niemand» und braucht ebenfalls не vor dem Verb."
+                    }
+                },
+                {
+                    "l1": "Ich gehe nirgendwohin.",
+                    "l2": "Я никуда не иду.",
+                    "hint": {
+                        "de": "никуда heisst «nirgendwohin»; die Richtung bleibt erhalten, die Verneinung ist doppelt."
+                    }
+                },
+                {
+                    "l1": "Was verstehst du? – Nichts.",
+                    "l2": "Что ты понимаешь? — Ничего.",
+                    "hint": {
+                        "de": "Als Kurzantwort steht ничего allein, ohne не. что spricht man «што», das ч klingt hier wie sch."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я ничего понимаю.",
+                "correct": "Я ничего не понимаю.",
+                "why": "Aus dem deutschen «Ich verstehe nichts» wird nur das negative Wort übernommen. Im Russischen muss zusätzlich не vor dem Verb stehen."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze mit doppelter Verneinung: «Ich weiss nichts.»"
+                },
+                "solution": "Я ничего не знаю.",
+                "accepted": [
+                    "Ничего не знаю."
+                ]
+            },
+            "exam_focus": {
+                "de": "Die Formeln Ничего не понимаю, Ничего не знаю und Никто не знает werden in beiden A1-Prüfungen produktiv erwartet; seltenere negative Wörter bleiben rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_qst_003"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_vrb_001",
+            "category": "verbs_tenses",
+            "level": "A1",
+            "title": {
+                "de": "Konjugation I: Verben auf -ать und -ять"
+            },
+            "summary": {
+                "de": "Die erste Konjugation hat die Endungen -ю, -ешь, -ет, -ем, -ете, -ют; das Muster gilt für viele Alltagsverben wie читать."
+            },
+            "explanation": {
+                "de": "Der Infinitiv endet meist auf -ать oder -ять. Für die erste Konjugation hängst du an den Stamm die Endungen -ю, -ешь, -ет, -ем, -ете, -ют: читать wird zu читаю, читаешь, читает, читаем, читаете, читают. Gleiche Muster haben работать, знать, понимать, думать, играть und гулять. ты ist die Du-Form für eine Person, вы die Ihr-Form und die höfliche Anrede; eine eigene Ihr-Form wie im Deutschen fehlt. Die Endungen sind hörbar, aber die Betonung ist frei und muss pro Wort mitgelernt werden. Die Personalpronomen stehen normalerweise dabei, auch wenn die Endung die Person schon zeigt. Ein Präsens deckt «ich lese» und «ich lese gerade» gleichermassen ab."
+            },
+            "contrast": {
+                "de": "Deutsch hat die Endungen -e, -st, -t, -en, -t, -en und drei Anredeformen du, ihr, Sie. Russisch hat sechs klar verschiedene Endungen, aber nur zwei Anredeformen ты und вы. Anders als im Italienischen oder Spanischen lässt Russisch das Pronomen normalerweise nicht weg."
+            },
+            "examples": [
+                {
+                    "l1": "Ich lese ein Buch.",
+                    "l2": "Я читаю книгу.",
+                    "hint": {
+                        "de": "Endung -ю für я. Die Betonung liegt auf -та-; die Betonung ist frei und muss pro Wort mitgelernt werden."
+                    }
+                },
+                {
+                    "l1": "Du liest schnell.",
+                    "l2": "Ты читаешь быстро.",
+                    "hint": {
+                        "de": "Endung -ешь für ты."
+                    }
+                },
+                {
+                    "l1": "Er liest eine Zeitung.",
+                    "l2": "Он читает газету.",
+                    "hint": {
+                        "de": "Endung -ет für он, она und оно."
+                    }
+                },
+                {
+                    "l1": "Wir lesen zusammen.",
+                    "l2": "Мы читаем вместе.",
+                    "hint": {
+                        "de": "Endung -ем für мы."
+                    }
+                },
+                {
+                    "l1": "Lesen Sie Russisch?",
+                    "l2": "Вы читаете по-русски?",
+                    "hint": {
+                        "de": "Endung -ете für вы; вы ist auch die höfliche Anrede."
+                    }
+                },
+                {
+                    "l1": "Sie lesen oft.",
+                    "l2": "Они часто читают.",
+                    "hint": {
+                        "de": "Endung -ют für они. часто heisst «oft»."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Ты читает книгу.",
+                "correct": "Ты читаешь книгу.",
+                "why": "Die kurze deutsche Du-Endung («du liest») verleitet zu einer kurzen Form. Für ты ist -ешь Pflicht; читает gehört zu он, она und оно."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die Form für ты ein: Ты ... газету (читать)."
+                },
+                "solution": "Ты читаешь газету.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die erste Konjugation ist in telc Russisch A1 und TORFL Elementary produktiv Pflicht; gefragt werden vor allem die Formen für я, ты, мы und вы."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_vrb_002",
+            "category": "verbs_tenses",
+            "level": "A1",
+            "title": {
+                "de": "Konjugation II: Verben auf -ить"
+            },
+            "summary": {
+                "de": "Die zweite Konjugation hat -ю oder -у, -ишь, -ит, -им, -ите, -ят; typisch ist говорить."
+            },
+            "explanation": {
+                "de": "Verben auf -ить gehören meist zur zweiten Konjugation: говорить wird zu говорю, говоришь, говорит, говорим, говорите, говорят. Der Unterschied zur ersten Konjugation ist der Vokal: и statt е in den Endungen und -ят statt -ют in der Form für sie im Plural. In der я-Form kann der Konsonant wechseln: любить wird zu люблю, смотреть zu смотрю; solche Formen lernst du als Formel. Nicht der Infinitiv allein entscheidet: смотреть und слышать gehören trotz -еть und -ать zur zweiten Konjugation. Weitere häufige Verben dieser Gruppe sind любить, смотреть, слышать, stehen? stehen heisst стоять, und спать."
+            },
+            "contrast": {
+                "de": "Deutsch kennt keine zwei Konjugationsklassen mit unterschiedlichen Endungsvokalen. Der Unterschied zwischen -ите und -ете ist im Russischen hörbar und wird in Diktaten geprüft. Wie bei der ersten Konjugation gibt es nur ты und вы."
+            },
+            "examples": [
+                {
+                    "l1": "Ich spreche Russisch.",
+                    "l2": "Я говорю по-русски.",
+                    "hint": {
+                        "de": "Endung -ю; по-русски mit Bindestrich."
+                    }
+                },
+                {
+                    "l1": "Du sprichst sehr schnell.",
+                    "l2": "Ты говоришь очень быстро.",
+                    "hint": {
+                        "de": "Endung -ишь mit и, nicht -ешь."
+                    }
+                },
+                {
+                    "l1": "Wir sprechen über die Arbeit.",
+                    "l2": "Мы говорим о работе.",
+                    "hint": {
+                        "de": "Endung -им; о plus Präpositiv ergibt о работе."
+                    }
+                },
+                {
+                    "l1": "Sprechen Sie Deutsch?",
+                    "l2": "Вы говорите по-немецки?",
+                    "hint": {
+                        "de": "Endung -ите mit и, nicht -ете wie bei der ersten Konjugation."
+                    }
+                },
+                {
+                    "l1": "Sie sprechen leise.",
+                    "l2": "Они говорят тихо.",
+                    "hint": {
+                        "de": "Endung -ят, nicht -ют."
+                    }
+                },
+                {
+                    "l1": "Ich liebe dich.",
+                    "l2": "Я люблю тебя.",
+                    "hint": {
+                        "de": "lieben heisst любить, aber die я-Form lautet люблю. Solche Formen lernst du als Formel."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Ты говорешь по-русски.",
+                "correct": "Ты говоришь по-русски.",
+                "why": "Weil die erste Konjugation -ешь hat, wird das е übertragen. Verben der zweiten Konjugation haben i: говоришь, говорит, говорите."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die richtige Form ein: Они ... по-русски (говорить)."
+                },
+                "solution": "Они говорят по-русски.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "sprechen, lieben, schauen und hören gehören zum A1-Wortschatz; die Formen von говорить werden in beiden Prüfungen produktiv verlangt."
+            },
+            "prerequisites": [
+                "gr_a1_ru_vrb_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_vrb_003",
+            "category": "verbs_tenses",
+            "level": "A1",
+            "title": {
+                "de": "Häufige unregelmässige Verben als ganze Reihen"
+            },
+            "summary": {
+                "de": "Alltagsverben wie жить, есть, пить, хотеть, мочь, идти und ехать lernst du am besten als fertige Reihen."
+            },
+            "explanation": {
+                "de": "Diese Verben lernst du als Reihe, nicht als Regel: жить – живу, живёшь, живёт, живём, живёте, живут; есть im Sinn von essen – ем, ешь, ест, едим, едите, едят; пить – пью, пьёшь, пьёт, пьём, пьёте, пьют; хотеть – хочу, хочешь, хочет, хотим, хотите, хотят; мочь – могу, можешь, может, можем, можете, могут; идти – иду, идёшь, идёт, идём, идёте, идут; ехать – еду, едешь, едет, едем, едете, едут. Bei хотеть mischen sich zwei Muster: Singular mit ч, Plural ohne ч. Bei мочь wechseln г und ж. идти heisst «zu Fuss gehen», ехать «mit einem Fahrzeug fahren», jeweils in eine Richtung; die Gegenstücke ohne feste Richtung kommen später. Achtung: der Infinitiv есть (essen) ist nicht dasselbe wie есть in У меня есть книга (es gibt)."
+            },
+            "contrast": {
+                "de": "Deutsche starke Verben wechseln den Vokal («lesen – du liest»). Russische Sonderverben wechseln Konsonanten, fügen Buchstaben ein oder mischen zwei Endungsreihen. Ableiten hilft hier wenig; lerne die Reihen wie Vokabeln."
+            },
+            "examples": [
+                {
+                    "l1": "Wo wohnst du?",
+                    "l2": "Где ты живёшь?",
+                    "hint": {
+                        "de": "жить schiebt ein в ein: живёшь. Das ё ist immer betont."
+                    }
+                },
+                {
+                    "l1": "Ich esse Suppe.",
+                    "l2": "Я ем суп.",
+                    "hint": {
+                        "de": "есть (essen) hat die Reihe ем, ешь, ест, едим, едите, едят. Nicht mit есть «es gibt» verwechseln."
+                    }
+                },
+                {
+                    "l1": "Ich trinke Tee.",
+                    "l2": "Я пью чай.",
+                    "hint": {
+                        "de": "пь- mit Weichheitszeichen; die weiteren Endungen haben ё: пьёшь, пьёте."
+                    }
+                },
+                {
+                    "l1": "Ich will schlafen.",
+                    "l2": "Я хочу спать.",
+                    "hint": {
+                        "de": "Singular mit ч: хочу, хочешь, хочет; Plural ohne ч: хотим, хотите, хотят."
+                    }
+                },
+                {
+                    "l1": "Ich kann Russisch sprechen.",
+                    "l2": "Я могу говорить по-русски.",
+                    "hint": {
+                        "de": "мочь wechselt г und ж: могу, aber можешь. Nach мочь steht der Infinitiv."
+                    }
+                },
+                {
+                    "l1": "Ich gehe zu Fuss.",
+                    "l2": "Я иду пешком.",
+                    "hint": {
+                        "de": "идти heisst «zu Fuss gehen» in eine Richtung; пешком heisst «zu Fuss»."
+                    }
+                },
+                {
+                    "l1": "Ich fahre mit dem Auto.",
+                    "l2": "Я еду на машине.",
+                    "hint": {
+                        "de": "ехать heisst «mit einem Fahrzeug fahren». Verkehrsmittel stehen mit на plus Präpositiv."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я хотю спать.",
+                "correct": "Я хочу спать.",
+                "why": "Die Endung wird wie bei einem regelmässigen Verb an den Stamm gehängt. хотеть hat im Singular ч: хочу, хочешь, хочет."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die richtige Form ein: Ты ... чай или кофе? (пить)"
+                },
+                "solution": "Ты пьёшь чай или кофе?",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Diese Verben sind A1-Kernwortschatz in telc Russisch A1 und TORFL Elementary; gefragt werden meist die Formen für я, ты und вы, die übrigen Formen eher rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_vrb_001",
+                "gr_a1_ru_vrb_002"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_vrb_004",
+            "category": "verbs_tenses",
+            "level": "A1",
+            "title": {
+                "de": "Vergangenheit mit -л: Genus statt Person"
+            },
+            "summary": {
+                "de": "Die Vergangenheit richtet sich nach Genus und Numerus des Subjekts: читал, читала, читало, читали. Ein Hilfsverb gibt es nicht."
+            },
+            "explanation": {
+                "de": "Die Vergangenheit bildest du aus dem Infinitivstamm plus -л, -ла, -ло, -ли: читать wird zu читал (männlich), читала (weiblich), читало (sächlich), читали (Plural). Entscheidend ist das Genus des Subjekts, nicht die Person: Ein Mann sagt Я читал, eine Frau sagt Я читала. Ein Hilfsverb gibt es nicht, und eine einzige Form deckt deutsches Präteritum, Perfekt und Plusquamperfekt ab. Sonderformen lernst du als Formel: быть – был, была, было, были; идти – шёл, шла, шли; мочь – мог, могла. Bei unpersönlichen Sätzen steht die sächliche Form: Было холодно."
+            },
+            "contrast": {
+                "de": "Deutsch bildet das Perfekt mit haben oder sein plus Partizip («habe gelesen») und kennt daneben das Präteritum. Russisch hat eine einzige Form ohne Hilfsverb. Neu für dich ist das Genus: Die Vergangenheit verrät, ob ein Mann oder eine Frau spricht."
+            },
+            "examples": [
+                {
+                    "l1": "Ich habe ein Buch gelesen.",
+                    "l2": "Я читал книгу.",
+                    "hint": {
+                        "de": "Ein Mann sagt читал. Kein Hilfsverb «habe»."
+                    }
+                },
+                {
+                    "l1": "Ich habe ein Buch gelesen.",
+                    "l2": "Я читала книгу.",
+                    "hint": {
+                        "de": "Eine Frau sagt читала. Das Genus der sprechenden Person entscheidet."
+                    }
+                },
+                {
+                    "l1": "Anna hat gearbeitet.",
+                    "l2": "Анна работала.",
+                    "hint": {
+                        "de": "Weibliches Subjekt, also die Endung -ла."
+                    }
+                },
+                {
+                    "l1": "Wir haben gesprochen.",
+                    "l2": "Мы говорили.",
+                    "hint": {
+                        "de": "Plural: Endung -ли, unabhängig vom Genus."
+                    }
+                },
+                {
+                    "l1": "Es war kalt.",
+                    "l2": "Было холодно.",
+                    "hint": {
+                        "de": "Bei unpersönlichen Sätzen steht die sächliche Form -о."
+                    }
+                },
+                {
+                    "l1": "Ich war zu Hause.",
+                    "l2": "Я был дома.",
+                    "hint": {
+                        "de": "быть hat die Vergangenheit был, была, было, были. Hier erscheint «sein» also doch."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Анна читал книгу.",
+                "correct": "Анна читала книгу.",
+                "why": "Die deutsche Vergangenheit zeigt kein Genus. Im Russischen richtet sich die Endung nach dem Subjekt: Анна ist weiblich, also читала."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die Vergangenheitsform ein: Мария ... письмо (читать)."
+                },
+                "solution": "Мария читала письмо.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Vergangenheit auf -л ist in beiden A1-Prüfungen produktiv Pflicht, einschliesslich был und byla; das Genus der sprechenden Person wird mündlich mitbewertet."
+            },
+            "prerequisites": [
+                "gr_a1_ru_vrb_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_vrb_005",
+            "category": "verbs_tenses",
+            "level": "A1",
+            "title": {
+                "de": "Zukunft mit буду plus Infinitiv"
+            },
+            "summary": {
+                "de": "Die zusammengesetzte Zukunft lautet буду, будешь, будет, будем, будете, будут plus Infinitiv des imperfektiven Verbs."
+            },
+            "explanation": {
+                "de": "Nach einer Form von быть steht der Infinitiv eines imperfektiven Verbs: Я буду читать, Мы будем говорить. буду kann auch allein stehen: Завтра я буду дома heisst «morgen werde ich zu Hause sein». Daneben gibt es eine einfache Zukunft: Die Präsensform eines perfektiven Verbs bedeutet schon Zukunft, Я прочитаю heisst «ich werde zu Ende lesen». Auf A1 bildest du aktiv die Zukunft mit буду; die perfektive Zukunft erkennst du nur."
+            },
+            "contrast": {
+                "de": "Deutsch macht es genauso: werden plus Infinitiv. Der Unterschied liegt im Infinitiv: Deutsch hat nur einen, Russisch verlangt nach буду den imperfektiven. Eine Form wie буду прочитать ist falsch."
+            },
+            "examples": [
+                {
+                    "l1": "Ich werde lesen.",
+                    "l2": "Я буду читать.",
+                    "hint": {
+                        "de": "буду plus Infinitiv, wie deutsch «werden plus Infinitiv»."
+                    }
+                },
+                {
+                    "l1": "Wir werden Russisch sprechen.",
+                    "l2": "Мы будем говорить по-русски.",
+                    "hint": {
+                        "de": "будем ist die мы-Form von быть."
+                    }
+                },
+                {
+                    "l1": "Wirst du arbeiten?",
+                    "l2": "Ты будешь работать?",
+                    "hint": {
+                        "de": "Frage nur durch Intonation, die Reihenfolge bleibt gleich."
+                    }
+                },
+                {
+                    "l1": "Morgen werde ich zu Hause sein.",
+                    "l2": "Завтра я буду дома.",
+                    "hint": {
+                        "de": "Auch ohne zweites Verb: буду heisst hier «werde sein»."
+                    }
+                },
+                {
+                    "l1": "Ich werde den Brief zu Ende lesen.",
+                    "l2": "Я прочитаю письмо.",
+                    "hint": {
+                        "de": "Die Präsensform eines perfektiven Verbs hat zukünftige Bedeutung. Auf A1 nur erkennen, nicht selbst bilden."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я буду прочитать книгу.",
+                "correct": "Я буду читать книгу.",
+                "why": "Deutsch hat nur einen Infinitiv («lesen»). Nach буду steht im Russischen der imperfektive Infinitiv; прочитать ist perfektiv und passt nicht dazu."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Bilde die Zukunft: «Wir werden zu Hause arbeiten.»"
+                },
+                "solution": "Мы будем работать дома.",
+                "accepted": [
+                    "Мы будем дома работать.",
+                    "Будем работать дома."
+                ]
+            },
+            "exam_focus": {
+                "de": "Pläne und Absichten mit буду plus Infinitiv sind in telc Russisch A1 und TORFL Elementary produktiv gefragt; die perfektive Zukunft wird meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_vrb_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_asp_001",
+            "category": "verb_aspect",
+            "level": "A1",
+            "title": {
+                "de": "Aspekt: Prozess oder Ergebnis"
+            },
+            "summary": {
+                "de": "Fast jedes russische Verb gehört zu einem Paar: imperfektiv für Prozess und Wiederholung, perfektiv für Ergebnis und einmalige Handlung."
+            },
+            "explanation": {
+                "de": "Der imperfektive Partner nennt den Prozess, die Dauer, die Wiederholung oder bloss die Tatsache: делать, читать, писать. Der perfektive Partner nennt das Ergebnis, den Abschluss oder eine einmalige Handlung: сделать, прочитать, написать. Meist entsteht er mit einem Präfix: читать – прочитать, писать – написать, делать – сделать. Aspekt ist keine Zeitform: Beide Partner haben eine Vergangenheit, und der perfektive Partner hat keine echte Gegenwart, seine Präsensform bedeutet Zukunft. Auf A1 lernst du die Paare wie zwei Vokabeln."
+            },
+            "contrast": {
+                "de": "Deutsch hat keine Aspektkategorie und drückt dasselbe mit Adverbien und Zeitformen aus: «ich lese gerade», «ich lese jeden Tag», «ich habe das Buch zu Ende gelesen». Im Russischen steckt diese Information im Verb, du wählst also nicht nur die Zeit, sondern das Verb."
+            },
+            "examples": [
+                {
+                    "l1": "Ich lese jeden Tag.",
+                    "l2": "Я читаю каждый день.",
+                    "hint": {
+                        "de": "Wiederholung, deshalb imperfektiv читать. каждый день ist ein Signalwort für Wiederholung."
+                    }
+                },
+                {
+                    "l1": "Ich habe das Buch zu Ende gelesen.",
+                    "l2": "Я прочитал книгу.",
+                    "hint": {
+                        "de": "Ergebnis, deshalb perfektiv прочитать. Im Deutschen zeigt «zu Ende» das Ergebnis, im Russischen das Verb selbst."
+                    }
+                },
+                {
+                    "l1": "Ich mache die Aufgabe.",
+                    "l2": "Я делаю задание.",
+                    "hint": {
+                        "de": "Der Vorgang läuft: imperfektiv делать."
+                    }
+                },
+                {
+                    "l1": "Ich werde die Aufgabe fertig machen.",
+                    "l2": "Я сделаю задание.",
+                    "hint": {
+                        "de": "сделать ist perfektiv; die Präsensform bedeutet Zukunft mit Ergebnis."
+                    }
+                },
+                {
+                    "l1": "Er schreibt einen Brief.",
+                    "l2": "Он пишет письмо.",
+                    "hint": {
+                        "de": "писать ist imperfektiv. Beachte den Wechsel von с zu ш: писать, aber пишу, пишешь."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Каждый день я прочитаю книгу.",
+                "correct": "Каждый день я читаю книгу.",
+                "why": "Im Deutschen genügt «jeden Tag» plus Präsens. Wiederholung verlangt im Russischen das imperfektive Verb; прочитаю bedeutet eine einmalige Handlung in der Zukunft."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Wähle das passende Verb für «Ich habe den Brief schon fertig geschrieben»: писать oder написать?"
+                },
+                "solution": "Я уже написал письмо.",
+                "accepted": [
+                    "Я уже написала письмо."
+                ]
+            },
+            "exam_focus": {
+                "de": "Auf A1 ist der Aspekt in telc Russisch A1 und TORFL Elementary überwiegend rezeptiv geprüft; produktiv genügen wenige Standardpaare wie делать/сделать und читать/прочитать."
+            },
+            "prerequisites": [
+                "gr_a1_ru_vrb_001",
+                "gr_a1_ru_vrb_004"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_asp_002",
+            "category": "verb_aspect",
+            "level": "A1",
+            "title": {
+                "de": "Aspekt im Alltag und Signalwörter"
+            },
+            "summary": {
+                "de": "часто, каждый день und долго begleiten den Imperfektiv; уже, наконец und сразу begleiten häufig den Perfektiv."
+            },
+            "explanation": {
+                "de": "Signalwörter helfen bei der Wahl. Für imperfektiv sprechen часто (oft), каждый день (jeden Tag), обычно (gewöhnlich), всегда (immer), долго (lange) und ещё (noch). Für perfektiv sprechen häufig уже (schon, mit Ergebnis), наконец (endlich), сразу (sofort) und вдруг (plötzlich). In der Vergangenheit heisst читал «las, habe gelesen» als Vorgang, прочитал «habe fertig gelesen». In der Zukunft heisst буду читать «werde lesen», прочитаю «werde fertig lesen». Die Signalwörter sind Tendenzen, keine Gesetze: уже steht auch mit imperfektiv, wenn es um Erfahrung geht, etwa Я уже читал эту книгу."
+            },
+            "contrast": {
+                "de": "Deutsch benutzt für beide Fälle dasselbe Verb und zeigt den Unterschied mit Wörtern wie «lange», «schon» oder «zu Ende». Im Russischen wechselt das Verb. Wer nur die Signalwörter übersetzt, wählt oft den falschen Partner."
+            },
+            "examples": [
+                {
+                    "l1": "Ich lese oft abends.",
+                    "l2": "Я часто читаю вечером.",
+                    "hint": {
+                        "de": "часто verlangt imperfektiv, weil es um Wiederholung geht."
+                    }
+                },
+                {
+                    "l1": "Ich habe lange gelesen.",
+                    "l2": "Я долго читал.",
+                    "hint": {
+                        "de": "долго betont die Dauer, also imperfektiv."
+                    }
+                },
+                {
+                    "l1": "Ich habe das Buch schon zu Ende gelesen.",
+                    "l2": "Я уже прочитал книгу.",
+                    "hint": {
+                        "de": "уже plus Ergebnis: perfektiv."
+                    }
+                },
+                {
+                    "l1": "Ich werde jeden Tag lesen.",
+                    "l2": "Я буду читать каждый день.",
+                    "hint": {
+                        "de": "Zukunft mit Wiederholung: буду plus imperfektiver Infinitiv."
+                    }
+                },
+                {
+                    "l1": "Ich werde das Buch morgen zu Ende lesen.",
+                    "l2": "Я прочитаю книгу завтра.",
+                    "hint": {
+                        "de": "Perfektive Präsensform als Zukunft mit Ergebnis."
+                    }
+                },
+                {
+                    "l1": "Ich lese noch.",
+                    "l2": "Я ещё читаю.",
+                    "hint": {
+                        "de": "ещё heisst «noch» und passt zum laufenden Vorgang. щ ist weich und lang."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я долго прочитал книгу.",
+                "correct": "Я долго читал книгу.",
+                "why": "Deutsch nimmt für Dauer und Ergebnis dieselbe Verbform. долго betont die Dauer und passt zum imperfektiven читал; прочитал nennt nur das Ergebnis."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Wähle die passende Zukunft für «Ich werde jeden Tag Russisch sprechen»: буду говорить oder поговорю?"
+                },
+                "solution": "Я буду говорить по-русски каждый день.",
+                "accepted": [
+                    "Буду говорить по-русски каждый день.",
+                    "Я каждый день буду говорить по-русски."
+                ]
+            },
+            "exam_focus": {
+                "de": "In telc Russisch A1 und TORFL Elementary wird der Aspekt über Signalwörter meist nur rezeptiv geprüft; produktiv reichen Standardpaare und die Zukunft mit буду."
+            },
+            "prerequisites": [
+                "gr_a1_ru_asp_001",
+                "gr_a1_ru_vrb_004",
+                "gr_a1_ru_vrb_005"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cas_001",
+            "category": "cases",
+            "level": "A1",
+            "title": {
+                "de": "Die sechs Kasus im Überblick"
+            },
+            "summary": {
+                "de": "Russisch hat sechs Kasus. Auf A1 brauchst du aktiv Nominativ, Akkusativ, Präpositiv und Genitiv, Dativ und Instrumental vor allem rezeptiv."
+            },
+            "explanation": {
+                "de": "Nominativ (кто? что?) ist die Grundform und das Subjekt. Genitiv (кого? чего?) zeigt Besitz, Verneinung und Mengen und steht nach vielen Präpositionen. Dativ (кому? чему?) nennt die betroffene Person und steht nach к und по. Akkusativ (кого? что?) ist das direkte Objekt und die Richtung nach в und на. Instrumental (кем? чем?) nennt Mittel, Begleitung und Beruf, unter anderem nach с, под, над, перед und zwischen? zwischen heisst между. Präpositiv (о ком? о чём?) steht immer mit einer Präposition, für Ort und Thema. Für A1 gilt: Nominativ, Akkusativ, Präpositiv und Genitiv aktiv, Dativ und Instrumental rezeptiv plus feste Formeln. Weil der Kasus die Rollen trägt, ist die Wortstellung frei."
+            },
+            "contrast": {
+                "de": "Deutsch hat vier Kasus und zeigt sie vor allem am Artikel: der, dem, den, des; das Nomen bleibt oft gleich. Russisch hat keine Artikel und sechs Kasus, und die Endung sitzt am Nomen selbst sowie an Adjektiv, Pronomen und Zahlwort. Der Genitiv ist im Russischen viel häufiger als im gesprochenen Deutsch, wo man oft «von» benutzt."
+            },
+            "examples": [
+                {
+                    "l1": "Das ist mein Bruder.",
+                    "l2": "Это мой брат.",
+                    "hint": {
+                        "de": "Nominativ, die Grundform: брат."
+                    }
+                },
+                {
+                    "l1": "Das ist das Buch des Bruders.",
+                    "l2": "Это книга брата.",
+                    "hint": {
+                        "de": "Genitiv брата zeigt den Besitzer, wie deutsch «des Bruders»."
+                    }
+                },
+                {
+                    "l1": "Ich gebe dem Bruder ein Buch.",
+                    "l2": "Я даю брату книгу.",
+                    "hint": {
+                        "de": "Dativ брату für die empfangende Person, Endung -у."
+                    }
+                },
+                {
+                    "l1": "Ich sehe den Bruder.",
+                    "l2": "Я вижу брата.",
+                    "hint": {
+                        "de": "Akkusativ; bei belebten Maskulina sieht er aus wie der Genitiv."
+                    }
+                },
+                {
+                    "l1": "Ich spreche mit dem Bruder.",
+                    "l2": "Я говорю с братом.",
+                    "hint": {
+                        "de": "Instrumental братом nach с für «mit»."
+                    }
+                },
+                {
+                    "l1": "Ich denke an den Bruder.",
+                    "l2": "Я думаю о брате.",
+                    "hint": {
+                        "de": "Präpositiv брате nach о; dieser Kasus steht immer mit einer Präposition."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я вижу брат.",
+                "correct": "Я вижу брата.",
+                "why": "Im Deutschen trägt der Artikel den Fall («den Bruder»), das Nomen bleibt unverändert. Ohne Artikel muss im Russischen das Nomen die Endung tragen."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze die Form nach о: Мы говорим о ... (брат)."
+                },
+                "solution": "Мы говорим о брате.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Nominativ, Akkusativ, Präpositiv und Genitiv werden in telc Russisch A1 und TORFL Elementary produktiv erwartet; Dativ und Instrumental sind meist nur rezeptiv geprüft, ausser in Formeln wie Мне нравится und с молоком."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001",
+                "gr_a1_ru_nou_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cas_002",
+            "category": "cases",
+            "level": "A1",
+            "title": {
+                "de": "Akkusativ: das direkte Objekt"
+            },
+            "summary": {
+                "de": "Feminine Nomen auf -а und -я ändern zu -у und -ю; unbelebte Maskulina und Neutra bleiben wie der Nominativ."
+            },
+            "explanation": {
+                "de": "Der Akkusativ markiert das direkte Objekt und die Richtung nach в und на. Feminine Nomen auf -а ändern zu -у, auf -я zu -ю: книга wird zu книгу, семья zu семью, неделя zu неделю. Unbelebte Maskulina und alle Neutra bleiben wie der Nominativ: дом, стол, окно, море. Feminine Nomen auf -ь bleiben ebenfalls gleich: тетрадь. Bei belebten Maskulina sieht der Akkusativ aus wie der Genitiv: Я вижу брата, Я вижу студента; merke dir solche Wörter als Einzelform. Der Akkusativ Plural bleibt auf A1 rezeptiv."
+            },
+            "contrast": {
+                "de": "Im Deutschen siehst du den Akkusativ am Artikel («der Hund» wird «den Hund»), das Nomen ändert sich kaum. Im Russischen ändert sich die Endung des Nomens, und bei belebten Maskulina fallen Akkusativ und Genitiv zusammen, was Deutsch nie tut."
+            },
+            "examples": [
+                {
+                    "l1": "Ich lese ein Buch.",
+                    "l2": "Я читаю книгу.",
+                    "hint": {
+                        "de": "книга wird zu книгу: -а wird zu -у."
+                    }
+                },
+                {
+                    "l1": "Ich sehe das Haus.",
+                    "l2": "Я вижу дом.",
+                    "hint": {
+                        "de": "Unbelebt männlich: keine Änderung, Nominativ und Akkusativ sind gleich."
+                    }
+                },
+                {
+                    "l1": "Ich liebe Moskau.",
+                    "l2": "Я люблю Москву.",
+                    "hint": {
+                        "de": "Москва wird zu Москву, auch bei Städtenamen."
+                    }
+                },
+                {
+                    "l1": "Ich sehe den Bruder.",
+                    "l2": "Я вижу брата.",
+                    "hint": {
+                        "de": "Belebte Maskulina bilden den Akkusativ wie den Genitiv: брата. Als Einzelform merken."
+                    }
+                },
+                {
+                    "l1": "Ich gehe in die Schule.",
+                    "l2": "Я иду в школу.",
+                    "hint": {
+                        "de": "Nach в bedeutet Richtung Akkusativ: школа wird zu школу."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я читаю книга.",
+                "correct": "Я читаю книгу.",
+                "why": "Deutsch «das Buch» bleibt im Akkusativ gleich, nur der Artikel zeigt den Fall. Weil es im Russischen keinen Artikel gibt, braucht книга die Endung -у."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die Akkusativform ein: Я вижу ... (сестра)."
+                },
+                "solution": "Я вижу сестру.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Der Akkusativ Singular ist in beiden A1-Prüfungen produktiv Pflicht, besonders bei femininen Nomen und nach в und на für die Richtung; belebte Maskulina werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_001",
+                "gr_a1_ru_nou_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cas_003",
+            "category": "cases",
+            "level": "A1",
+            "title": {
+                "de": "Präpositiv: Ort und Thema mit Präposition"
+            },
+            "summary": {
+                "de": "Der Präpositiv steht nie allein, sondern immer nach einer Präposition: в Москве, на столе, о работе. Die häufigste Endung ist -е."
+            },
+            "explanation": {
+                "de": "в und на plus Präpositiv nennen den Ort, о plus Präpositiv das Thema. Die häufigste Endung ist -е: Москва – в Москве, школа – в школе, стол – на столе, работа – на работе, окно – на окне. Nomen auf -ия haben -ии: Россия – в России, Швейцария – в Швейцарии; Nomen auf -ие ebenfalls: здание – в здании. Weibliche Nomen auf -ь enden auf -и: тетрадь – в тетради. Einige Maskulina haben eine betonte Ortsform auf -у: в аэропорту, в лесу, на полу; lerne sie als Formel. Unveränderliche Fremdwörter bleiben gleich: в кафе, в метро, в такси."
+            },
+            "contrast": {
+                "de": "Deutsch benutzt nach «in» für den Ort den Dativ («in der Stadt»), Russisch einen eigenen Kasus, den es nur mit Präposition gibt. Verschmelzungen wie «im» oder «am» gibt es nicht. Ausserdem entspricht deutsches «in» manchmal russischem на: на работе, на почте, на улице."
+            },
+            "examples": [
+                {
+                    "l1": "Ich wohne in Moskau.",
+                    "l2": "Я живу в Москве.",
+                    "hint": {
+                        "de": "Москва wird zu Москве: Endung -е nach в für den Ort."
+                    }
+                },
+                {
+                    "l1": "Ich bin in der Schule.",
+                    "l2": "Я в школе.",
+                    "hint": {
+                        "de": "Kein «sein»: Я в школе. школа wird zu школе."
+                    }
+                },
+                {
+                    "l1": "Das Buch liegt auf dem Tisch.",
+                    "l2": "Книга лежит на столе.",
+                    "hint": {
+                        "de": "стол wird zu столе. Ort, also Präpositiv, nicht Akkusativ."
+                    }
+                },
+                {
+                    "l1": "Ich bin auf der Arbeit.",
+                    "l2": "Я на работе.",
+                    "hint": {
+                        "de": "Bei Arbeit, Post und Strasse steht на, nicht в. работа wird zu работе."
+                    }
+                },
+                {
+                    "l1": "Ich lebe in der Schweiz.",
+                    "l2": "Я живу в Швейцарии.",
+                    "hint": {
+                        "de": "Nomen auf -ия enden im Präpositiv auf -ии: Швейцария – в Швейцарии, ebenso Россия – в России."
+                    }
+                },
+                {
+                    "l1": "Wir sind im Café.",
+                    "l2": "Мы в кафе.",
+                    "hint": {
+                        "de": "кафе ist ein unveränderliches Fremdwort, die Form bleibt gleich. Kein verschmolzenes «im»."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я живу в Москва.",
+                "correct": "Я живу в Москве.",
+                "why": "Im Deutschen zeigt der Artikel den Fall («in der Stadt»), das Nomen bleibt gleich. Im Russischen muss das Nomen nach der Präposition die Endung -е tragen."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze die Form: Мы говорим о ... (школа)."
+                },
+                "solution": "Мы говорим о школе.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Ortsangaben mit в und на plus Präpositiv sind in telc Russisch A1 und TORFL Elementary produktiv Pflicht; Sonderformen wie в аэропорту und в России werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cas_004",
+            "category": "cases",
+            "level": "A1",
+            "title": {
+                "de": "Genitiv: Besitz, Verneinung, Mengen"
+            },
+            "summary": {
+                "de": "Der Genitiv zeigt den Besitzer, steht nach нет und nach Mengenwörtern sowie nach vielen Präpositionen."
+            },
+            "explanation": {
+                "de": "Der Genitiv zeigt zuerst den Besitzer und steht hinter dem Besitz: книга брата heisst «das Buch des Bruders». Maskulina und Neutra bekommen -а oder -я: брат – брата, стол – стола, окно – окна; Feminina -ы oder -и: книга – книги, семья – семьи. Zweitens steht der Genitiv nach нет: У меня нет времени. Drittens steht er nach Mengenwörtern und Behältern: много воды, чашка чая. Viertens verlangt ihn eine Reihe von Präpositionen: у, из, с, от, до, после, без, для. Nach den Zahlen 2 bis 4 folgt der Genitiv Singular, ab 5 der Genitiv Plural; diese Zahlregeln bleiben auf A1 rezeptiv."
+            },
+            "contrast": {
+                "de": "Deutsch markiert den Genitiv am Artikel («des Bruders») und ersetzt ihn im Gespräch oft durch «von». Russisch hat keinen Artikel und benutzt den Genitiv viel häufiger: nach «kein» (нет), nach Mengenwörtern und nach vielen Präpositionen, wo Deutsch Akkusativ oder Nominativ hätte."
+            },
+            "examples": [
+                {
+                    "l1": "Das ist das Buch meines Bruders.",
+                    "l2": "Это книга брата.",
+                    "hint": {
+                        "de": "брат wird zu брата. Der Besitzer steht hinter dem Besitz, ohne Präposition."
+                    }
+                },
+                {
+                    "l1": "Ich habe keine Zeit.",
+                    "l2": "У меня нет времени.",
+                    "hint": {
+                        "de": "Nach нет steht der Genitiv: время wird zu времени."
+                    }
+                },
+                {
+                    "l1": "Viel Wasser.",
+                    "l2": "Много воды.",
+                    "hint": {
+                        "de": "вода wird zu воды nach много."
+                    }
+                },
+                {
+                    "l1": "Eine Tasse Tee.",
+                    "l2": "Чашка чая.",
+                    "hint": {
+                        "de": "чай wird zu чая; Behälter plus Genitiv, ähnlich wie deutsch «eine Tasse Tee»."
+                    }
+                },
+                {
+                    "l1": "Fünf Bücher.",
+                    "l2": "Пять книг.",
+                    "hint": {
+                        "de": "Nach Zahlen ab 5 steht der Genitiv Plural: книги wird zu книг. Auf A1 nur erkennen."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "У меня нет время.",
+                "correct": "У меня нет времени.",
+                "why": "Im Deutschen bleibt «Zeit» nach «keine» im Akkusativ. Nach нет verlangt Russisch den Genitiv, also времени."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze den Genitiv: Это книга ... (сестра)."
+                },
+                "solution": "Это книга сестры.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Besitz, нет plus Genitiv und Mengen mit Genitiv sind in beiden A1-Prüfungen produktiv; die Genitiv-Plural-Formen nach Zahlen ab 5 werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_001",
+                "gr_a1_ru_cas_002"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cas_005",
+            "category": "cases",
+            "level": "A1",
+            "title": {
+                "de": "Dativ: die betroffene Person"
+            },
+            "summary": {
+                "de": "Der Dativ nennt die Person, die etwas erlebt, braucht oder empfängt: Мне холодно, Мне 20 лет, Я звоню маме."
+            },
+            "explanation": {
+                "de": "Die Pronomen lauten мне, тебе, ему, ей, нам, вам, им. Nomen bekommen -у oder -ю im Maskulinum und Neutrum (брат – брату, врач – врачу) und -е im Femininum (мама – маме, сестра – сестре). Typische A1-Muster sind Мне холодно (mir ist kalt), Мне 20 лет (ich bin 20), Мне нравится Москва (mir gefällt Moskau), Я звоню маме (ich rufe Mama an) und Я даю брату книгу (ich gebe dem Bruder ein Buch). Nach к steht der Dativ für ein Ziel bei Personen: к врачу. по plus Dativ erkennst du nur, zum Beispiel по улице."
+            },
+            "contrast": {
+                "de": "«Mir ist kalt» und «mir gefällt» kennst du schon im Dativ, das hilft. Neu ist das Alter: Deutsch «Ich bin 20» hat ein Subjekt im Nominativ, Russisch sagt «mir sind 20 Jahre». Manche Verben wechseln ausserdem den Fall: deutsch «jemanden anrufen» mit Akkusativ, russisch звонить mit Dativ."
+            },
+            "examples": [
+                {
+                    "l1": "Mir ist kalt.",
+                    "l2": "Мне холодно.",
+                    "hint": {
+                        "de": "я wird zu мне. Wie im Deutschen «mir ist kalt», nur ohne «ist»."
+                    }
+                },
+                {
+                    "l1": "Ich bin 20 Jahre alt.",
+                    "l2": "Мне 20 лет.",
+                    "hint": {
+                        "de": "Wörtlich «mir sind 20 Jahre», gelesen мне двадцать лет. Kein Verb «sein» und kein я."
+                    }
+                },
+                {
+                    "l1": "Mir gefällt Moskau.",
+                    "l2": "Мне нравится Москва.",
+                    "hint": {
+                        "de": "Die Person steht im Dativ, die Sache im Nominativ, genau wie bei deutsch «mir gefällt»."
+                    }
+                },
+                {
+                    "l1": "Ich rufe Mama an.",
+                    "l2": "Я звоню маме.",
+                    "hint": {
+                        "de": "звонить verlangt Dativ: мама wird zu маме. Im Deutschen steht der Akkusativ."
+                    }
+                },
+                {
+                    "l1": "Ich gehe zum Arzt.",
+                    "l2": "Я иду к врачу.",
+                    "hint": {
+                        "de": "к plus Dativ: врач wird zu врачу. Kein verschmolzenes «zum»."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я двадцать лет.",
+                "correct": "Мне 20 лет.",
+                "why": "«Ich bin 20» wird mit я im Nominativ übertragen. Im Russischen steht die Person im Dativ und das Verb «sein» entfällt."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze: «Mir gefällt die Schule.»"
+                },
+                "solution": "Мне нравится школа.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Formeln Мне холодно, Мне ... лет, Мне нравится und к plus Dativ sind in telc Russisch A1 und TORFL Elementary produktiv wichtig; die übrigen Dativformen bleiben meist rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cas_006",
+            "category": "cases",
+            "level": "A1",
+            "title": {
+                "de": "Instrumental: mit wem, womit, als was"
+            },
+            "summary": {
+                "de": "Der Instrumental steht nach с für «mit» und bei Berufen nach «arbeiten als»: с молоком, с братом, работаю врачом."
+            },
+            "explanation": {
+                "de": "Der Instrumental nennt Mittel und Begleitung und steht nach с für «mit»: кофе с молоком, Я говорю с братом. Maskulina und Neutra haben -ом oder -ем: брат – братом, стол – столом, море – морем; Feminina -ой oder -ей: мама – мамой, семья – семьёй. Nach arbeiten und nach был steht der Beruf im Instrumental: Я работаю врачом, Я был студентом. Die Präpositionen под, над, перед und между verlangen ebenfalls den Instrumental, etwa под столом (unter dem Tisch); sie bleiben auf A1 rezeptiv. Die Pronomen lauten мной, тобой, им, ей, нами, вами, ими."
+            },
+            "contrast": {
+                "de": "Deutsch sagt «mit» plus Dativ («mit dem Bruder»), Russisch с plus Instrumental mit eigenen Endungen. Auch «als Arzt» wird anders gelöst: Deutsch benutzt den Nominativ, Russisch den Instrumental. Im Präsens ohne Verb bleibt es bei Я студент."
+            },
+            "examples": [
+                {
+                    "l1": "Kaffee mit Milch.",
+                    "l2": "Кофе с молоком.",
+                    "hint": {
+                        "de": "молоко wird zu молоком. Unbetontes о klingt wie a, betont ist nur die letzte Silbe."
+                    }
+                },
+                {
+                    "l1": "Ich spreche mit dem Bruder.",
+                    "l2": "Я говорю с братом.",
+                    "hint": {
+                        "de": "брат wird zu братом, Endung -ом nach с für «mit»."
+                    }
+                },
+                {
+                    "l1": "Ich arbeite als Arzt.",
+                    "l2": "Я работаю врачом.",
+                    "hint": {
+                        "de": "Berufe stehen nach работать im Instrumental: врач wird zu врачом. Im Deutschen «als Arzt»."
+                    }
+                },
+                {
+                    "l1": "Ich gehe mit Mama.",
+                    "l2": "Я иду с мамой.",
+                    "hint": {
+                        "de": "мама wird zu мамой, weibliche Endung -ой."
+                    }
+                },
+                {
+                    "l1": "Ich war Student.",
+                    "l2": "Я был студентом.",
+                    "hint": {
+                        "de": "Nach был steht der Beruf im Instrumental. Im Präsens ohne Verb: Я студент."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я говорю с брату.",
+                "correct": "Я говорю с братом.",
+                "why": "Deutsch «mit» steht mit Dativ, und diese Form wird übertragen. Nach с für «mit» verlangt Russisch den Instrumental: братом."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze die Form nach с: Я пью чай с ... (молоко)."
+                },
+                "solution": "Я пью чай с молоком.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "с plus Instrumental für «mit» und работать plus Beruf sind in beiden A1-Prüfungen produktiv nützlich; под, над, перед und между werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_001",
+                "gr_a1_ru_cas_004"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_nou_001",
+            "category": "nouns_articles",
+            "level": "A1",
+            "title": {
+                "de": "Genus an der Endung erkennen"
+            },
+            "summary": {
+                "de": "Konsonant am Ende ist meist männlich, -а und -я weiblich, -о und -е sächlich; bei -ь musst du das Genus mitlernen."
+            },
+            "explanation": {
+                "de": "Ein Konsonant am Ende ist männlich: дом, стол, город. -а oder -я ist weiblich: книга, семья, неделя. -о oder -е ist sächlich: окно, море, письмо. Bei -ь ist beides möglich: день ist männlich, дверь und тетрадь sind weiblich; solche Wörter lernst du mit Genus. Ausnahmen: папа, дедушка und мужчина sind männlich trotz -а, кофе ist in der Standardsprache männlich, имя und время sind sächlich. Das Genus ist wichtig, weil Adjektive, Begleiter und die Vergangenheit sich danach richten."
+            },
+            "contrast": {
+                "de": "Deutsch zeigt das Genus am Artikel der, die, das; Russisch hat keinen Artikel und zeigt es an der Endung. Die Zuordnung stimmt oft nicht überein: «das Buch» ist книга (weiblich), «der Hund» ist собака (weiblich), «die Milch» ist молоко (sächlich). Lerne deshalb jedes Nomen mit seinem Genus, nicht mit dem deutschen Artikel."
+            },
+            "examples": [
+                {
+                    "l1": "Das ist ein Haus.",
+                    "l2": "Это дом.",
+                    "hint": {
+                        "de": "дом endet auf einen Konsonanten und ist männlich, auch wenn «Haus» im Deutschen sächlich ist."
+                    }
+                },
+                {
+                    "l1": "Das ist ein Buch.",
+                    "l2": "Это книга.",
+                    "hint": {
+                        "de": "-а am Ende bedeutet weiblich. Deutsch «das Buch» ist sächlich, die Genera stimmen nicht überein."
+                    }
+                },
+                {
+                    "l1": "Das ist ein Fenster.",
+                    "l2": "Это окно.",
+                    "hint": {
+                        "de": "-о am Ende bedeutet sächlich."
+                    }
+                },
+                {
+                    "l1": "Das ist ein Tag.",
+                    "l2": "Это день.",
+                    "hint": {
+                        "de": "день ist männlich trotz ь. Das ь macht den Konsonanten weich; bei ь das Genus immer mitlernen."
+                    }
+                },
+                {
+                    "l1": "Das ist eine Tür.",
+                    "l2": "Это дверь.",
+                    "hint": {
+                        "de": "дверь ist weiblich trotz ь. Schreibe das Genus in deine Vokabelliste."
+                    }
+                },
+                {
+                    "l1": "Das ist mein Papa.",
+                    "l2": "Это мой папа.",
+                    "hint": {
+                        "de": "папа ist männlich, obwohl es auf -а endet; deshalb мой, nicht моя."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Это новый книга.",
+                "correct": "Это новая книга.",
+                "why": "Deutsch «das Buch» ist sächlich, und diese Zuordnung wird übertragen. книга ist im Russischen weiblich, deshalb новая."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die passende Form von мой ein: Это ... книга."
+                },
+                "solution": "Это моя книга.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Genus gehört zum Grundstoff beider A1-Prüfungen, weil Adjektive, Begleiter und die Vergangenheit davon abhängen; Sonderfälle wie кофе und имя werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_nou_002",
+            "category": "nouns_articles",
+            "level": "A1",
+            "title": {
+                "de": "Plural im Nominativ: -ы, -и, -а, -я"
+            },
+            "summary": {
+                "de": "Maskulina und Feminina bilden den Plural meist auf -ы oder -и; einige häufige Wörter haben betontes -а oder -я."
+            },
+            "explanation": {
+                "de": "Maskulina mit hartem Konsonanten haben -ы: стол – столы. Nach к, г, х sowie ж, ч, ш, щ schreibt man -и: книга – книги, ручка – ручки. Feminina auf -я und -ь haben -и: неделя – недели, тетрадь – тетради. Neutra auf -о haben -а, auf -е haben -я: окно – окна, море – моря. Häufige Wörter haben ein betontes -а oder -я: дом – дома, город – города, учитель – учителя, поезд – поезда. Sonderformen sind друг – друзья, человек – люди, ребёнок – дети, брат – братья. Der Genitiv Plural bleibt auf A1 rezeptiv."
+            },
+            "contrast": {
+                "de": "Deutsch bildet den Plural mit -e, -er, -n, -s oder Umlaut und ist kaum vorhersagbar. Russisch ist regelmässiger, weil Genus und Endung das Muster bestimmen; die betonten Formen auf -а musst du aber mitlernen. Artikel entfallen, im Deutschen wechselt jeder Artikel zu «die»."
+            },
+            "examples": [
+                {
+                    "l1": "Das sind Tische.",
+                    "l2": "Это столы.",
+                    "hint": {
+                        "de": "стол wird zu столы. ы ist ein eigener dunkler Vokal, nicht das deutsche i; die Zunge liegt weiter hinten."
+                    }
+                },
+                {
+                    "l1": "Das sind Bücher.",
+                    "l2": "Это книги.",
+                    "hint": {
+                        "de": "книга wird zu книги. Nach к schreibt man и, nicht ы."
+                    }
+                },
+                {
+                    "l1": "Das sind Hefte.",
+                    "l2": "Это тетради.",
+                    "hint": {
+                        "de": "тетрадь ist weiblich mit ь und bildet тетради."
+                    }
+                },
+                {
+                    "l1": "Das sind Häuser.",
+                    "l2": "Это дома.",
+                    "hint": {
+                        "de": "дом hat einen betonten Plural auf -а: дома. Solche Formen mitlernen."
+                    }
+                },
+                {
+                    "l1": "Das sind Freunde.",
+                    "l2": "Это друзья.",
+                    "hint": {
+                        "de": "Sonderform: друг wird zu друзья."
+                    }
+                },
+                {
+                    "l1": "Das sind Fenster.",
+                    "l2": "Это окна.",
+                    "hint": {
+                        "de": "Neutrum -о wird zu -а: окно – окна."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Это домы.",
+                "correct": "Это дома.",
+                "why": "Wer die häufigste Endung -ы wie eine deutsche Standardregel auf alles anwendet, liegt bei дом falsch. дом gehört zu den Wörtern mit betontem -а im Plural."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Bilde den Nominativ Plural von тетрадь."
+                },
+                "solution": "тетради",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Der Nominativ Plural der Alltagswörter wird in telc Russisch A1 und TORFL Elementary produktiv verlangt; Sonderformen wie друзья und дети gelten als Wortschatz, der Genitiv Plural bleibt rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_nou_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_nou_003",
+            "category": "nouns_articles",
+            "level": "A1",
+            "title": {
+                "de": "Russisch hat keine Artikel"
+            },
+            "summary": {
+                "de": "дом heisst «Haus», «ein Haus» oder «das Haus». Bestimmtheit kommt aus dem Kontext, aus этот oder aus der Wortstellung."
+            },
+            "explanation": {
+                "de": "Russisch hat keine Artikel, weder bestimmte noch unbestimmte. дом heisst «Haus», «ein Haus» oder «das Haus»; was gemeint ist, sagt der Kontext. Für «dieses» benutzt du этот, эта, это, эти, für «irgendein» какой-то. Это am Satzanfang heisst «das ist»: Это дом. Die Wortstellung hilft ebenfalls: Bekanntes steht eher vorn, Neues eher hinten. Die Zahl один ist kein Artikel; sie wird nur beim Zählen oder für «ein einziges» benutzt. Die grammatische Information, die im Deutschen am Artikel steht, steckt im Russischen in den Endungen."
+            },
+            "contrast": {
+                "de": "Deutsch verlangt fast immer einen Artikel und zeigt an ihm Kasus, Genus und Numerus. Diese Tabelle fällt im Russischen komplett weg, dafür musst du die Nomenendungen lernen. Wer «ein» mit один übersetzt, sagt versehentlich «ein einziges»."
+            },
+            "examples": [
+                {
+                    "l1": "Das ist ein Haus.",
+                    "l2": "Это дом.",
+                    "hint": {
+                        "de": "Kein Wort für «ein». это zeigt an: «das ist»."
+                    }
+                },
+                {
+                    "l1": "Das Haus ist gross.",
+                    "l2": "Дом большой.",
+                    "hint": {
+                        "de": "Kein Wort für «das». Aus dem Kontext ist klar, welches Haus gemeint ist."
+                    }
+                },
+                {
+                    "l1": "Ich lese ein Buch.",
+                    "l2": "Я читаю книгу.",
+                    "hint": {
+                        "de": "Auch «ein» entfällt; die Endung -у zeigt trotzdem das Objekt."
+                    }
+                },
+                {
+                    "l1": "Das ist irgendein Haus.",
+                    "l2": "Это какой-то дом.",
+                    "hint": {
+                        "de": "какой-то heisst «irgendein»; es ist kein Artikel, sondern ein eigenes Wort und wird nur bei Bedarf benutzt."
+                    }
+                },
+                {
+                    "l1": "Ich habe einen Bruder.",
+                    "l2": "У меня есть брат.",
+                    "hint": {
+                        "de": "Kein «ein» vor брат. есть zeigt an, dass es ihn gibt."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я читаю одну книгу.",
+                "correct": "Я читаю книгу.",
+                "why": "Das deutsche «ein» wird mit один übersetzt. Einen unbestimmten Artikel gibt es im Russischen nicht; один ist die Zahl «eins» und wird hier nicht benutzt."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze ohne Artikel: «Das ist eine neue Schule.»"
+                },
+                "solution": "Это новая школа.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "In beiden A1-Prüfungen wird erwartet, dass du Nomen ohne Artikel benutzt und Bestimmtheit über это, этот oder den Kontext ausdrückst."
+            },
+            "prerequisites": [
+                "gr_a1_ru_nou_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_det_001",
+            "category": "determiners_quantifiers",
+            "level": "A1",
+            "title": {
+                "de": "Mengenwörter mit Genitiv"
+            },
+            "summary": {
+                "de": "Nach много, мало, немного, несколько sowie nach Behälter- und Massangaben steht der Genitiv."
+            },
+            "explanation": {
+                "de": "Nach Mengenwörtern steht der Genitiv: много воды (viel Wasser), мало времени (wenig Zeit), немного сахара (ein wenig Zucker), несколько книг (einige Bücher). Bei unzählbaren Stoffen steht der Genitiv Singular, bei zählbaren Wörtern der Genitiv Plural. Auch Behälter und Massen verlangen den Genitiv: чашка чая, бутылка воды, килограмм яблок. сколько fragt «wie viel», die Preisfrage lautet Сколько это стоит? Die Genitiv-Plural-Formen lernst du auf A1 als fertige Formeln, nicht als Regel."
+            },
+            "contrast": {
+                "de": "Deutsch lässt das Nomen nach «viel» oder «wenig» unverändert («viel Wasser»), und einen Teilungsartikel gibt es nicht. Das ist eine Erleichterung; neu ist nur, dass das Nomen im Russischen eine Genitivendung bekommt."
+            },
+            "examples": [
+                {
+                    "l1": "Viel Wasser.",
+                    "l2": "Много воды.",
+                    "hint": {
+                        "de": "вода wird zu воды, Genitiv Singular nach много."
+                    }
+                },
+                {
+                    "l1": "Wenig Zeit.",
+                    "l2": "Мало времени.",
+                    "hint": {
+                        "de": "время wird zu времени; diese Sonderform als Formel lernen."
+                    }
+                },
+                {
+                    "l1": "Eine Tasse Tee.",
+                    "l2": "Чашка чая.",
+                    "hint": {
+                        "de": "Behälter plus Genitiv, ähnlich wie im Deutschen «eine Tasse Tee»."
+                    }
+                },
+                {
+                    "l1": "Eine Flasche Wasser.",
+                    "l2": "Бутылка воды.",
+                    "hint": {
+                        "de": "Auch bei Flüssigkeiten steht der Genitiv."
+                    }
+                },
+                {
+                    "l1": "Wie viel kostet das?",
+                    "l2": "Сколько это стоит?",
+                    "hint": {
+                        "de": "сколько heisst «wie viel»; dies ist die feste Frage nach dem Preis."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Много вода.",
+                "correct": "Много воды.",
+                "why": "Im Deutschen bleibt «Wasser» nach «viel» unverändert. много verlangt im Russischen den Genitiv: воды."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze: «ein wenig Zucker»."
+                },
+                "solution": "Немного сахара.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Mengen und Bestellungen mit Genitiv sind in telc Russisch A1 und TORFL Elementary produktiv wichtig, etwa im Dialog im Café oder Geschäft; die Preisfrage Сколько стоит? gehört zum Pflichtwortschatz."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_004",
+                "gr_a1_ru_nou_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_det_002",
+            "category": "determiners_quantifiers",
+            "level": "A1",
+            "title": {
+                "de": "Begleiter und Zahlen: Angleichung und Genitiv"
+            },
+            "summary": {
+                "de": "весь und каждый richten sich nach dem Genus; nach 2 bis 4 steht der Genitiv Singular, ab 5 der Genitiv Plural."
+            },
+            "explanation": {
+                "de": "Begleiter richten sich nach dem Nomen: весь, вся, всё, все (ganz) und каждый, каждая, каждое (jeder). Auch один hat vier Formen: один брат, одна книга, одно окно, одни часы. Bei Zahlen gilt: 1 passt sich an, 2 bis 4 verlangen den Genitiv Singular, ab 5 den Genitiv Plural. Vor weiblichen Nomen steht две, vor männlichen und sächlichen два: два брата, две книги, три книги, пять книг. Das Muster час – часа – часов zeigt die drei Zonen: один час, два часа, пять часов. Produktiv brauchst du die Zahlen 1 bis 10; höhere Zahlen und ihre Genitiv-Plural-Formen erkennst du nur."
+            },
+            "contrast": {
+                "de": "Deutsch «zwei Bücher» benutzt den Plural, Russisch sagt wörtlich «zwei des Buches» mit Genitiv Singular. Ausserdem hat deutsch «zwei» kein Genus, russisch unterscheidet два und две. Die Angleichung von jeder, jede, jedes kennst du dagegen schon."
+            },
+            "examples": [
+                {
+                    "l1": "Der ganze Tag.",
+                    "l2": "Весь день.",
+                    "hint": {
+                        "de": "день ist männlich, deshalb весь."
+                    }
+                },
+                {
+                    "l1": "Jeden Tag.",
+                    "l2": "Каждый день.",
+                    "hint": {
+                        "de": "каждый bei männlichem Nomen; каждый день ist eine feste Formel."
+                    }
+                },
+                {
+                    "l1": "Ein Buch.",
+                    "l2": "Одна книга.",
+                    "hint": {
+                        "de": "один wird an das Genus angepasst: одна bei weiblichen Nomen."
+                    }
+                },
+                {
+                    "l1": "Zwei Brüder.",
+                    "l2": "Два брата.",
+                    "hint": {
+                        "de": "Nach два steht der Genitiv Singular брата, nicht der Plural."
+                    }
+                },
+                {
+                    "l1": "Zwei Bücher.",
+                    "l2": "Две книги.",
+                    "hint": {
+                        "de": "книга ist weiblich, deshalb две statt два; dazu Genitiv Singular книги."
+                    }
+                },
+                {
+                    "l1": "Fünf Bücher.",
+                    "l2": "Пять книг.",
+                    "hint": {
+                        "de": "Ab 5 steht der Genitiv Plural книг. Auf A1 rezeptiv."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Два книги.",
+                "correct": "Две книги.",
+                "why": "Deutsch «zwei» hat kein Genus. Vor weiblichen Nomen steht russisch две, vor männlichen und sächlichen два."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze die richtige Form: два ... (час)."
+                },
+                "solution": "Два часа.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Zahlen 1 bis 10 mit Genitiv Singular und die Formeln mit час, часа, часов werden in beiden A1-Prüfungen produktiv erwartet; Zahlen ab 5 und ihre Genitiv-Plural-Formen sind meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_det_001",
+                "gr_a1_ru_nou_002"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_pro_001",
+            "category": "pronouns",
+            "level": "A1",
+            "title": {
+                "de": "Personalpronomen und Höflichkeit mit вы"
+            },
+            "summary": {
+                "de": "я, ты, он, она, оно, мы, вы, они; вы ist Plural und Höflichkeitsform und wird klein geschrieben."
+            },
+            "explanation": {
+                "de": "ты sagst zu einer Person, die du duzt; вы ist die Ihr-Form und gleichzeitig die höfliche Anrede an eine Person. вы wird klein geschrieben, ein grosses Вы steht nur in Briefen als Höflichkeitsgeste. Das Verb steht bei вы immer im Plural: Вы говорите. Für Sachen richtet sich das Pronomen nach dem Genus des Nomens: стол ist männlich, also он; книга ist weiblich, also она. оно ist selten, weil es wenige sächliche Nomen gibt. Die Pronomen werden normalerweise mitgesetzt; Weglassen ist möglich, aber nicht der Standard."
+            },
+            "contrast": {
+                "de": "Deutsch hat drei Anredeformen du, ihr, Sie, Russisch nur zwei: ты und вы. Deutsches «Sie» wird immer gross geschrieben, russisches вы nicht. Und anders als im Italienischen oder Spanischen lässt Russisch das Pronomen nicht einfach weg, obwohl die Endung die Person zeigt."
+            },
+            "examples": [
+                {
+                    "l1": "Ich wohne in Bern.",
+                    "l2": "Я живу в Берне.",
+                    "hint": {
+                        "de": "Bern heisst Берн, в Берне ist Präpositiv. Das Pronomen я steht normalerweise dabei."
+                    }
+                },
+                {
+                    "l1": "Du sprichst gut Russisch.",
+                    "l2": "Ты хорошо говоришь по-русски.",
+                    "hint": {
+                        "de": "ты für Freunde, Familie und Kinder."
+                    }
+                },
+                {
+                    "l1": "Sprechen Sie Deutsch?",
+                    "l2": "Вы говорите по-немецки?",
+                    "hint": {
+                        "de": "Höfliches вы mit der Pluralform говорите und klein geschrieben, anders als deutsches «Sie»."
+                    }
+                },
+                {
+                    "l1": "Ihr seid zu Hause.",
+                    "l2": "Вы дома.",
+                    "hint": {
+                        "de": "Dieselbe Form вы auch für «ihr»; Russisch unterscheidet nicht zwischen «ihr» und «Sie»."
+                    }
+                },
+                {
+                    "l1": "Die Tasche ist neu.",
+                    "l2": "Она новая.",
+                    "hint": {
+                        "de": "сумка ist weiblich, deshalb она. Für Sachen richtet sich das Pronomen nach dem Genus des Nomens."
+                    }
+                },
+                {
+                    "l1": "Wir sind Studenten.",
+                    "l2": "Мы студенты.",
+                    "hint": {
+                        "de": "Kein «sind»; студенты ist der Plural von студент."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Вы говорит по-русски?",
+                "correct": "Вы говорите по-русски?",
+                "why": "Weil deutsches «Sie» eine eigene Verbform hat, wird eine Singularform eingesetzt. вы verlangt immer die Pluralform, auch bei einer einzelnen höflich angeredeten Person."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Frage höflich: «Arbeiten Sie hier?»"
+                },
+                "solution": "Вы работаете здесь?",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Anrede mit вы plus Pluralform ist in telc Russisch A1 und TORFL Elementary prüfungsrelevant, besonders in Rollenspielen; ты wird in privaten Dialogen erwartet."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001",
+                "gr_a1_ru_vrb_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_pro_002",
+            "category": "pronouns",
+            "level": "A1",
+            "title": {
+                "de": "Objektpronomen mit Kasus"
+            },
+            "summary": {
+                "de": "Die Pronomen ändern ihre Form nach Kasus: меня, тебя, его, её, нас, вас, их. Die Stellung ist frei, sie kleben nicht am Verb."
+            },
+            "explanation": {
+                "de": "Für A1 brauchst du vor allem die Akkusativformen меня, тебя, его, её, нас, вас, их: Я вижу тебя und Я тебя вижу sind beide möglich. Das Pronomen wird nicht mit Bindestrich an das Verb angehängt. его, её und их sind unveränderlich, sie haben in allen Kasus dieselbe Form. Nach einer Präposition bekommt die dritte Person ein н: у него, с ней, о нём. Die Formel Как тебя зовут? fragt nach dem Namen, die Antwort lautet Меня зовут Анна. Weitere Kasusformen wie мне, тебе, о тебе erkennst du zunächst nur."
+            },
+            "contrast": {
+                "de": "Deutsch unterscheidet mich, dich, ihn und mir, dir, ihm ebenfalls, das Prinzip ist vertraut. Anders ist die freie Stellung und die Unveränderlichkeit von его, её, их, wo Deutsch weiter dekliniert («sein, seines, seinem»)."
+            },
+            "examples": [
+                {
+                    "l1": "Ich sehe dich.",
+                    "l2": "Я вижу тебя.",
+                    "hint": {
+                        "de": "ты wird im Akkusativ zu тебя; die Betonung liegt auf der letzten Silbe."
+                    }
+                },
+                {
+                    "l1": "Ich verstehe ihn.",
+                    "l2": "Я его понимаю.",
+                    "hint": {
+                        "de": "его ist unveränderlich; das г klingt wie w, man spricht «ево»."
+                    }
+                },
+                {
+                    "l1": "Ich liebe sie.",
+                    "l2": "Я люблю её.",
+                    "hint": {
+                        "de": "её bleibt in allen Kasus gleich; das ё ist immer betont."
+                    }
+                },
+                {
+                    "l1": "Siehst du uns?",
+                    "l2": "Ты нас видишь?",
+                    "hint": {
+                        "de": "нас kann auch vor dem Verb stehen; die Form ändert sich nicht."
+                    }
+                },
+                {
+                    "l1": "Wie heisst du?",
+                    "l2": "Как тебя зовут?",
+                    "hint": {
+                        "de": "Feste Formel, wörtlich «wie nennt man dich». тебя ist Akkusativ."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я вижу ты.",
+                "correct": "Я вижу тебя.",
+                "why": "Die Grundform wird wie im Deutschen «du» übernommen. Nach dem Verb steht der Akkusativ, also тебя statt ты."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze: «Ich verstehe dich nicht.»"
+                },
+                "solution": "Я тебя не понимаю.",
+                "accepted": [
+                    "Я не понимаю тебя."
+                ]
+            },
+            "exam_focus": {
+                "de": "Die Objektformen меня, тебя, нас, вас und die Formel Как тебя зовут? sind in beiden A1-Prüfungen produktiv Pflicht; die übrigen Kasusformen der Pronomen werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_pro_001",
+                "gr_a1_ru_cas_001",
+                "gr_a1_ru_cas_002"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_pro_003",
+            "category": "pronouns",
+            "level": "A1",
+            "title": {
+                "de": "Reflexive Verben auf -ся und себя"
+            },
+            "summary": {
+                "de": "Das deutsche «sich» steckt als Endung -ся am Verb: учиться, называться, нравиться. Nach einem Vokal steht -сь."
+            },
+            "explanation": {
+                "de": "Was im Deutschen das eigene Wort «sich» ist, ist im Russischen eine Endung am Verb: -ся nach einem Konsonanten, -сь nach einem Vokal. учиться ergibt Я учусь, Он учится, Мы учимся, Вы учитесь. Häufige A1-Verben dieser Art sind учиться (lernen, studieren), заниматься (sich beschäftigen), нравиться (gefallen), называться (heissen, für Sachen) und бояться (Angst haben). Nicht jedes -ся-Verb ist reflexiv im Sinn von «sich selbst»: Мне нравится город heisst «mir gefällt die Stadt». Für Personen fragst du mit звать: Как тебя зовут? – Меня зовут Анна; für Sachen mit называться: Как называется эта улица? Das Pronomen себя hat keinen Nominativ; du triffst es in Formeln wie Он говорит о себе (er spricht über sich)."
+            },
+            "contrast": {
+                "de": "Deutsch benutzt für alle Personen dasselbe unveränderliche Wort «sich» neben dem Verb. Russisch hängt eine Endung an das Verb, und diese Endung wechselt zwischen -ся und -сь. Ausserdem bedeuten viele -ся-Verben etwas anderes als ihr deutsches Spiegelbild, etwa нравиться = «gefallen»."
+            },
+            "examples": [
+                {
+                    "l1": "Ich studiere in Moskau.",
+                    "l2": "Я учусь в Москве.",
+                    "hint": {
+                        "de": "Nach dem Vokal у steht -сь: учусь, nicht учуся."
+                    }
+                },
+                {
+                    "l1": "Er lernt gut.",
+                    "l2": "Он учится хорошо.",
+                    "hint": {
+                        "de": "Nach dem Konsonanten т steht -ся; die Endung -тся spricht man wie «ца»."
+                    }
+                },
+                {
+                    "l1": "Wie heisst du?",
+                    "l2": "Как тебя зовут?",
+                    "hint": {
+                        "de": "Für Personen benutzt man звать, nicht называться."
+                    }
+                },
+                {
+                    "l1": "Ich heisse Anna.",
+                    "l2": "Меня зовут Анна.",
+                    "hint": {
+                        "de": "меня ist die Akkusativform von я, wörtlich «mich nennt man Anna»."
+                    }
+                },
+                {
+                    "l1": "Mir gefällt die Stadt.",
+                    "l2": "Мне нравится город.",
+                    "hint": {
+                        "de": "нравиться ist ein -ся-Verb, bedeutet aber «gefallen»; die Person steht im Dativ."
+                    }
+                },
+                {
+                    "l1": "Wie heisst diese Strasse?",
+                    "l2": "Как называется эта улица?",
+                    "hint": {
+                        "de": "Für Sachen benutzt man называться. улица ist weiblich, deshalb эта."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я нравлю Москву.",
+                "correct": "Мне нравится Москва.",
+                "why": "Deutsch «Ich mag Moskau» hat ein Subjekt im Nominativ. нравиться funktioniert wie «gefallen»: die Person im Dativ, die Sache im Nominativ."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die richtige Form ein: Я ... в школе (учиться)."
+                },
+                "solution": "Я учусь в школе.",
+                "accepted": [
+                    "Я в школе учусь."
+                ]
+            },
+            "exam_focus": {
+                "de": "учусь, нравится, Меня зовут und Как называется? sind A1-Formeln in telc Russisch A1 und TORFL Elementary; die vollständige -ся-Konjugation und себя in allen Kasus bleiben rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_pro_001",
+                "gr_a1_ru_vrb_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_pro_004",
+            "category": "pronouns",
+            "level": "A1",
+            "title": {
+                "de": "Possessivbegleiter: mein, dein, unser, euer"
+            },
+            "summary": {
+                "de": "мой, твой, наш, ваш werden an das Nomen angepasst; sein, ihr und ihr-Plural bleiben als его, её, их unveränderlich."
+            },
+            "explanation": {
+                "de": "Die Possessivbegleiter werden an das Nomen angepasst: мой, моя, моё, мои; ebenso твой, наш und ваш. Entscheidend ist das Genus des besessenen Dinges, nicht das Geschlecht des Besitzers: «meine Tasche» ist моя сумка, auch wenn ein Mann spricht. Für sein, ihr und deren gilt: его (sein), её (ihr) und их (ihr, deren) sind unveränderlich. Das höfliche «Ihr» ist dagegen ваш und wird angeglichen: ваша газета. Vor dem Possessiv steht kein Artikel. Kasusformen wie моего брата erkennst du auf A1, produktiv brauchst du den Nominativ. свой im Sinn von «der eigene» bleibt rezeptiv."
+            },
+            "contrast": {
+                "de": "Deutsch «mein Buch» steht ebenfalls ohne Artikel, das ist vertraut. Anders ist die Angleichung: Deutsch «mein» bei sächlichem «Buch» wird im Russischen zu моя, weil книга weiblich ist. Und deutsch «sein, ihr» ändert sich mit dem Nomen («sein Buch, seine Tasche»), russisch его und её bleiben immer gleich."
+            },
+            "examples": [
+                {
+                    "l1": "Das ist mein Buch.",
+                    "l2": "Это моя книга.",
+                    "hint": {
+                        "de": "книга ist weiblich, deshalb моя, auch wenn der Besitzer ein Mann ist."
+                    }
+                },
+                {
+                    "l1": "Das ist mein Haus.",
+                    "l2": "Это мой дом.",
+                    "hint": {
+                        "de": "дом ist männlich, deshalb мой."
+                    }
+                },
+                {
+                    "l1": "Das ist sein Buch.",
+                    "l2": "Это его книга.",
+                    "hint": {
+                        "de": "его bleibt immer gleich, egal welches Genus книга hat. Man spricht «ево»."
+                    }
+                },
+                {
+                    "l1": "Das ist ihre Tasche.",
+                    "l2": "Это её сумка.",
+                    "hint": {
+                        "de": "её ist unveränderlich; das ё ist immer betont."
+                    }
+                },
+                {
+                    "l1": "Ist das Ihre Zeitung?",
+                    "l2": "Это ваша газета?",
+                    "hint": {
+                        "de": "Höfliches «Ihr» ist ваш; газета ist weiblich, deshalb ваша, klein geschrieben."
+                    }
+                },
+                {
+                    "l1": "Das sind meine Freunde.",
+                    "l2": "Это мои друзья.",
+                    "hint": {
+                        "de": "Pluralform мои, unabhängig vom Genus im Singular."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Это мой книга.",
+                "correct": "Это моя книга.",
+                "why": "Deutsch «mein Buch» ist sächlich, und die Form «mein» wird übertragen. Russisch richtet sich nach книга (weiblich): моя."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die passende Form ein: Это ... газета (мой)."
+                },
+                "solution": "Это моя газета.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "мой, твой, наш, ваш im Nominativ sowie unveränderliches его, её, их sind in beiden A1-Prüfungen produktiv Pflicht; Kasusformen der Possessiva bleiben rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_pro_001",
+                "gr_a1_ru_nou_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_pro_005",
+            "category": "pronouns",
+            "level": "A1",
+            "title": {
+                "de": "Zeigewörter: dieser, jener, das ist"
+            },
+            "summary": {
+                "de": "этот, эта, это, эти zeigen auf Nahes, тот, та, то, те auf Ferneres; это als «das ist» ist unveränderlich."
+            },
+            "explanation": {
+                "de": "Die Zeigewörter lauten этот (männlich), эта (weiblich), это (sächlich), эти (Plural); für Weiteres gibt es тот, та, то, те. Der Unterschied zwischen этот und тот ist schwächer als zwischen «dieser» und «jener»; im Alltag reicht meist этот. Unveränderliches это am Satzanfang heisst «das ist»: Это дом. Vor einem sächlichen Nomen heisst это dagegen «dieses»: это окно. Beim Zeigen helfen вот (hier ist) und вон (dort ist): Вот моя книга. Ein ausgebautes drei-Stufen-System gibt es nicht."
+            },
+            "contrast": {
+                "de": "Deutsch hat dieser, diese, dieses und jener, jene, jenes mit fester Angleichung; Russisch hat dieselbe Idee, aber die Fernstufe тот wird seltener gebraucht. Und «das ist» kommt ohne Verb aus: Это дом statt «Das ist ein Haus»."
+            },
+            "examples": [
+                {
+                    "l1": "Das ist ein Haus.",
+                    "l2": "Это дом.",
+                    "hint": {
+                        "de": "это als «das ist», unveränderlich und ohne Verb."
+                    }
+                },
+                {
+                    "l1": "Dieses Haus ist neu.",
+                    "l2": "Этот дом новый.",
+                    "hint": {
+                        "de": "дом ist männlich, deshalb этот und новый."
+                    }
+                },
+                {
+                    "l1": "Diese Tasche ist teuer.",
+                    "l2": "Эта сумка дорогая.",
+                    "hint": {
+                        "de": "сумка ist weiblich, deshalb эта und дорогая."
+                    }
+                },
+                {
+                    "l1": "Diese Fenster sind gross.",
+                    "l2": "Эти окна большие.",
+                    "hint": {
+                        "de": "Plural: эти und большие."
+                    }
+                },
+                {
+                    "l1": "Hier ist mein Buch.",
+                    "l2": "Вот моя книга.",
+                    "hint": {
+                        "de": "вот zeigt auf etwas Nahes, вон auf etwas Ferneres."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Этот книга новая.",
+                "correct": "Эта книга новая.",
+                "why": "Deutsch «dieses Buch» ist sächlich. Die russischen Zeigewörter richten sich nach dem Genus des Nomens: книга ist weiblich, also эта."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze das passende Zeigewort ein: ... школа новая (diese)."
+                },
+                "solution": "Эта школа новая.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "этот, эта, это, эти und die Formel Это plus Nomen sind in telc Russisch A1 und TORFL Elementary produktiv Pflicht; тот und вон werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_pro_004",
+                "gr_a1_ru_nou_003"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_adj_001",
+            "category": "adjectives_adverbs",
+            "level": "A1",
+            "title": {
+                "de": "Adjektive gleichen sich an: -ый, -ая, -ое, -ые"
+            },
+            "summary": {
+                "de": "Das Adjektiv richtet sich nach Genus, Numerus und Kasus des Nomens: новый, новая, новое, новые."
+            },
+            "explanation": {
+                "de": "Die harte Reihe ist -ый, -ая, -ое, -ые: новый, новая, новое, новые. Die weiche Reihe ist -ий, -яя, -ее, -ие: синий, синяя, синее, синие. Ist die Endung betont, steht -ой: большой, большая, большое, большие. Nach к, г, х und nach ж, ч, ш, щ schreibt man -ий und -ие: русский, русская, русские. Die Angleichung gilt auch nach dem fehlenden «sein» und im Plural: Дом новый, Дома новые. Im Kasus ändert sich die Endung ebenfalls: в новой школе, новую книгу. Produktiv brauchst du auf A1 den Nominativ, die Kasusformen erkennst du."
+            },
+            "contrast": {
+                "de": "Deutsch dekliniert das Adjektiv vor dem Nomen («ein neues Buch»), lässt es nach «sein» aber starr («das Buch ist neu», «die Häuser sind neu»). Russisch gleicht immer an, auch im Prädikat und im Plural. Weil es keine Artikel gibt, entfällt die deutsche Unterscheidung zwischen starkem und schwachem Adjektiv."
+            },
+            "examples": [
+                {
+                    "l1": "Ein neues Buch.",
+                    "l2": "Новая книга.",
+                    "hint": {
+                        "de": "книга ist weiblich, deshalb новая, obwohl «Buch» im Deutschen sächlich ist."
+                    }
+                },
+                {
+                    "l1": "Ein neues Fenster.",
+                    "l2": "Новое окно.",
+                    "hint": {
+                        "de": "Sächlich: Endung -ое."
+                    }
+                },
+                {
+                    "l1": "Ein neuer Tisch.",
+                    "l2": "Новый стол.",
+                    "hint": {
+                        "de": "Männlich: Endung -ый. Das ы klingt dunkel und ist kein deutsches i."
+                    }
+                },
+                {
+                    "l1": "Das Haus ist neu.",
+                    "l2": "Дом новый.",
+                    "hint": {
+                        "de": "Auch ohne «ist» bleibt die Angleichung: новый, keine starre Form."
+                    }
+                },
+                {
+                    "l1": "Die Häuser sind neu.",
+                    "l2": "Дома новые.",
+                    "hint": {
+                        "de": "Plural: -ые. Im Deutschen bleibt «neu» gleich, im Russischen ändert sich die Endung."
+                    }
+                },
+                {
+                    "l1": "In der neuen Schule.",
+                    "l2": "В новой школе.",
+                    "hint": {
+                        "de": "Präpositiv feminin: новая wird zu новой. Kasusformen auf A1 vor allem erkennen."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Дома новый.",
+                "correct": "Дома новые.",
+                "why": "Nach «sein» bleibt das deutsche Adjektiv unverändert («die Häuser sind neu»). Im Russischen wird es auch im Plural angeglichen: новые."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die passende Form ein: Это ... окно (новый)."
+                },
+                "solution": "Это новое окно.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Nominativformen -ый, -ая, -ое, -ые werden in beiden A1-Prüfungen produktiv verlangt, auch im Prädikat; Kasusformen des Adjektivs sind meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_nou_001",
+                "gr_a1_ru_nou_002"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_adj_002",
+            "category": "adjectives_adverbs",
+            "level": "A1",
+            "title": {
+                "de": "Adjektiv vor dem Nomen, Kurzformen und Adverbien"
+            },
+            "summary": {
+                "de": "Das Adjektiv steht wie im Deutschen vor dem Nomen; daneben gibt es kurze Formen als Formeln und eigene Adverbien."
+            },
+            "explanation": {
+                "de": "Das Adjektiv steht vor dem Nomen: новая книга, большой город, интересная работа. Daneben gibt es kurze Formen, die nur im Prädikat stehen und nach Genus und Numerus wechseln: Я рад (ein Mann), Я рада (eine Frau), Я готов, Я готова, Я должен работать, Я должна arbeiten. Sie lernst du als Formeln. Adverbien sind unveränderlich und beschreiben das Verb; sie enden oft auf -о: хорошо (gut) zu хороший, быстро (schnell) zu быстрый, плохо (schlecht) zu плохой. Nach einem Verb steht das Adverb, vor einem Nomen das Adjektiv."
+            },
+            "contrast": {
+                "de": "Die Stellung vor dem Nomen ist wie im Deutschen und damit leichter als in Sprachen mit Nachstellung. Neu ist zweierlei: Deutsch benutzt für Adjektiv und Adverb dasselbe Wort («gut», «schnell»), Russisch trennt хороший und хорошо. Und die kurzen Formen zeigen das Genus der sprechenden Person, was Deutsch nicht kennt."
+            },
+            "examples": [
+                {
+                    "l1": "Ein interessantes Buch.",
+                    "l2": "Интересная книга.",
+                    "hint": {
+                        "de": "Adjektiv vor dem Nomen wie im Deutschen."
+                    }
+                },
+                {
+                    "l1": "Eine grosse Stadt.",
+                    "l2": "Большой город.",
+                    "hint": {
+                        "de": "Die Endung ist betont, deshalb -ой. ж und ш werden immer hart gesprochen."
+                    }
+                },
+                {
+                    "l1": "Ich bin froh.",
+                    "l2": "Я рад.",
+                    "hint": {
+                        "de": "Kurze Form für einen Mann; eine Frau sagt Я рада."
+                    }
+                },
+                {
+                    "l1": "Ich bin fertig.",
+                    "l2": "Я готова.",
+                    "hint": {
+                        "de": "Kurze Form für eine Frau; ein Mann sagt Я готов."
+                    }
+                },
+                {
+                    "l1": "Ich muss arbeiten.",
+                    "l2": "Я должен работать.",
+                    "hint": {
+                        "de": "должен plus Infinitiv; eine Frau sagt Я должна работать."
+                    }
+                },
+                {
+                    "l1": "Er spricht gut.",
+                    "l2": "Он говорит хорошо.",
+                    "hint": {
+                        "de": "хорошо ist das Adverb und unveränderlich; хороший wäre das Adjektiv."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Он говорит хороший.",
+                "correct": "Он говорит хорошо.",
+                "why": "Deutsch «gut» ist Adjektiv und Adverb zugleich. Im Russischen beschreibt хорошо das Verb und хороший das Nomen; nach einem Verb steht das Adverb."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze als Sprecherin: «Ich bin froh.»"
+                },
+                "solution": "Я рада.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die Stellung vor dem Nomen, die Formeln Я рад, Я рада, Я готов, Я готова sowie хорошо und быстро gehören zum produktiven A1-Stoff beider Prüfungen; weitere Kurzformen bleiben rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_adj_001"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_adj_003",
+            "category": "adjectives_adverbs",
+            "level": "A1",
+            "title": {
+                "de": "Steigerung: schneller, besser, der grösste"
+            },
+            "summary": {
+                "de": "Der Komparativ endet meist auf -ее oder -е und ist unveränderlich; der Superlativ wird mit самый plus Adjektiv gebildet."
+            },
+            "explanation": {
+                "de": "Der Komparativ endet meist auf -ее, seltener auf -е: быстрый wird zu быстрее, новый zu новее, дорогой zu дороже. Er ist unveränderlich, egal welches Genus das Subjekt hat. Häufige Sonderformen sind лучше (besser), хуже (schlechter), больше (grösser, mehr), меньше (kleiner, weniger) und дешевле (billiger). Verglichen wird mit чем, davor steht ein Komma: Москва больше, чем Берн. Die förmliche Variante более und менее plus Adjektiv (более интересный) erkennst du nur. Der Superlativ wird mit самый plus Adjektiv gebildet, und самый wird angeglichen: самый большой город, самая большая страна, самое большое окно."
+            },
+            "contrast": {
+                "de": "Deutsch macht «schneller als», Russisch быстрее, чем – der Aufbau ist vertraut. Anders ist der Superlativ: Deutsch «der grösste» oder «am grössten», Russisch самый plus Adjektiv. Und die häufigen Formen больше, меньше, лучше, хуже sind unregelmässig, ähnlich wie deutsch «mehr» und «besser»."
+            },
+            "examples": [
+                {
+                    "l1": "Moskau ist grösser als Bern.",
+                    "l2": "Москва больше, чем Берн.",
+                    "hint": {
+                        "de": "больше ist die Steigerung von большой; чем heisst «als», davor steht ein Komma."
+                    }
+                },
+                {
+                    "l1": "Der Zug ist schneller.",
+                    "l2": "Поезд быстрее.",
+                    "hint": {
+                        "de": "быстрый wird zu schneller? schneller heisst быстрее; der Komparativ ist unveränderlich."
+                    }
+                },
+                {
+                    "l1": "Das ist besser.",
+                    "l2": "Это лучше.",
+                    "hint": {
+                        "de": "Sonderform: gut wird zu besser, also хорошо – лучше."
+                    }
+                },
+                {
+                    "l1": "Das ist schlechter.",
+                    "l2": "Это хуже.",
+                    "hint": {
+                        "de": "Sonderform: плохо – хуже."
+                    }
+                },
+                {
+                    "l1": "Das ist die grösste Stadt.",
+                    "l2": "Это самый большой город.",
+                    "hint": {
+                        "de": "самый plus Adjektiv; самый richtet sich nach dem Genus: самый, самая, самое, самые."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Москва больше чем Берн.",
+                "correct": "Москва больше, чем Берн.",
+                "why": "Vor «als» steht im Deutschen kein Komma. Vor чем steht im Russischen immer ein Komma."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Übersetze: «Das ist besser als gestern.»"
+                },
+                "solution": "Это лучше, чем вчера.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Auf A1 werden in telc Russisch A1 und TORFL Elementary vor allem больше, меньше, лучше, хуже, быстрее und дороже sowie самый plus Adjektiv erwartet; более und менее bleiben rezeptiv."
+            },
+            "prerequisites": [
+                "gr_a1_ru_adj_002"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_prp_001",
+            "category": "prepositions",
+            "level": "A1",
+            "title": {
+                "de": "Ort und Richtung: в, на, из, с, к, у"
+            },
+            "summary": {
+                "de": "в und на plus Präpositiv bedeuten Ort, plus Akkusativ Richtung; из und с nennen die Herkunft, к plus Dativ ein Ziel bei Personen."
+            },
+            "explanation": {
+                "de": "Das Kernmuster ist Ort gegen Richtung: в Москве und на столе (wo?) mit Präpositiv, в Москву und на стол (wohin?) mit Akkusativ. Für «nach» bei Städten und Ländern sagt Russisch в: Я еду в Москву. Die Herkunft nennen из und с plus Genitiv: из Москвы, с работы; из ist das Gegenstück zu в, с das Gegenstück zu на. к plus Dativ nennt ein Ziel bei Personen: к врачу. Besitz lautet у plus Genitiv plus есть: У меня есть книга. «mit» ist с plus Instrumental, «über» ist о plus Präpositiv. Uhrzeiten stehen mit в plus Akkusativ: в восемь (um acht), к восьми heisst «gegen acht». Verkehrsmittel stehen mit на: на машине, на автобусе, на поезде; zu Fuss heisst пешком. Die Sprachangabe ist die Formel по-русски mit Bindestrich."
+            },
+            "contrast": {
+                "de": "Deutsch unterscheidet «in der Stadt» (Dativ) und «in die Stadt» (Akkusativ); Russisch unterscheidet Präpositiv und Akkusativ – gleiche Logik, andere Kasus. Deutsch «nach Moskau» wird zu в Москву, «mit dem Bus» zu на автобусе, «zu Hause» zu дома oder у меня. Verschmelzungen wie «im», «am» oder «zum» gibt es nicht."
+            },
+            "examples": [
+                {
+                    "l1": "Ich wohne in Moskau.",
+                    "l2": "Я живу в Москве.",
+                    "hint": {
+                        "de": "Ort: в plus Präpositiv."
+                    }
+                },
+                {
+                    "l1": "Ich fahre nach Moskau.",
+                    "l2": "Я еду в Москву.",
+                    "hint": {
+                        "de": "Richtung: в plus Akkusativ. Deutsch «nach» wird zu в."
+                    }
+                },
+                {
+                    "l1": "Das Buch liegt auf dem Tisch.",
+                    "l2": "Книга лежит на столе.",
+                    "hint": {
+                        "de": "Ort auf einer Fläche: на plus Präpositiv."
+                    }
+                },
+                {
+                    "l1": "Ich gehe zur Arbeit.",
+                    "l2": "Я иду на работу.",
+                    "hint": {
+                        "de": "Richtung: на plus Akkusativ, работа wird zu работу. Der Ort dazu ist на работе."
+                    }
+                },
+                {
+                    "l1": "Ich komme aus der Schweiz.",
+                    "l2": "Я из Швейцарии.",
+                    "hint": {
+                        "de": "из plus Genitiv für «aus»: Швейцария wird zu Швейцарии."
+                    }
+                },
+                {
+                    "l1": "Ich komme von der Arbeit.",
+                    "l2": "Я с работы.",
+                    "hint": {
+                        "de": "с plus Genitiv für «von»; es ist das Gegenstück zu на, wie из zu в."
+                    }
+                },
+                {
+                    "l1": "Ich habe ein Buch.",
+                    "l2": "У меня есть книга.",
+                    "hint": {
+                        "de": "Besitz mit у plus Genitiv plus есть; ein Verb für «haben» fehlt."
+                    }
+                },
+                {
+                    "l1": "Ich fahre mit dem Bus.",
+                    "l2": "Я еду на автобусе.",
+                    "hint": {
+                        "de": "Verkehrsmittel mit на plus Präpositiv; zu Fuss heisst пешком."
+                    }
+                },
+                {
+                    "l1": "Der Unterricht beginnt um acht Uhr.",
+                    "l2": "Урок начинается в восемь.",
+                    "hint": {
+                        "de": "Uhrzeit mit в plus Akkusativ: в восемь. к восьми heisst «gegen acht»."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я живу в Москву.",
+                "correct": "Я живу в Москве.",
+                "why": "Wer die Bewegungsform übernimmt, benutzt den Akkusativ. Wohnen beschreibt einen Ort, deshalb steht в plus Präpositiv: в Москве."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Setze die richtige Form ein: Я иду в ... (школа)."
+                },
+                "solution": "Я иду в школу.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Ort und Richtung mit в und на, Herkunft mit из und с sowie Besitz mit у sind in beiden A1-Prüfungen produktiv Pflicht; Uhrzeit mit в und к sowie на für Verkehrsmittel werden meist nur rezeptiv geprüft."
+            },
+            "prerequisites": [
+                "gr_a1_ru_cas_002",
+                "gr_a1_ru_cas_003",
+                "gr_a1_ru_cas_004"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_prp_002",
+            "category": "prepositions",
+            "level": "A1",
+            "title": {
+                "de": "Präposition plus Kasus: die Merkliste"
+            },
+            "summary": {
+                "de": "Jede Präposition verlangt einen festen Kasus; bei в und на entscheidet Ort oder Richtung zwischen Präpositiv und Akkusativ."
+            },
+            "explanation": {
+                "de": "Lerne Präpositionen immer als Paar mit ihrem Kasus. Merkliste: в und на plus Präpositiv für den Ort, plus Akkusativ für die Richtung; у, из, с im Sinn von «von», от, до, после, без, для plus Genitiv; к und по plus Dativ; с im Sinn von «mit», под, над, перед, между plus Instrumental; о plus Präpositiv für «über». Achtung bei с: mit Genitiv heisst es «von» (с работы), mit Instrumental «mit» (с братом). в plus Akkusativ dient auch für Zeitangaben: в понедельник, в восемь. Präposition und Artikel verschmelzen nie, weil es keine Artikel gibt."
+            },
+            "contrast": {
+                "de": "Die deutschen Wechselpräpositionen («in der Stadt» gegen «in die Stadt») sind die beste Parallele, aber Russisch benutzt dafür Präpositiv und Akkusativ statt Dativ und Akkusativ. Verschmelzungen wie «im», «zum», «beim» fehlen völlig. Dafür ist der Kasus nach jeder Präposition Pflicht."
+            },
+            "examples": [
+                {
+                    "l1": "In der Stadt.",
+                    "l2": "В городе.",
+                    "hint": {
+                        "de": "в plus Präpositiv für den Ort: город wird zu городе."
+                    }
+                },
+                {
+                    "l1": "In die Stadt.",
+                    "l2": "В город.",
+                    "hint": {
+                        "de": "в plus Akkusativ für die Richtung; unbelebtes Maskulinum bleibt gleich."
+                    }
+                },
+                {
+                    "l1": "Ohne Zucker.",
+                    "l2": "Без сахара.",
+                    "hint": {
+                        "de": "без plus Genitiv: сахар wird zu сахара."
+                    }
+                },
+                {
+                    "l1": "Für dich.",
+                    "l2": "Для тебя.",
+                    "hint": {
+                        "de": "для plus Genitiv; ты wird zu тебя."
+                    }
+                },
+                {
+                    "l1": "Nach der Arbeit.",
+                    "l2": "После работы.",
+                    "hint": {
+                        "de": "после plus Genitiv: работа wird zu работы."
+                    }
+                },
+                {
+                    "l1": "Ich spreche mit dir.",
+                    "l2": "Я говорю с тобой.",
+                    "hint": {
+                        "de": "с plus Instrumental für «mit»; bei ты lautet die Form с тобой."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Это для мама.",
+                "correct": "Это для мамы.",
+                "why": "Deutsch «für» steht mit Akkusativ («für die Mutter»), und die Grundform wird übernommen. для verlangt den Genitiv: мамы."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Ergänze die richtige Form: Это подарок для ... (сестра)."
+                },
+                "solution": "Это подарок для сестры.",
+                "accepted": []
+            },
+            "exam_focus": {
+                "de": "Die festen Paare aus Präposition und Kasus werden in telc Russisch A1 und TORFL Elementary über Lückentexte und Zuordnungsaufgaben geprüft; produktiv genügen die häufigen Paare mit в, на, у, из, для, к und с."
+            },
+            "prerequisites": [
+                "gr_a1_ru_prp_001",
+                "gr_a1_ru_cas_001",
+                "gr_a1_ru_cas_005",
+                "gr_a1_ru_cas_006"
+            ]
+        },
+        {
+            "id": "gr_a1_ru_cnj_001",
+            "category": "conjunctions",
+            "level": "A1",
+            "title": {
+                "de": "Konjunktionen: и, а, но, или, потому что"
+            },
+            "summary": {
+                "de": "а stellt gegenüber, но setzt einen Gegensatz; vor а, но, что, если und потому что steht immer ein Komma, zwischen zwei Hauptsätzen auch vor и."
+            },
+            "explanation": {
+                "de": "и heisst «und», или «oder», но «aber» im Sinn eines Widerspruchs, а «und, aber» im Sinn einer Gegenüberstellung: Я говорю по-немецки, а он по-русски. потому что heisst «weil», поэтому «deshalb», если «wenn» oder «falls». Für reale Bedingungen steht nach если das Präsens: Если у меня есть время, я читаю. Die Kommaregeln sind streng: vor а, но, что, если und потому что steht immer ein Komma, und zwischen zwei Hauptsätzen auch vor и. Bei einer einfachen Aufzählung mit и oder oder или steht kein Komma. Die Wortstellung im Nebensatz bleibt normal, das Verb wandert nicht ans Ende."
+            },
+            "contrast": {
+                "de": "Deutsch stellt das Verb nach «weil» ans Satzende («weil ich Zeit habe»); Russisch behält die normale Reihenfolge. Deutsch setzt vor «und» kein Komma, Russisch trennt zwei Hauptsätze auch vor и. Und deutsch «und» deckt beides ab, während Russisch zwischen и und а unterscheidet."
+            },
+            "examples": [
+                {
+                    "l1": "Ich spreche Deutsch, und er spricht Russisch.",
+                    "l2": "Я говорю по-немецки, а он по-русски.",
+                    "hint": {
+                        "de": "а stellt gegenüber; vor а steht ein Komma. Das zweite Verb kann entfallen."
+                    }
+                },
+                {
+                    "l1": "Ich will, aber ich kann nicht.",
+                    "l2": "Я хочу, но не могу.",
+                    "hint": {
+                        "de": "но für den Gegensatz, immer mit Komma."
+                    }
+                },
+                {
+                    "l1": "Tee oder Kaffee?",
+                    "l2": "Чай или кофе?",
+                    "hint": {
+                        "de": "или heisst «oder»; zwischen zwei einzelnen Wörtern steht kein Komma."
+                    }
+                },
+                {
+                    "l1": "Ich lese, weil ich Zeit habe.",
+                    "l2": "Я читаю, потому что у меня есть время.",
+                    "hint": {
+                        "de": "Das Verb bleibt an seiner normalen Stelle, nicht am Satzende wie im Deutschen."
+                    }
+                },
+                {
+                    "l1": "Wenn ich Zeit habe, lese ich.",
+                    "l2": "Если у меня есть время, я читаю.",
+                    "hint": {
+                        "de": "если plus Präsens für reale Bedingungen; Komma zwischen den Teilsätzen."
+                    }
+                },
+                {
+                    "l1": "Ich weiss, dass du hier wohnst.",
+                    "l2": "Я знаю, что ты живёшь здесь.",
+                    "hint": {
+                        "de": "Vor что steht ein Komma; die Wortstellung bleibt normal."
+                    }
+                },
+                {
+                    "l1": "Anna und Anton wohnen hier.",
+                    "l2": "Анна и Антон живут здесь.",
+                    "hint": {
+                        "de": "и zwischen zwei Subjekten: kein Komma. Zwischen zwei Hauptsätzen stünde ein Komma."
+                    }
+                }
+            ],
+            "pitfall": {
+                "wrong": "Я читаю и он пишет.",
+                "correct": "Я читаю, и он пишет.",
+                "why": "Vor «und» steht im Deutschen kein Komma. Im Russischen trennt ein Komma zwei Hauptsätze, auch vor и."
+            },
+            "quick_check": {
+                "task": {
+                    "de": "Verbinde mit а: «Ich spreche Deutsch. Er spricht Russisch.»"
+                },
+                "solution": "Я говорю по-немецки, а он по-русски.",
+                "accepted": [
+                    "Я говорю по-немецки, а он говорит по-русски."
+                ]
+            },
+            "exam_focus": {
+                "de": "и, а, но, или, потому что und если sowie die Kommaregeln gehören zum produktiven A1-Stoff; поэтому wird meist nur rezeptiv geprüft, verschachtelte Nebensätze mit который sind A2."
+            },
+            "prerequisites": [
+                "gr_a1_ru_syn_001",
+                "gr_a1_ru_qst_003"
+            ]
+        }
+    ]
+}

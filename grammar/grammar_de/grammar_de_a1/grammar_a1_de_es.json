@@ -1,0 +1,2044 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.2.0",
+  "generated": "2026-12-16",
+  "framework": "CEFR",
+  "direction": {
+    "l1": "de",
+    "l2": "es"
+  },
+  "ui_languages": [
+    "de"
+  ],
+  "l1_variant": "de-CH",
+  "l2_variant": "es-ES",
+  "content_status": "draft",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "sources": [
+      "CEFR A1 descriptors",
+      "DELE A1",
+      "telc Español A1"
+    ]
+  },
+  "field_docs": {
+    "id": "stabil, eindeutig, nie wiederverwenden; L2-Präfix, z. B. gr_a1_es_syn_001",
+    "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+    "summary": "Ein Satz für die Listenansicht",
+    "explanation": "Ausführliche Erklärung",
+    "contrast": "Kernunterschied Deutsch - Spanisch",
+    "examples": "Liste aus {l1, l2, hint?}",
+    "pitfall": "{wrong, correct, why}; wrong/correct in L2",
+    "quick_check": "{task, solution, accepted?}",
+    "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+    "tags": "freie Schlagworte"
+  },
+  "levels": [
+    "A1"
+  ],
+  "levels_info": [
+    {
+      "level": "A1",
+      "title": {
+        "de": "Erste Schritte"
+      },
+      "can_do": {
+        "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+      },
+      "exams": [
+        "DELE A1",
+        "telc Español A1"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "order": 1,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Satzbau und Wortstellung"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "questions_negation",
+      "order": 2,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Fragen und Verneinung"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "verbs_tenses",
+      "order": 3,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Verben und Zeiten"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "ser_estar_hay",
+      "order": 4,
+      "scope": "es",
+      "parent": "verbs_tenses",
+      "title": {
+        "de": "ser, estar, hay"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "gustar_verbs",
+      "order": 5,
+      "scope": "es",
+      "parent": "verbs_tenses",
+      "title": {
+        "de": "gustar und ähnliche Verben"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "modal_verbs",
+      "order": 6,
+      "scope": "es",
+      "parent": "verbs_tenses",
+      "title": {
+        "de": "Modalverben"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "nouns_articles",
+      "order": 7,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Nomen und Artikel"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "determiners_quantifiers",
+      "order": 8,
+      "scope": "shared",
+      "parent": "nouns_articles",
+      "title": {
+        "de": "Begleiter und Mengenwörter"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "order": 9,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Pronomen"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "adjectives_adverbs",
+      "order": 10,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Adjektive, Adverbien, Steigerung"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "prepositions",
+      "order": 11,
+      "scope": "shared",
+      "parent": null,
+      "title": {
+        "de": "Präpositionen"
+      },
+      "levels": [
+        "A1"
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "order": 12,
+      "scope": "shared",
+      "parent": "sentence_structure",
+      "title": {
+        "de": "Konjunktionen"
+      },
+      "levels": [
+        "A1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_es_syn_001",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 10,
+      "title": {
+        "de": "Grundstellung SVO – Subjektpronomen meist weglassen"
+      },
+      "summary": {
+        "de": "Spanisch lässt 'ich, du, er' weg, weil die Verbendung die Person zeigt."
+      },
+      "explanation": {
+        "de": "Ein spanischer Aussagesatz folgt wie der deutsche dem Muster Subjekt – Verb – Objekt, aber das Subjektpronomen wird nur zur Betonung oder zum Kontrast gesetzt: 'Hablo español.' heisst 'Ich spreche Spanisch.', nicht 'Yo hablo español.' Die Verbendung zeigt die Person bereits an (-o = ich, -as/-es = du, -a/-e = er/sie). Nur bei él/ella/usted ist das Pronomen häufiger nötig, um zu unterscheiden, wer gemeint ist."
+      },
+      "contrast": {
+        "de": "Deutsch: Pronomen ist Pflicht ('Ich spreche'). Spanisch: Endung trägt die Person, Pronomen nur bei Betonung oder Kontrast."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche Spanisch.",
+          "l2": "Hablo español.",
+          "hint": {
+            "de": "kein 'yo' nötig"
+          }
+        },
+        {
+          "l1": "Ich spreche Spanisch, und sie spricht Englisch.",
+          "l2": "Yo hablo español y ella habla inglés.",
+          "hint": {
+            "de": "Kontrast: Pronomen betont"
+          }
+        },
+        {
+          "l1": "Du wohnst in Berlin.",
+          "l2": "Vives en Berlín."
+        }
+      ],
+      "pitfall": {
+        "wrong": "Yo vivo en Bern y yo trabajo en Zúrich.",
+        "correct": "Vivo en Bern y trabajo en Zúrich.",
+        "why": {
+          "de": "Die Verbendung zeigt die Person; Pronomen nur bei Kontrast."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Ich arbeite in Zürich.'"
+        },
+        "solution": "Trabajo en Zúrich.",
+        "accepted": [
+          "Yo trabajo en Zúrich."
+        ]
+      },
+      "tags": [
+        "word_order",
+        "svo",
+        "subject_pronouns"
+      ]
+    },
+    {
+      "id": "gr_a1_es_syn_002",
+      "level": "A1",
+      "category": "sentence_structure",
+      "order": 20,
+      "title": {
+        "de": "Imperativ: Verbform direkt, kein Subjekt"
+      },
+      "summary": {
+        "de": "Spanisch sagt '¡Habla!' – ohne Subjekt, aber mit Ausrufezeichen; verneint mit 'no' + Subjuntivo-Form."
+      },
+      "explanation": {
+        "de": "Der bejahte Imperativ nimmt die 3. Person Singular Präsens: '¡Habla!' (Sprich!), '¡Ven!' (Komm!), '¡Mira!' (Schau!). Die formelle Anrede hängt 'usted' an: '¡Hable usted!' Verneint wird nicht mit dem Imperativ, sondern mit 'no' + Subjuntivo-Form: '¡No hables!' (Sprich nicht!), '¡No vengas!' (Komm nicht!). Ausrufezeichen stehen am Anfang und am Ende: '¡...!'"
+      },
+      "contrast": {
+        "de": "Deutsch: Imperativ mit Verb vorne und Partikel am Ende ('Mach die Tür auf!'). Spanisch: bejaht 3. Person Präsens, verneint 'no' + Subjuntivo; Ausrufezeichen beidseitig."
+      },
+      "examples": [
+        {
+          "l1": "Sprich langsamer!",
+          "l2": "¡Habla más despacio!",
+          "hint": {
+            "de": "bejaht: 3. Person Präsens"
+          }
+        },
+        {
+          "l1": "Sprich nicht so schnell!",
+          "l2": "¡No hables tan rápido!",
+          "hint": {
+            "de": "verneint: no + Subjuntivo"
+          }
+        },
+        {
+          "l1": "Kommen Sie bitte herein!",
+          "l2": "¡Pase usted, por favor!",
+          "hint": {
+            "de": "formell mit usted"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "¡No habla!",
+        "correct": "¡No hables!",
+        "why": {
+          "de": "Der verneinte Imperativ braucht die Subjuntivo-Form, nicht die Präsensform."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Mach das Fenster auf!'"
+        },
+        "solution": "¡Abre la ventana!",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_001"
+      ],
+      "tags": [
+        "imperative",
+        "subjunctive",
+        "exclamations"
+      ]
+    },
+    {
+      "id": "gr_a1_es_qst_001",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 10,
+      "title": {
+        "de": "Ja/Nein-Fragen: nur Intonation und ¿...?"
+      },
+      "summary": {
+        "de": "Spanisch fragt ohne Hilfsverb: '¿Vienes?' = 'Kommst du?'"
+      },
+      "explanation": {
+        "de": "Ja/Nein-Fragen bildet das Spanische allein durch Intonation und Fragezeichen: '¿Vienes?' = 'Kommst du?' Anders als im Englischen (do you...?) gibt es kein Hilfsverb, und anders als im Deutschen ist keine Umstellung nötig – die Satzstellung bleibt wie im Aussagesatz. Das Subjekt kann am Ende stehen ('¿Vienes tú?'), klingt aber betont. Wichtig: Fragezeichen stehen am Anfang (¿) und am Ende (?)."
+      },
+      "contrast": {
+        "de": "Deutsch: Umstellung ('Kommst du?'). Englisch: do-Support ('Do you come?'). Spanisch: Satzstellung bleibt, nur Intonation und ¿...?."
+      },
+      "examples": [
+        {
+          "l1": "Kommst du?",
+          "l2": "¿Vienes?"
+        },
+        {
+          "l1": "Trinkst du Kaffee?",
+          "l2": "¿Tomas café?"
+        },
+        {
+          "l1": "Ist das dein Buch?",
+          "l2": "¿Es tu libro?",
+          "hint": {
+            "de": "kein Hilfsverb, kein do"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Vienes?",
+        "correct": "¿Vienes?",
+        "why": {
+          "de": "Spanisch verlangt ¿ am Anfang und ? am Ende."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Wohnst du hier?'"
+        },
+        "solution": "¿Vives aquí?",
+        "accepted": []
+      },
+      "tags": [
+        "questions",
+        "intonation",
+        "no_auxiliary"
+      ]
+    },
+    {
+      "id": "gr_a1_es_qst_002",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 20,
+      "title": {
+        "de": "Verneinung: 'no' direkt vor dem Verb"
+      },
+      "summary": {
+        "de": "Ein 'no' vor dem Verb genügt – kein Hilfsverb, kein zweites Wort."
+      },
+      "explanation": {
+        "de": "Die Verneinung im Spanischen ist einfach: 'no' steht direkt vor dem konjugierten Verb. 'No vengo.' = 'Ich komme nicht.' Ein Hilfsverb wie englisch 'don't' gibt es nicht, und ein zweites Verneinungswort ist nicht nötig. Auch 'nada', 'nadie', 'nunca' stehen nach dem Verb und bleiben ohne zusätzliches 'no' in der Regel allein: 'No veo nada.' (Ich sehe nichts.)"
+      },
+      "contrast": {
+        "de": "Deutsch: 'nicht' nach dem Verb. Englisch: don't + Verb. Spanisch: 'no' direkt vor dem Verb, ohne Hilfsverb."
+      },
+      "examples": [
+        {
+          "l1": "Ich komme nicht.",
+          "l2": "No vengo."
+        },
+        {
+          "l1": "Sie spricht kein Deutsch.",
+          "l2": "No habla alemán.",
+          "hint": {
+            "de": "no vor dem Verb"
+          }
+        },
+        {
+          "l1": "Ich sehe nichts.",
+          "l2": "No veo nada.",
+          "hint": {
+            "de": "no + nada ist korrekt"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "No yo vengo.",
+        "correct": "No vengo.",
+        "why": {
+          "de": "'no' steht direkt vor dem Verb; das Subjektpronomen davor ist unüblich."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Verneine: 'Hablo inglés.'"
+        },
+        "solution": "No hablo inglés.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_qst_001"
+      ],
+      "tags": [
+        "negation",
+        "no",
+        "word_order"
+      ]
+    },
+    {
+      "id": "gr_a1_es_qst_003",
+      "level": "A1",
+      "category": "questions_negation",
+      "order": 30,
+      "title": {
+        "de": "W-Fragen: Fragewort + Verb (+ Subjekt)"
+      },
+      "summary": {
+        "de": "¿Dónde vives? – Fragewort, Verb, fertig. Kein Hilfsverb, meist kein Subjektpronomen."
+      },
+      "explanation": {
+        "de": "W-Fragen beginnen mit dem Fragewort: qué (was), dónde (wo), cuándo (wann), cómo (wie), quién (wer), cuánto (wie viel). Danach folgt direkt das konjugierte Verb, das Subjektpronomen wird meist weggelassen: '¿Dónde vives?' = 'Wo wohnst du?' Ein Hilfsverb wie englisch 'do' gibt es nicht. Die Fragezeichen stehen wieder beidseitig: '¿...?'"
+      },
+      "contrast": {
+        "de": "Deutsch: Fragewort + Verb + Subjekt ('Wo wohnst du?'). Englisch: Fragewort + do + Subjekt + Verb. Spanisch: Fragewort + Verb, Subjekt meist weg."
+      },
+      "examples": [
+        {
+          "l1": "Wo wohnst du?",
+          "l2": "¿Dónde vives?"
+        },
+        {
+          "l1": "Wann beginnt der Film?",
+          "l2": "¿Cuándo empieza la película?"
+        },
+        {
+          "l1": "Was machst du?",
+          "l2": "¿Qué haces?",
+          "hint": {
+            "de": "kein Subjektpronomen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "¿Qué tú quieres?",
+        "correct": "¿Qué quieres?",
+        "why": {
+          "de": "Das Subjektpronomen wird in W-Fragen meist weggelassen; '¿Qué quieres tú?' wäre betont."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Wo arbeitest du?'"
+        },
+        "solution": "¿Dónde trabajas?",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_qst_001"
+      ],
+      "tags": [
+        "wh_questions",
+        "question_words"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_001",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 10,
+      "title": {
+        "de": "Presente: Verben auf -ar (hablar)"
+      },
+      "summary": {
+        "de": "Eine Endungsreihe für alle -ar-Verben: hablo, hablas, habla, hablamos, habláis, hablan."
+      },
+      "explanation": {
+        "de": "Die meisten spanischen Verben enden auf -ar. Man nimmt den Stamm (habl-) und hängt die Personenendungen an: hablo (ich), hablas (du), habla (er/sie/Sie), hablamos (wir), habláis (ihr), hablan (sie/Sie). Die Endung zeigt die Person, deshalb steht das Subjektpronomen meist nicht. Das Presente deckt wie im Deutschen Gewohnheit und aktuellen Zustand ab; für 'gerade jetzt' gibt es die Verlaufsform estar + gerundio."
+      },
+      "contrast": {
+        "de": "Deutsch: arbeite/arbeite gerade – eine Form. Spanisch: Presente für Gewohnheit, estar + gerundio für 'gerade jetzt'."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche Spanisch.",
+          "l2": "Hablo español."
+        },
+        {
+          "l1": "Wir arbeiten in Bern.",
+          "l2": "Trabajamos en Bern."
+        },
+        {
+          "l1": "Sie (Pl.) singen.",
+          "l2": "Cantan.",
+          "hint": {
+            "de": "Endung -an für sie (Pl.)"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Yo habla español.",
+        "correct": "Yo hablo español.",
+        "why": {
+          "de": "Die Endung -o gehört zur 1. Person Singular, -a zur 3. Person."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: 'Nosotros ___ (estudiar) español.'"
+        },
+        "solution": "estudiamos",
+        "accepted": []
+      },
+      "tags": [
+        "presente",
+        "ar_verbs",
+        "conjugation"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_002",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 20,
+      "title": {
+        "de": "Presente: Verben auf -er und -ir (comer, vivir)"
+      },
+      "summary": {
+        "de": "Zwei Endungsreihen, die sich nur in wir/ihr unterscheiden: como/vivo, comes/vives, come/vive …"
+      },
+      "explanation": {
+        "de": "Verben auf -er (comer = essen) und -ir (vivir = leben) haben fast dieselben Endungen. Nur in der 1. und 2. Person Plural unterscheiden sie sich: comemos/vivimos, coméis/vivís. Die übrigen Formen sind gleich: como/vivo, comes/vives, come/vive, comen/viven. Auch hier trägt die Endung die Person, das Subjektpronomen bleibt meist weg."
+      },
+      "contrast": {
+        "de": "Deutsch: esse/lebe – Endungen -e/-st/-t. Spanisch: -o/-es/-e für -er und -ir, Unterschied nur bei wir/ihr."
+      },
+      "examples": [
+        {
+          "l1": "Ich esse Reis.",
+          "l2": "Como arroz."
+        },
+        {
+          "l1": "Wir leben in Zürich.",
+          "l2": "Vivimos en Zúrich."
+        },
+        {
+          "l1": "Ihr esst um acht.",
+          "l2": "Coméis a las ocho.",
+          "hint": {
+            "de": "vosotros-Form auf -éis"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Vivimos en Zúrich. (für 'ich lebe')",
+        "correct": "Vivo en Zúrich.",
+        "why": {
+          "de": "-imos gehört zu 'wir'; 'ich' endet auf -o."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: 'Ella ___ (comer) pizza.'"
+        },
+        "solution": "come",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_001"
+      ],
+      "tags": [
+        "presente",
+        "er_ir_verbs",
+        "conjugation"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_003",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 30,
+      "title": {
+        "de": "Unregelmässige Verben: ser, estar, tener, ir, hacer"
+      },
+      "summary": {
+        "de": "Fünf Verben, die fast jeder Satz braucht – und die man auswendig lernt."
+      },
+      "explanation": {
+        "de": "Die wichtigsten unregelmässigen Verben im Presente: ser (sein) – soy, eres, es, somos, sois, son; estar (sein, sich befinden) – estoy, estás, está, estamos, estáis, están; tener (haben) – tengo, tienes, tiene, tenemos, tenéis, tienen; ir (gehen) – voy, vas, va, vamos, vais, van; hacer (machen) – hago, haces, hace, hacemos, hacéis, hacen. Diese Formen kommen in fast jedem A1-Satz vor und sollten sitzen."
+      },
+      "contrast": {
+        "de": "Deutsch: bin/ist, habe/hat, gehe/geht. Spanisch: eigene Stämme (soy, tengo, voy, hago), die man nicht aus dem Infinitiv ableiten kann."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin Lehrer.",
+          "l2": "Soy profesor."
+        },
+        {
+          "l1": "Ich habe Hunger.",
+          "l2": "Tengo hambre.",
+          "hint": {
+            "de": "tengo = ich habe"
+          }
+        },
+        {
+          "l1": "Wir gehen nach Hause.",
+          "l2": "Vamos a casa."
+        }
+      ],
+      "pitfall": {
+        "wrong": "Yo soy hambre.",
+        "correct": "Tengo hambre.",
+        "why": {
+          "de": "Hunger, Durst und Alter werden mit tener gebildet, nicht mit ser."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: 'Ella ___ (tener) veinte años.'"
+        },
+        "solution": "tiene",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_001"
+      ],
+      "tags": [
+        "irregular_verbs",
+        "ser",
+        "estar",
+        "tener",
+        "ir",
+        "hacer"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_004",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 40,
+      "title": {
+        "de": "ir a + Infinitiv: die nahe Zukunft"
+      },
+      "summary": {
+        "de": "'Voy a estudiar' = 'Ich werde studieren' – mit konjugiertem ir + a + Grundform."
+      },
+      "explanation": {
+        "de": "Für die nahe Zukunft nutzt Spanisch 'ir a' + Infinitiv: 'Voy a estudiar.' = 'Ich werde studieren.' Das Verb 'ir' wird konjugiert (voy, vas, va, vamos, vais, van), danach folgen 'a' und die Grundform des Vollverbs. Im Deutschen entspricht das meist Präsens + Zeitangabe ('Morgen lerne ich') oder Futur ('Ich werde lernen')."
+      },
+      "contrast": {
+        "de": "Deutsch: Präsens + 'morgen' oder 'werden' + Infinitiv. Spanisch: ir a + Infinitiv für die nahe Zukunft."
+      },
+      "examples": [
+        {
+          "l1": "Ich werde morgen lernen.",
+          "l2": "Voy a estudiar mañana."
+        },
+        {
+          "l1": "Was wirst du machen?",
+          "l2": "¿Qué vas a hacer?"
+        },
+        {
+          "l1": "Wir werden ins Kino gehen.",
+          "l2": "Vamos a ir al cine.",
+          "hint": {
+            "de": "vamos a + Infinitiv"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Voy estudiar.",
+        "correct": "Voy a estudiar.",
+        "why": {
+          "de": "Zwischen ir und Infinitiv steht immer 'a'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Ich werde ein Buch lesen.'"
+        },
+        "solution": "Voy a leer un libro.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_003"
+      ],
+      "tags": [
+        "future",
+        "ir_a",
+        "periphrasis"
+      ]
+    },
+    {
+      "id": "gr_a1_es_vrb_005",
+      "level": "A1",
+      "category": "verbs_tenses",
+      "order": 50,
+      "title": {
+        "de": "estar + gerundio: was gerade passiert"
+      },
+      "summary": {
+        "de": "'Estoy estudiando' = 'Ich lerne gerade' – estar + Verb mit -ando/-iendo."
+      },
+      "explanation": {
+        "de": "Für Handlungen, die gerade jetzt ablaufen, nutzt Spanisch 'estar' + Gerundio: 'Estoy estudiando.' = 'Ich lerne gerade.' Das Gerundio endet bei -ar-Verben auf -ando (hablando), bei -er/-ir-Verben auf -iendo (comiendo, viviendo). 'estar' wird konjugiert (estoy, estás, está …). Anders als im Deutschen ('Ich lerne gerade') braucht der Satz die Verlaufsform, ähnlich wie englisch 'I am learning'."
+      },
+      "contrast": {
+        "de": "Deutsch: Präsens + 'gerade'. Spanisch: estar + gerundio. Englisch: be + -ing – dieselbe Idee, andere Form."
+      },
+      "examples": [
+        {
+          "l1": "Ich lerne gerade.",
+          "l2": "Estoy estudiando.",
+          "hint": {
+            "de": "estar + -ando"
+          }
+        },
+        {
+          "l1": "Sie isst gerade.",
+          "l2": "Está comiendo.",
+          "hint": {
+            "de": "-er wird -iendo"
+          }
+        },
+        {
+          "l1": "Was machst du gerade?",
+          "l2": "¿Qué estás haciendo?"
+        }
+      ],
+      "pitfall": {
+        "wrong": "Estoy estudio.",
+        "correct": "Estoy estudiando.",
+        "why": {
+          "de": "Nach estar steht das Gerundio (-ando/-iendo), nicht die Präsensform."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Wir schauen gerade fern.'"
+        },
+        "solution": "Estamos viendo la tele.",
+        "accepted": [
+          "Estamos mirando la tele."
+        ]
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_001",
+        "gr_a1_es_seh_001"
+      ],
+      "tags": [
+        "progressive",
+        "gerundio",
+        "estar"
+      ]
+    },
+    {
+      "id": "gr_a1_es_seh_001",
+      "level": "A1",
+      "category": "ser_estar_hay",
+      "order": 10,
+      "title": {
+        "de": "ser vs. estar: Eigenschaft vs. Zustand"
+      },
+      "summary": {
+        "de": "'Soy profesor' (Beruf), 'estoy cansado' (Zustand) – zwei Verben für 'sein'."
+      },
+      "explanation": {
+        "de": "Spanisch hat zwei Verben für 'sein'. 'ser' steht für Identität, Beruf, Herkunft und dauerhafte Eigenschaften: 'Soy profesor.' (Ich bin Lehrer.), 'Es de Bern.' (Er ist aus Bern.), 'La casa es grande.' (Das Haus ist gross.) 'estar' steht für Zustand und Ort: 'Estoy cansado.' (Ich bin müde.), 'Está en casa.' (Er ist zu Hause.) Die Grenze ist nicht immer scharf, aber die Grundregel 'ser = Wesen, estar = Zustand/Ort' trägt die meisten A1-Fälle."
+      },
+      "contrast": {
+        "de": "Deutsch: ein 'sein' für alles. Spanisch: ser für Identität/Eigenschaft, estar für Zustand/Ort. Englisch hat nur 'be' – die Unterscheidung ist eine spanische Besonderheit."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin Lehrer.",
+          "l2": "Soy profesor.",
+          "hint": {
+            "de": "Beruf: ser"
+          }
+        },
+        {
+          "l1": "Ich bin müde.",
+          "l2": "Estoy cansado.",
+          "hint": {
+            "de": "Zustand: estar"
+          }
+        },
+        {
+          "l1": "Sie ist aus Spanien.",
+          "l2": "Es de España.",
+          "hint": {
+            "de": "Herkunft: ser"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Estoy profesor.",
+        "correct": "Soy profesor.",
+        "why": {
+          "de": "Beruf und Identität gehören zu ser; estar wäre ein Zustand ('vorübergehend Lehrer')."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ser oder estar ein: 'La sopa ___ caliente.'"
+        },
+        "solution": "está",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_003"
+      ],
+      "tags": [
+        "ser",
+        "estar",
+        "copula"
+      ]
+    },
+    {
+      "id": "gr_a1_es_seh_002",
+      "level": "A1",
+      "category": "ser_estar_hay",
+      "order": 20,
+      "title": {
+        "de": "hay vs. está/están: es gibt vs. es befindet sich"
+      },
+      "summary": {
+        "de": "'Hay un parque' (es gibt einen Park) – 'El parque está allí' (der Park ist dort)."
+      },
+      "explanation": {
+        "de": "'hay' ist die unveränderliche Form von 'haber' und bedeutet 'es gibt': 'Hay un parque.' (Es gibt einen Park.), 'Hay dos baños.' (Es gibt zwei Bäder.) Es wird nie gebeugt – 'hay' bleibt für Singular und Plural gleich. Für die Lage einer bereits bekannten Sache steht 'estar': 'El parque está allí.' (Der Park ist dort.), 'Los baños están arriba.' (Die Bäder sind oben.) Deutsch unterscheidet 'es gibt' und 'ist', Spanisch 'hay' und 'está/están'."
+      },
+      "contrast": {
+        "de": "Deutsch: 'es gibt' + Akkusativ vs. 'ist/steht'. Spanisch: hay (unveränderlich) vs. está/están (konjugiert). Englisch: there is/are vs. is/are."
+      },
+      "examples": [
+        {
+          "l1": "Es gibt einen Park in der Nähe.",
+          "l2": "Hay un parque cerca.",
+          "hint": {
+            "de": "hay = es gibt"
+          }
+        },
+        {
+          "l1": "Der Park ist dort.",
+          "l2": "El parque está allí.",
+          "hint": {
+            "de": "Lage: estar"
+          }
+        },
+        {
+          "l1": "Gibt es hier ein Café?",
+          "l2": "¿Hay un café aquí?"
+        }
+      ],
+      "pitfall": {
+        "wrong": "Está un parque cerca.",
+        "correct": "Hay un parque cerca.",
+        "why": {
+          "de": "Für 'es gibt' steht hay; está wäre die Lage einer bekannten Sache."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze hay oder está ein: '___ dos libros en la mesa.'"
+        },
+        "solution": "Hay",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_seh_001"
+      ],
+      "tags": [
+        "hay",
+        "estar",
+        "existential"
+      ]
+    },
+    {
+      "id": "gr_a1_es_gst_001",
+      "level": "A1",
+      "category": "gustar_verbs",
+      "order": 10,
+      "title": {
+        "de": "me gusta / me gustan: 'mir gefällt' statt 'ich mag'"
+      },
+      "summary": {
+        "de": "Spanisch sagt 'mir gefällt das Buch' – das Buch ist das Subjekt, 'me' ist die Person."
+      },
+      "explanation": {
+        "de": "Das Verb 'gustar' funktioniert anders als 'mögen' im Deutschen: Nicht die Person ist das Subjekt, sondern die Sache. 'Me gusta el libro.' heisst wörtlich 'Mir gefällt das Buch.' Die Person steht als indirektes Objektpronomen (me, te, le, nos, os, les), das Verb richtet sich nach der Sache: 'Me gusta el libro.' (Singular), 'Me gustan los libros.' (Plural). Für 'ich mag' im Deutschen ist das die nächste Entsprechung – für deutschsprachige Lernende oft eingängiger als das englische 'I like'."
+      },
+      "contrast": {
+        "de": "Deutsch: 'Ich mag das Buch' (Person = Subjekt). Spanisch: 'Me gusta el libro' (Sache = Subjekt, Person = indirektes Objekt). Englisch: 'I like the book' (wie Deutsch)."
+      },
+      "examples": [
+        {
+          "l1": "Mir gefällt das Buch.",
+          "l2": "Me gusta el libro.",
+          "hint": {
+            "de": "Sache im Singular: gusta"
+          }
+        },
+        {
+          "l1": "Mir gefallen die Bücher.",
+          "l2": "Me gustan los libros.",
+          "hint": {
+            "de": "Sache im Plural: gustan"
+          }
+        },
+        {
+          "l1": "Gefällt dir Kaffee?",
+          "l2": "¿Te gusta el café?"
+        }
+      ],
+      "pitfall": {
+        "wrong": "Me gusta los libros.",
+        "correct": "Me gustan los libros.",
+        "why": {
+          "de": "Das Verb richtet sich nach der Sache: Plural → gustan."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Wir mögen spanische Musik.'"
+        },
+        "solution": "Nos gusta la música española.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_pro_002"
+      ],
+      "tags": [
+        "gustar",
+        "indirect_object",
+        "likes"
+      ]
+    },
+    {
+      "id": "gr_a1_es_gst_002",
+      "level": "A1",
+      "category": "gustar_verbs",
+      "order": 20,
+      "title": {
+        "de": "encantar, doler, interesar: dasselbe Muster wie gustar"
+      },
+      "summary": {
+        "de": "'Me duele la cabeza' (mir tut der Kopf weh) – gleiche Struktur, andere Verben."
+      },
+      "explanation": {
+        "de": "Mehrere spanische Verben folgen dem gustar-Muster: Die Person steht als indirektes Objektpronomen, das Verb richtet sich nach der Sache. 'encantar' (sehr gefallen): 'Me encanta el cine.' (Ich liebe das Kino.) 'doler' (wehtun): 'Me duele la cabeza.' (Mir tut der Kopf weh.), 'Me duelen los pies.' (Mir tun die Füsse weh.) 'interesar' (interessieren): 'Me interesa la historia.' (Mich interessiert die Geschichte.)"
+      },
+      "contrast": {
+        "de": "Deutsch: 'Mir tut der Kopf weh' – schon ähnlich, aber mit anderem Verb. Spanisch: doler/encantar/interesar + indirektes Objektpronomen, Verb nach der Sache."
+      },
+      "examples": [
+        {
+          "l1": "Mir tut der Kopf weh.",
+          "l2": "Me duele la cabeza."
+        },
+        {
+          "l1": "Mir gefallen die Füsse nicht.",
+          "l2": "Me duelen los pies.",
+          "hint": {
+            "de": "Plural: duelen"
+          }
+        },
+        {
+          "l1": "Ich liebe das Kino.",
+          "l2": "Me encanta el cine."
+        }
+      ],
+      "pitfall": {
+        "wrong": "Me duele los pies.",
+        "correct": "Me duelen los pies.",
+        "why": {
+          "de": "Wie bei gustar richtet sich das Verb nach der Sache: Plural → duelen."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Mir gefällt die Musik sehr.'"
+        },
+        "solution": "Me encanta la música.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_gst_001"
+      ],
+      "tags": [
+        "gustar_like_verbs",
+        "doler",
+        "encantar"
+      ]
+    },
+    {
+      "id": "gr_a1_es_nou_001",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 10,
+      "title": {
+        "de": "el/la und Genus: -o meist männlich, -a meist weiblich"
+      },
+      "summary": {
+        "de": "Tisch = la mesa, Buch = el libro – das Genus folgt oft der Endung, aber nicht immer."
+      },
+      "explanation": {
+        "de": "Spanische Nomen sind männlich (el) oder weiblich (la). Die Endung hilft: -o ist meist männlich (el libro), -a meist weiblich (la mesa). Aber es gibt Ausnahmen: 'el problema', 'el día', 'la mano', 'la foto'. Das Genus im Deutschen hilft nicht: 'la mesa' (weiblich) = 'der Tisch' (männlich). Am besten lernt man das Nomen gleich mit Artikel: 'la mesa', nicht 'mesa'."
+      },
+      "contrast": {
+        "de": "Deutsch: der/die/das, Genus oft am Wort erkennbar. Spanisch: el/la, Endung -o/-a hilft, aber Ausnahmen; Genus deckt sich nicht mit dem Deutschen."
+      },
+      "examples": [
+        {
+          "l1": "der Tisch",
+          "l2": "la mesa",
+          "hint": {
+            "de": "Endung -a → weiblich"
+          }
+        },
+        {
+          "l1": "das Buch",
+          "l2": "el libro",
+          "hint": {
+            "de": "Endung -o → männlich"
+          }
+        },
+        {
+          "l1": "das Problem",
+          "l2": "el problema",
+          "hint": {
+            "de": "Ausnahme trotz -a"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "el mesa",
+        "correct": "la mesa",
+        "why": {
+          "de": "Nomen auf -a sind meist weiblich; das Genus lernt man am besten mit dem Artikel."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze den Artikel: '___ casa es grande.'"
+        },
+        "solution": "La",
+        "accepted": []
+      },
+      "tags": [
+        "gender",
+        "articles",
+        "el_la"
+      ]
+    },
+    {
+      "id": "gr_a1_es_nou_002",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 20,
+      "title": {
+        "de": "Plural: -s nach Vokal, -es nach Konsonant"
+      },
+      "summary": {
+        "de": "libro → libros, ciudad → ciudades – zwei Regeln, wenige Ausnahmen."
+      },
+      "explanation": {
+        "de": "Der spanische Plural ist regelmässig: Endet das Nomen auf einen Vokal, hängt man -s an (libro → libros, mesa → mesas). Endet es auf einen Konsonanten, hängt man -es an (ciudad → ciudades, profesor → profesores). Bei Wörtern auf -z wird z zu c: lápiz → lápices. Bei -ión fällt der Akzent weg und es kommt -es dazu: nación → naciones."
+      },
+      "contrast": {
+        "de": "Deutsch: fünf Pluralendungen (-e, -er, -s, -n, Umlaut). Spanisch: -s nach Vokal, -es nach Konsonant – sehr regelmässig."
+      },
+      "examples": [
+        {
+          "l1": "das Buch – die Bücher",
+          "l2": "el libro – los libros",
+          "hint": {
+            "de": "Vokal + s"
+          }
+        },
+        {
+          "l1": "die Stadt – die Städte",
+          "l2": "la ciudad – las ciudades",
+          "hint": {
+            "de": "Konsonant + es"
+          }
+        },
+        {
+          "l1": "der Bleistift – die Bleistifte",
+          "l2": "el lápiz – los lápices",
+          "hint": {
+            "de": "z wird c"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "los libro",
+        "correct": "los libros",
+        "why": {
+          "de": "Im Plural braucht das Nomen die -s-Endung; der Artikel allein reicht nicht."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde den Plural: 'la ciudad – las ___'"
+        },
+        "solution": "ciudades",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_nou_001"
+      ],
+      "tags": [
+        "plural",
+        "nouns"
+      ]
+    },
+    {
+      "id": "gr_a1_es_nou_003",
+      "level": "A1",
+      "category": "nouns_articles",
+      "order": 30,
+      "title": {
+        "de": "un/una/unos/unas vs. el/la/los/las"
+      },
+      "summary": {
+        "de": "'un libro' (ein Buch) vs. 'el libro' (das Buch) – unbestimmt vs. bestimmt."
+      },
+      "explanation": {
+        "de": "Der unbestimmte Artikel richtet sich nach dem Genus: un (männlich), una (weiblich), unos/unas im Plural. 'un libro' = 'ein Buch', 'una mesa' = 'ein Tisch', 'unos libros' = 'einige Bücher'. Der bestimmte Artikel ist el/la/los/las: 'el libro', 'la mesa', 'los libros', 'las mesas'. Anders als im Deutschen gibt es keinen Kasus: 'el libro' bleibt in jeder Funktion gleich."
+      },
+      "contrast": {
+        "de": "Deutsch: ein/eine + Kasusformen (einen, einem). Spanisch: un/una/unos/unas ohne Kasus; bestimmt el/la/los/las."
+      },
+      "examples": [
+        {
+          "l1": "Ich sehe ein Buch.",
+          "l2": "Veo un libro."
+        },
+        {
+          "l1": "Das Buch ist gut.",
+          "l2": "El libro es bueno."
+        },
+        {
+          "l1": "Ich brauche einen Tisch.",
+          "l2": "Necesito una mesa.",
+          "hint": {
+            "de": "kein Akkusativartikel"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Veo un mesa.",
+        "correct": "Veo una mesa.",
+        "why": {
+          "de": "una vor weiblichen Nomen, un vor männlichen."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: '___ casa es nueva.' (unbestimmt)"
+        },
+        "solution": "Una",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_nou_001"
+      ],
+      "tags": [
+        "articles",
+        "indefinite",
+        "definite"
+      ]
+    },
+    {
+      "id": "gr_a1_es_det_001",
+      "level": "A1",
+      "category": "determiners_quantifiers",
+      "order": 10,
+      "title": {
+        "de": "mucho/muchos und muy vs. mucho"
+      },
+      "summary": {
+        "de": "'mucho' passt sich dem Nomen an, 'muy' steht vor Adjektiven."
+      },
+      "explanation": {
+        "de": "'mucho' (viel, viele) ist ein Mengenwort und richtet sich nach dem Nomen: 'mucho dinero' (viel Geld, männlich Singular), 'mucha agua' (viel Wasser, weiblich), 'muchos libros' (viele Bücher), 'muchas casas' (viele Häuser). 'muy' (sehr) steht dagegen vor Adjektiven und ändert sich nicht: 'muy grande' (sehr gross), 'muy cansado' (sehr müde). Die häufige Verwechslung: 'mucho grande' ist falsch, 'muy grande' richtig."
+      },
+      "contrast": {
+        "de": "Deutsch: 'viel' vs. 'sehr' – zwei Wörter. Spanisch: mucho (Menge, mit Angleichung) vs. muy (vor Adjektiv, unveränderlich)."
+      },
+      "examples": [
+        {
+          "l1": "Ich habe viele Bücher.",
+          "l2": "Tengo muchos libros.",
+          "hint": {
+            "de": "mucho + Plural"
+          }
+        },
+        {
+          "l1": "Das Haus ist sehr gross.",
+          "l2": "La casa es muy grande.",
+          "hint": {
+            "de": "muy vor Adjektiv"
+          }
+        },
+        {
+          "l1": "Ich habe viel Zeit.",
+          "l2": "Tengo mucho tiempo."
+        }
+      ],
+      "pitfall": {
+        "wrong": "La casa es mucho grande.",
+        "correct": "La casa es muy grande.",
+        "why": {
+          "de": "Vor Adjektiven steht muy; mucho gehört zu Nomen."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze muy oder mucho ein: 'Tengo ___ trabajo.'"
+        },
+        "solution": "mucho",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_nou_001"
+      ],
+      "tags": [
+        "mucho",
+        "muy",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "gr_a1_es_det_002",
+      "level": "A1",
+      "category": "determiners_quantifiers",
+      "order": 20,
+      "title": {
+        "de": "algo, nada, alguien, nadie: etwas und nichts"
+      },
+      "summary": {
+        "de": "etwas/nichts, jemand/niemand – mit doppelter Verneinung im verneinten Satz."
+      },
+      "explanation": {
+        "de": "Die wichtigsten Indefinitpronomen sind algo (etwas), nada (nichts), alguien (jemand), nadie (niemand). Sie stehen allein und ersetzen ein Nomen. In verneinten Sätzen steht 'no' vor dem Verb und die Verneinungsform danach: 'No veo nada.' (Ich sehe nichts.), 'No hay nadie.' (Es ist niemand da.). Diese doppelte Verneinung ist im Spanischen korrekt und normal – anders als im Englischen, wo 'I don't see nothing' falsch ist. 'algo' und 'alguien' stehen in bejahten Sätzen und Fragen: '¿Quieres algo?' (Möchtest du etwas?)"
+      },
+      "contrast": {
+        "de": "Deutsch: 'nichts' und 'niemand' stehen allein. Spanisch: 'no' + 'nada'/'nadie' – doppelte Verneinung ist Pflicht. Englisch: 'not ... anything' – 'not' und 'anything', nicht 'nothing'."
+      },
+      "examples": [
+        {
+          "l1": "Ich sehe nichts.",
+          "l2": "No veo nada.",
+          "hint": {
+            "de": "no + nada"
+          }
+        },
+        {
+          "l1": "Es ist niemand da.",
+          "l2": "No hay nadie.",
+          "hint": {
+            "de": "no + nadie"
+          }
+        },
+        {
+          "l1": "Möchtest du etwas?",
+          "l2": "¿Quieres algo?"
+        }
+      ],
+      "pitfall": {
+        "wrong": "No veo algo.",
+        "correct": "No veo nada.",
+        "why": {
+          "de": "In verneinten Sätzen steht die Verneinungsform 'nada', nicht 'algo'. 'algo' gehört in bejahte Sätze und Fragen."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Ich verstehe nichts.'"
+        },
+        "solution": "No entiendo nada.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_qst_002"
+      ],
+      "tags": [
+        "indefinites",
+        "negation",
+        "double_negation"
+      ]
+    },
+    {
+      "id": "gr_a1_es_pro_001",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 10,
+      "title": {
+        "de": "tú, usted, vosotros: du, Sie, ihr"
+      },
+      "summary": {
+        "de": "Spanisch unterscheidet wie Deutsch zwischen du und Sie – und hat eine eigene ihr-Form."
+      },
+      "explanation": {
+        "de": "Die Subjektpronomen: yo (ich), tú (du), él/ella (er/sie), usted (Sie, formell), nosotros/nosotras (wir), vosotros/vosotras (ihr), ellos/ellas (sie), ustedes (Sie, Pl.). 'tú' ist vertraut, 'usted' formell – ähnlich wie du/Sie im Deutschen. 'vosotros' gibt es nur in Spanien; in Lateinamerika nutzt man 'ustedes' auch für 'ihr'. Die Pronomen werden nur zur Betonung gesetzt, weil die Verbendung die Person zeigt."
+      },
+      "contrast": {
+        "de": "Deutsch: du/Sie/ihr. Spanisch: tú/usted/vosotros – dieselbe Dreiteilung; in Lateinamerika fällt vosotros weg."
+      },
+      "examples": [
+        {
+          "l1": "Wie heisst du?",
+          "l2": "¿Cómo te llamas?",
+          "hint": {
+            "de": "tú = du"
+          }
+        },
+        {
+          "l1": "Wie heissen Sie?",
+          "l2": "¿Cómo se llama usted?",
+          "hint": {
+            "de": "usted = Sie"
+          }
+        },
+        {
+          "l1": "Wo wohnt ihr?",
+          "l2": "¿Dónde vivís?",
+          "hint": {
+            "de": "vosotros-Form"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "¿Cómo te llama usted?",
+        "correct": "¿Cómo se llama usted?",
+        "why": {
+          "de": "Zu usted gehört 'se', nicht 'te'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Wo wohnst du?'"
+        },
+        "solution": "¿Dónde vives?",
+        "accepted": [
+          "¿Dónde vives tú?"
+        ]
+      },
+      "tags": [
+        "subject_pronouns",
+        "tú_usted",
+        "vosotros"
+      ]
+    },
+    {
+      "id": "gr_a1_es_pro_002",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 20,
+      "title": {
+        "de": "Objektpronomen: me, te, lo/la, le, nos, os, los/las, les"
+      },
+      "summary": {
+        "de": "'Lo veo' (ich sehe ihn) – das Pronomen steht vor dem Verb."
+      },
+      "explanation": {
+        "de": "Objektpronomen ersetzen das Nomen und stehen meist vor dem konjugierten Verb: 'Lo veo.' (Ich sehe ihn/es.), 'La veo.' (Ich sehe sie.), 'Te veo.' (Ich sehe dich.), 'Nos veo.' (Ich sehe euch.) Direkte Objekte: me, te, lo/la, nos, os, los/las. Indirekte Objekte: me, te, le, nos, os, les. Bei 'le' wird im Spanischen oft 'se' daraus, wenn gleichzeitig 'lo/la' folgt: 'Se lo doy.' (Ich gebe es ihm.)"
+      },
+      "contrast": {
+        "de": "Deutsch: mich/mir, dich/dir – Pronomen nach dem Verb oder am Satzanfang. Spanisch: Pronomen vor dem konjugierten Verb, 'mich' und 'mir' fallen in 'me' zusammen."
+      },
+      "examples": [
+        {
+          "l1": "Ich sehe ihn.",
+          "l2": "Lo veo.",
+          "hint": {
+            "de": "lo = ihn (männlich)"
+          }
+        },
+        {
+          "l1": "Ich sehe sie.",
+          "l2": "La veo.",
+          "hint": {
+            "de": "la = sie (weiblich)"
+          }
+        },
+        {
+          "l1": "Ich gebe es ihm.",
+          "l2": "Se lo doy.",
+          "hint": {
+            "de": "le + lo → se lo"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Veo lo.",
+        "correct": "Lo veo.",
+        "why": {
+          "de": "Das Objektpronomen steht vor dem konjugierten Verb, nicht dahinter."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Ich sehe dich.'"
+        },
+        "solution": "Te veo.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_pro_001"
+      ],
+      "tags": [
+        "object_pronouns",
+        "direct_object",
+        "indirect_object"
+      ]
+    },
+    {
+      "id": "gr_a1_es_pro_003",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 30,
+      "title": {
+        "de": "Reflexivpronomen und llamarse: 'Me llamo Anna'"
+      },
+      "summary": {
+        "de": "'Ich heisse' ist im Spanischen 'ich nenne mich' – mit Reflexivpronomen."
+      },
+      "explanation": {
+        "de": "Viele spanische Verben sind reflexiv: Das Pronomen bezieht sich auf das Subjekt. 'llamarse' (sich nennen) ist das klassische Beispiel: 'Me llamo Anna.' (Ich heisse Anna.), '¿Cómo te llamas?' (Wie heisst du?), 'Se llama Pedro.' (Er heisst Pedro.) Die Reflexivpronomen: me, te, se, nos, os, se. Sie stehen wie die Objektpronomen vor dem konjugierten Verb. Auch 'levantarse' (aufstehen), 'ducharse' (duschen) und 'sentarse' (sich setzen) funktionieren so."
+      },
+      "contrast": {
+        "de": "Deutsch: 'Ich heisse' ohne Reflexivpronomen. Spanisch: 'Me llamo' – wörtlich 'ich nenne mich'; reflexive Verben sind im Spanischen häufiger."
+      },
+      "examples": [
+        {
+          "l1": "Ich heisse Anna.",
+          "l2": "Me llamo Anna."
+        },
+        {
+          "l1": "Wie heisst du?",
+          "l2": "¿Cómo te llamas?"
+        },
+        {
+          "l1": "Ich stehe um sieben auf.",
+          "l2": "Me levanto a las siete.",
+          "hint": {
+            "de": "levantarse = aufstehen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Llamo Anna.",
+        "correct": "Me llamo Anna.",
+        "why": {
+          "de": "Ohne Reflexivpronomen bedeutet 'llamo' 'ich rufe' – 'me llamo' heisst 'ich heisse'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Er heisst Pedro.'"
+        },
+        "solution": "Se llama Pedro.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_pro_002"
+      ],
+      "tags": [
+        "reflexive_verbs",
+        "llamarse"
+      ]
+    },
+    {
+      "id": "gr_a1_es_pro_004",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 40,
+      "title": {
+        "de": "Possessiv: mi/mis, mío/mía und 'de + Name'"
+      },
+      "summary": {
+        "de": "'mi libro' (mein Buch), 'el libro de Anna' (Annas Buch) – kein 's-Genitiv."
+      },
+      "explanation": {
+        "de": "Vor dem Nomen stehen die kurzen Possessivformen mi/mis (mein), tu/tus (dein), su/sus (sein/ihr), nuestro/nuestra (unser), vuestro/vuestra (euer). Sie richten sich nur nach dem Nomen in Zahl und Genus: 'mi libro', 'mis libros', 'nuestra casa'. Ohne Nomen stehen die langen Formen: mío/mía, tuyo/tuya, suyo/suya – 'El libro es mío.' (Das Buch ist meins.) Den deutschen Genitiv ('Annas Buch') gibt es nicht: Spanisch sagt 'el libro de Anna' (das Buch von Anna)."
+      },
+      "contrast": {
+        "de": "Deutsch: mein/meine + Genitiv ('Annas Buch'). Spanisch: mi/mis nach Zahl, mío ohne Nomen, 'de + Name' statt Genitiv."
+      },
+      "examples": [
+        {
+          "l1": "Das ist mein Buch.",
+          "l2": "Este es mi libro."
+        },
+        {
+          "l1": "Das Buch ist meins.",
+          "l2": "El libro es mío.",
+          "hint": {
+            "de": "Langform ohne Nomen"
+          }
+        },
+        {
+          "l1": "Annas Buch",
+          "l2": "el libro de Anna",
+          "hint": {
+            "de": "de + Name statt 's"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Anna's libro",
+        "correct": "el libro de Anna",
+        "why": {
+          "de": "Der englische 's-Genitiv existiert im Spanischen nicht; stattdessen 'de + Name'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Meine Schwester heisst Lea.'"
+        },
+        "solution": "Mi hermana se llama Lea.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_pro_001"
+      ],
+      "tags": [
+        "possessives",
+        "de_genitive"
+      ]
+    },
+    {
+      "id": "gr_a1_es_pro_005",
+      "level": "A1",
+      "category": "pronouns",
+      "order": 50,
+      "title": {
+        "de": "Demonstrativ: este/esta, ese/esa, aquel/aquella"
+      },
+      "summary": {
+        "de": "Drei Entfernungsstufen: este (hier), ese (dort), aquel (dort hinten)."
+      },
+      "explanation": {
+        "de": "Spanisch hat drei Demonstrativreihen: este/esta (nah beim Sprecher: dieses hier), ese/esa (beim Gegenüber: das da), aquel/aquella (weit weg: jenes dort). Sie richten sich nach dem Nomen: 'este libro', 'esta mesa', 'estos libros', 'estas mesas'. Anders als das deutsche 'dieser/diese/dieses' gibt es keinen Kasus, aber Genus und Zahl werden markiert."
+      },
+      "contrast": {
+        "de": "Deutsch: dieser/diese/dieses (nah) und jener (fern) – zwei Stufen. Spanisch: drei Stufen (este/ese/aquel), jeweils mit Genus und Zahl."
+      },
+      "examples": [
+        {
+          "l1": "Dieses Buch hier ist gut.",
+          "l2": "Este libro es bueno.",
+          "hint": {
+            "de": "nah: este"
+          }
+        },
+        {
+          "l1": "Das Buch da ist besser.",
+          "l2": "Ese libro es mejor.",
+          "hint": {
+            "de": "beim Gegenüber: ese"
+          }
+        },
+        {
+          "l1": "Jenes Haus dort ist alt.",
+          "l2": "Aquella casa es vieja.",
+          "hint": {
+            "de": "weit weg: aquella"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Este mesa es grande.",
+        "correct": "Esta mesa es grande.",
+        "why": {
+          "de": "Demonstrativa richten sich nach dem Genus des Nomens: mesa ist weiblich → esta."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: '___ libros son míos.' (nah, Plural)"
+        },
+        "solution": "Estos",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_nou_001"
+      ],
+      "tags": [
+        "demonstratives",
+        "este_ese_aquel"
+      ]
+    },
+    {
+      "id": "gr_a1_es_adj_001",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 10,
+      "title": {
+        "de": "Adjektivangleichung: -o/-a/-os/-as"
+      },
+      "summary": {
+        "de": "'un coche rojo', 'una casa roja', 'unos coches rojos' – das Adjektiv folgt dem Nomen."
+      },
+      "explanation": {
+        "de": "Spanische Adjektive richten sich in Genus und Zahl nach dem Nomen: 'un coche rojo' (ein rotes Auto), 'una casa roja' (ein rotes Haus), 'unos coches rojos' (rote Autos), 'unas casas rojas' (rote Häuser). Adjektive auf -o haben vier Formen; Adjektive auf -e oder Konsonant nur zwei (Singular/Plural): 'un libro grande', 'una casa grande', 'unos libros grandes'. Die Angleichung ist Pflicht – anders als im Englischen, wo das Adjektiv unverändert bleibt."
+      },
+      "contrast": {
+        "de": "Deutsch: Endungen nach Genus/Kasus ('ein rotes Auto'). Spanisch: -o/-a/-os/-as nach Genus/Zahl, Adjektiv nach dem Nomen. Englisch: keine Endung."
+      },
+      "examples": [
+        {
+          "l1": "ein rotes Auto",
+          "l2": "un coche rojo"
+        },
+        {
+          "l1": "ein rotes Haus",
+          "l2": "una casa roja",
+          "hint": {
+            "de": "-a für weiblich"
+          }
+        },
+        {
+          "l1": "rote Autos",
+          "l2": "unos coches rojos",
+          "hint": {
+            "de": "Plural: -os"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "una casa rojo",
+        "correct": "una casa roja",
+        "why": {
+          "de": "Das Adjektiv muss sich dem Nomen anpassen: casa ist weiblich → roja."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: 'unos libros ___ (nuevo)'"
+        },
+        "solution": "nuevos",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_nou_001"
+      ],
+      "tags": [
+        "adjective_agreement",
+        "gender",
+        "number"
+      ]
+    },
+    {
+      "id": "gr_a1_es_adj_002",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 20,
+      "title": {
+        "de": "Stellung: Adjektiv meist nach dem Nomen"
+      },
+      "summary": {
+        "de": "'un coche rojo', nicht 'un rojo coche' – die Regel ist anders als im Deutschen."
+      },
+      "explanation": {
+        "de": "Im Spanischen steht das Adjektiv normalerweise nach dem Nomen: 'un coche rojo' (ein rotes Auto), 'una casa grande' (ein grosses Haus), 'un hombre alto' (ein grosser Mann). Das Deutsche stellt das Adjektiv vor das Nomen ('ein rotes Auto'). Nur wenige Adjektive stehen oft davor (bueno, malo, grande in festen Wendungen), und dann ändert sich manchmal die Bedeutung. Für A1 gilt: Adjektiv nach dem Nomen."
+      },
+      "contrast": {
+        "de": "Deutsch: Adjektiv vor dem Nomen ('ein rotes Auto'). Spanisch: Adjektiv nach dem Nomen ('un coche rojo'). Englisch: vor dem Nomen ('a red car')."
+      },
+      "examples": [
+        {
+          "l1": "ein grosses Haus",
+          "l2": "una casa grande"
+        },
+        {
+          "l1": "ein interessantes Buch",
+          "l2": "un libro interesante"
+        },
+        {
+          "l1": "ein guter Freund",
+          "l2": "un buen amigo",
+          "hint": {
+            "de": "Ausnahme: bueno oft vor dem Nomen"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "un rojo coche",
+        "correct": "un coche rojo",
+        "why": {
+          "de": "Die deutsche Stellung (Adjektiv vor dem Nomen) wird ins Spanische übertragen; dort steht es danach."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'ein kleines Haus'"
+        },
+        "solution": "una casa pequeña",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_adj_001"
+      ],
+      "tags": [
+        "adjective_position",
+        "word_order"
+      ]
+    },
+    {
+      "id": "gr_a1_es_adj_003",
+      "level": "A1",
+      "category": "adjectives_adverbs",
+      "order": 30,
+      "title": {
+        "de": "Steigerung: más ... que, tan ... como, el más ..."
+      },
+      "summary": {
+        "de": "'más grande que' (grösser als), 'tan grande como' (so gross wie), 'el más grande' (der grösste)."
+      },
+      "explanation": {
+        "de": "Der Komparativ bildet sich mit 'más' + Adjektiv + 'que': 'más grande que' (grösser als). Der Superlativ mit 'el/la/los/las más' + Adjektiv: 'el más grande' (der grösste), 'la más alta' (die grösste). Gleichheit: 'tan' + Adjektiv + 'como' (so ... wie). Einige Adjektive sind unregelmässig: bueno → mejor (besser), malo → peor (schlechter), grande → mayor (älter/gross), pequeño → menor (jünger/klein)."
+      },
+      "contrast": {
+        "de": "Deutsch: -er + als, am ...-sten, so ... wie. Spanisch: más ... que, el más ..., tan ... como – analytisch mit más/tan."
+      },
+      "examples": [
+        {
+          "l1": "Zürich ist grösser als Bern.",
+          "l2": "Zúrich es más grande que Bern."
+        },
+        {
+          "l1": "Sie ist so gross wie ich.",
+          "l2": "Ella es tan alta como yo."
+        },
+        {
+          "l1": "Er ist der Grösste.",
+          "l2": "Él es el más grande.",
+          "hint": {
+            "de": "el más + Adjektiv"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Zúrich es más grande de Bern.",
+        "correct": "Zúrich es más grande que Bern.",
+        "why": {
+          "de": "Der Vergleich mit 'als' heisst 'que', nicht 'de'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Dieses Buch ist besser als jenes.'"
+        },
+        "solution": "Este libro es mejor que ese.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_adj_001"
+      ],
+      "tags": [
+        "comparison",
+        "superlative",
+        "más_que"
+      ]
+    },
+    {
+      "id": "gr_a1_es_prp_001",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 10,
+      "title": {
+        "de": "a, en, de, con – und die Verschmelzungen al/del"
+      },
+      "summary": {
+        "de": "'a el' wird 'al', 'de el' wird 'del' – zwei Pflicht-Verschmelzungen."
+      },
+      "explanation": {
+        "de": "Die vier häufigsten Präpositionen: a (zu, nach, an), en (in, an, auf), de (von, aus), con (mit). Zwei Verschmelzungen sind Pflicht: 'a' + 'el' → 'al' ('Voy al cine.' – Ich gehe ins Kino.), 'de' + 'el' → 'del' ('Soy del norte.' – Ich bin aus dem Norden.). Mit 'la/los/las' wird nicht verschmolzen: 'a la casa', 'de la mesa'. Achtung: 'en' deckt Ort und Zeit ab ('en casa', 'en mayo'), 'a' steht bei Richtung ('a casa', 'a Madrid')."
+      },
+      "contrast": {
+        "de": "Deutsch: in/an/zu/nach/von – viele Präpositionen. Spanisch: en für Ort/Zeit, a für Richtung, de für Herkunft; al/del als Pflicht-Verschmelzung."
+      },
+      "examples": [
+        {
+          "l1": "Ich gehe ins Kino.",
+          "l2": "Voy al cine.",
+          "hint": {
+            "de": "a + el = al"
+          }
+        },
+        {
+          "l1": "Ich bin aus dem Norden.",
+          "l2": "Soy del norte.",
+          "hint": {
+            "de": "de + el = del"
+          }
+        },
+        {
+          "l1": "Das Buch ist auf dem Tisch.",
+          "l2": "El libro está en la mesa.",
+          "hint": {
+            "de": "en = auf/in"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Voy a el cine.",
+        "correct": "Voy al cine.",
+        "why": {
+          "de": "a + el verschmilzt zwingend zu al."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: 'Soy ___ sur.' (de + el)"
+        },
+        "solution": "del",
+        "accepted": []
+      },
+      "tags": [
+        "prepositions",
+        "al",
+        "del",
+        "contraction"
+      ]
+    },
+    {
+      "id": "gr_a1_es_prp_002",
+      "level": "A1",
+      "category": "prepositions",
+      "order": 20,
+      "title": {
+        "de": "conmigo/contigo und a mí/para ti"
+      },
+      "summary": {
+        "de": "'mit mir' = conmigo, 'mit dir' = contigo – zwei feste Formen."
+      },
+      "explanation": {
+        "de": "Nach 'con' (mit) verschmelzen die Pronomen zu festen Formen: 'conmigo' (mit mir), 'contigo' (mit dir). 'con él' bleibt getrennt. Für betonte Pronomen nach Präpositionen: 'a mí' (mir/mich), 'a ti' (dir/dich), 'para mí' (für mich), 'para ti' (für dich). 'mí' trägt einen Akzent, um es von 'mi' (mein) zu unterscheiden."
+      },
+      "contrast": {
+        "de": "Deutsch: mit mir, mit dir, für mich. Spanisch: conmigo/contigo als Sonderformen; a mí/para ti mit betontem Pronomen."
+      },
+      "examples": [
+        {
+          "l1": "Kommst du mit mir?",
+          "l2": "¿Vienes conmigo?",
+          "hint": {
+            "de": "con + mí → conmigo"
+          }
+        },
+        {
+          "l1": "Das ist für dich.",
+          "l2": "Esto es para ti."
+        },
+        {
+          "l1": "Das Geschenk ist von mir.",
+          "l2": "El regalo es de mí.",
+          "hint": {
+            "de": "mí mit Akzent"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "¿Vienes con mí?",
+        "correct": "¿Vienes conmigo?",
+        "why": {
+          "de": "Nach 'con' verschmilzt 'mí' zu 'conmigo', 'ti' zu 'contigo'."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Ich gehe mit dir.'"
+        },
+        "solution": "Voy contigo.",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_prp_001",
+        "gr_a1_es_pro_002"
+      ],
+      "tags": [
+        "prepositions",
+        "conmigo",
+        "contigo",
+        "pronouns"
+      ]
+    },
+    {
+      "id": "gr_a1_es_cnj_001",
+      "level": "A1",
+      "category": "conjunctions",
+      "order": 10,
+      "title": {
+        "de": "y, pero, o, porque – und pero vs. sino"
+      },
+      "summary": {
+        "de": "'und, aber, oder, weil'; 'sino' statt 'pero' nach einer Verneinung."
+      },
+      "explanation": {
+        "de": "Die häufigsten Konjunktionen: y (und), pero (aber), o (oder), porque (weil). Vor i-/hi- wird y zu e ('padre e hijo'), vor o-/ho- wird o zu u ('siete u ocho'). Wichtig: 'pero' steht nach einer Bejahung ('Es caro, pero bueno.' – Es ist teuer, aber gut.), 'sino' nach einer Verneinung als Korrektur ('No es caro, sino barato.' – Es ist nicht teuer, sondern billig.). Die Wortstellung ändert sich nach keiner dieser Konjunktionen – anders als beim deutschen 'weil'."
+      },
+      "contrast": {
+        "de": "Deutsch: 'weil' schickt das Verb ans Ende. Spanisch: 'porque' ändert die Wortstellung nicht. Deutsch 'aber' = pero, 'sondern' = sino."
+      },
+      "examples": [
+        {
+          "l1": "Ich mag Tee und Kaffee.",
+          "l2": "Me gusta el té y el café."
+        },
+        {
+          "l1": "Ich lerne Spanisch, weil ich es brauche.",
+          "l2": "Aprendo español porque lo necesito.",
+          "hint": {
+            "de": "kein Verb am Ende"
+          }
+        },
+        {
+          "l1": "Es ist nicht teuer, sondern billig.",
+          "l2": "No es caro, sino barato.",
+          "hint": {
+            "de": "sino nach Verneinung"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Aprendo español porque yo lo necesito mucho. (mit Verb am Ende gedacht)",
+        "correct": "Aprendo español porque lo necesito.",
+        "why": {
+          "de": "Spanisch stellt nach 'porque' nicht um; die deutsche Verbendstellung entfällt."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze pero oder sino ein: 'No es rojo, ___ azul.'"
+        },
+        "solution": "sino",
+        "accepted": []
+      },
+      "prerequisites": [
+        "gr_a1_es_syn_001"
+      ],
+      "tags": [
+        "conjunctions",
+        "pero_sino",
+        "porque"
+      ]
+    },
+    {
+      "id": "gr_a1_es_mdl_001",
+      "level": "A1",
+      "category": "modal_verbs",
+      "order": 10,
+      "title": {
+        "de": "Modalverben: poder, querer, deber, tener que + Infinitiv"
+      },
+      "summary": {
+        "de": "'Puedo ir' (ich kann gehen), 'tengo que ir' (ich muss gehen) – Modal + Grundform, ohne 'to'."
+      },
+      "explanation": {
+        "de": "Die wichtigsten Modalverben: poder (können) – puedo, puedes, puede, podemos, podéis, pueden; querer (wollen) – quiero, quieres, quiere, queremos, queréis, quieren; deber (sollen/müssen) – debo, debes, debe, debemos, debéis, deben. Dazu 'tener que' + Infinitiv (müssen): 'Tengo que ir.' (Ich muss gehen.) Auf das Modalverb folgt direkt der Infinitiv, ohne Präposition: 'Puedo ir.' (Ich kann gehen.) – nicht 'puedo a ir'. Zwischen Modalverb und Infinitiv steht nie 'a' oder 'de'."
+      },
+      "contrast": {
+        "de": "Deutsch: Modal + Infinitiv am Ende ('Ich kann heute gut kochen'). Spanisch: Modal + Infinitiv direkt dahinter, ohne 'zu'/'a'. Englisch: can + Grundform ohne 'to'."
+      },
+      "examples": [
+        {
+          "l1": "Ich kann schwimmen.",
+          "l2": "Puedo nadar."
+        },
+        {
+          "l1": "Wir wollen nach Hause gehen.",
+          "l2": "Queremos ir a casa."
+        },
+        {
+          "l1": "Ich muss früh aufstehen.",
+          "l2": "Tengo que levantarme temprano.",
+          "hint": {
+            "de": "tener que + Infinitiv"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Puedo a nadar.",
+        "correct": "Puedo nadar.",
+        "why": {
+          "de": "Zwischen Modalverb und Infinitiv steht keine Präposition."
+        }
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: 'Kannst du mir helfen?'"
+        },
+        "solution": "¿Puedes ayudarme?",
+        "accepted": [
+          "¿Me puedes ayudar?"
+        ]
+      },
+      "prerequisites": [
+        "gr_a1_es_vrb_003"
+      ],
+      "tags": [
+        "modal_verbs",
+        "poder",
+        "querer",
+        "tener_que"
+      ]
+    }
+  ]
+}

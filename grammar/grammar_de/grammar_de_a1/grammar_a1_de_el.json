@@ -1,0 +1,1924 @@
+{
+  "schema_version": "2.0.0",
+  "direction": {
+    "l1": "de",
+    "l2": "el"
+  },
+  "l1_variant": "de-CH",
+  "l2_variant": "el-GR",
+  "ui_languages": [
+    "de"
+  ],
+  "content_version": "0.1.0",
+  "content_status": "draft",
+  "generated": "2026-12-16",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null
+  },
+  "sources": [
+    "CEFR A1 descriptors",
+    "Πιστοποίηση Ελληνομάθειας A1",
+    "ΚΕΓ (Κέντρο Ελληνικής Γλώσσας) A1"
+  ],
+  "levels_info": {
+    "level": "A1",
+    "title": {
+      "de": "Erste Schritte"
+    },
+    "can_do": {
+      "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+    },
+    "exams": [
+      "Πιστοποίηση Ελληνομάθειας A1"
+    ]
+  },
+  "field_docs": {
+    "id": {
+      "description": "Eindeutige Block-ID mit Präfix gr_a1_el_",
+      "example": "gr_a1_el_syn_001"
+    },
+    "category": {
+      "description": "Kategorie-ID aus categories"
+    },
+    "scope": {
+      "description": "shared oder el"
+    },
+    "title": {
+      "description": "Titel auf Deutsch"
+    },
+    "summary": {
+      "description": "Kurzbeschreibung auf Deutsch"
+    },
+    "explanation": {
+      "description": "Erklärung auf Deutsch"
+    },
+    "contrast": {
+      "description": "Kontrast Deutsch-Griechisch auf Deutsch"
+    },
+    "examples": {
+      "description": "Beispiele mit l1 deutsch und l2 griechisch"
+    },
+    "pitfall": {
+      "description": "Typischer Fehler deutschsprachiger Lernender; wrong und correct griechisch, why deutsch"
+    },
+    "quick_check": {
+      "description": "Kurze Prüfaufgabe; task deutsch, solution und accepted griechisch"
+    },
+    "exam_focus": {
+      "description": "Prüfungsrelevanz auf Deutsch"
+    },
+    "prerequisites": {
+      "description": "IDs vorausgesetzter Blöcke"
+    }
+  },
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "title": {
+        "de": "Satzbau und Wortstellung"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "questions_negation",
+      "title": {
+        "de": "Fragen und Verneinung"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "verbs_tenses",
+      "title": {
+        "de": "Verben und Zeiten"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "nouns_articles",
+      "title": {
+        "de": "Nomen und Artikel"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "determiners_quantifiers",
+      "title": {
+        "de": "Begleiter und Mengenwörter"
+      },
+      "scope": "shared",
+      "parent": "nouns_articles"
+    },
+    {
+      "id": "pronouns",
+      "title": {
+        "de": "Pronomen"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "adjectives_adverbs",
+      "title": {
+        "de": "Adjektive, Adverbien, Steigerung"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "prepositions",
+      "title": {
+        "de": "Präpositionen"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "conjunctions",
+      "title": {
+        "de": "Konjunktionen"
+      },
+      "scope": "shared",
+      "parent": "sentence_structure"
+    },
+    {
+      "id": "imai_exo",
+      "title": {
+        "de": "είμαι, έχω, πάω, υπάρχει"
+      },
+      "scope": "el",
+      "parent": "verbs_tenses"
+    },
+    {
+      "id": "modal_verbs",
+      "title": {
+        "de": "μπορώ, θέλω, πρέπει"
+      },
+      "scope": "el",
+      "parent": "verbs_tenses"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_el_syn_001",
+      "category": "sentence_structure",
+      "scope": "shared",
+      "title": {
+        "de": "SVO und Imperativ"
+      },
+      "summary": {
+        "de": "Einfache Aussagesätze folgen Subjekt-Verb-Objekt; der Imperativ steht ohne Subjekt."
+      },
+      "explanation": {
+        "de": "Griechisch ist eine SVO-Sprache. Das Subjektpronomen wird nur zur Betonung gesetzt; die Verbendung zeigt die Person. Der Imperativ hat eigene Formen und steht ohne Subjekt."
+      },
+      "contrast": {
+        "de": "Deutsch und Griechisch haben beide SVO. Anders als im Deutschen sind griechische Subjektpronomen oft nicht obligatorisch, und der Imperativ wird anders gebildet."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche Griechisch.",
+          "l2": "Μιλάω ελληνικά.",
+          "hint": {
+            "de": "Subjektpronomen nicht nötig; Verbendung zeigt 1. Person."
+          }
+        },
+        {
+          "l1": "Sprich langsam!",
+          "l2": "Μίλα αργά!",
+          "hint": {
+            "de": "Imperativ ohne Subjekt."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μίλα εσύ αργά!",
+        "correct": "Μίλα αργά!",
+        "why": "Im griechischen Imperativ steht normalerweise kein Subjektpronomen."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde den Imperativ: „Iss!“ (τρώω, 2. Person Singular)."
+        },
+        "solution": "Φάε!",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Einfache Aussagesätze und Aufforderungen sind in A1-Prüfungen grundlegend."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_syn_002",
+      "category": "sentence_structure",
+      "scope": "shared",
+      "title": {
+        "de": "Wortstellung und Betonung"
+      },
+      "summary": {
+        "de": "Die normale Wortstellung ist SVO; Abweichungen dienen der Betonung."
+      },
+      "explanation": {
+        "de": "Im Griechischen ist die Wortstellung flexibler als im Deutschen. Das Subjekt kann nach dem Verb stehen, wenn es betont wird. Fragen haben oft dieselbe Wortstellung wie Aussagesätze."
+      },
+      "contrast": {
+        "de": "Deutsch ist strenger in der Verbzweitstellung. Griechisch erlaubt mehr Varianten, besonders bei Fragen und Betonung."
+      },
+      "examples": [
+        {
+          "l1": "Der Student lernt Griechisch.",
+          "l2": "Ο φοιτητής μαθαίνει ελληνικά.",
+          "hint": {
+            "de": "Normale SVO-Stellung."
+          }
+        },
+        {
+          "l1": "Griechisch lernt der Student.",
+          "l2": "Ελληνικά μαθαίνει ο φοιτητής.",
+          "hint": {
+            "de": "Betonung des Objekts; Subjekt nach dem Verb."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μαθαίνει ο φοιτητής ελληνικά;",
+        "correct": "Ο φοιτητής μαθαίνει ελληνικά;",
+        "why": "Für eine neutrale Frage ist die SVO-Stellung üblicher; die Umstellung dient der Betonung."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde eine neutrale Ja/Nein-Frage: „Du sprichst Griechisch.“"
+        },
+        "solution": "Μιλάς ελληνικά;",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Die Frageintonation und die flexible Wortstellung sind in A1 mündlich wichtig."
+      },
+      "prerequisites": [
+        "gr_a1_el_syn_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_syn_003",
+      "category": "sentence_structure",
+      "scope": "shared",
+      "title": {
+        "de": "είναι vs. υπάρχει"
+      },
+      "summary": {
+        "de": "είναι bedeutet „ist/sind“; υπάρχει/υπάρχουν bedeutet „es gibt“."
+      },
+      "explanation": {
+        "de": "είναι ist die 3. Person von είμαι (sein). υπάρχει (Singular) und υπάρχουν (Plural) drücken Existenz aus."
+      },
+      "contrast": {
+        "de": "Deutsch „es gibt“ ist unveränderlich; griechisch υπάρχει/υπάρχουν richtet sich nach dem folgenden Nomen."
+      },
+      "examples": [
+        {
+          "l1": "Das ist mein Bruder.",
+          "l2": "Αυτός είναι ο αδερφός μου.",
+          "hint": {
+            "de": "είναι = ist."
+          }
+        },
+        {
+          "l1": "Es gibt ein Kino hier.",
+          "l2": "Υπάρχει ένα σινεμά εδώ.",
+          "hint": {
+            "de": "υπάρχει + Singular."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Είναι ένα σινεμά εδώ.",
+        "correct": "Υπάρχει ένα σινεμά εδώ.",
+        "why": "Für „es gibt“ verwendet man υπάρχει, nicht είναι."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Es gibt viele Leute.“"
+        },
+        "solution": "Υπάρχουν πολλοί άνθρωποι.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "υπάρχει/υπάρχουν ist in A1 für Ortsbeschreibungen nützlich."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_qst_001",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "Ja/Nein-Fragen mit Intonation"
+      },
+      "summary": {
+        "de": "Eine Aussage wird mit steigender Intonation zur Ja/Nein-Frage; das Fragezeichen ist ein Semikolon (;)."
+      },
+      "explanation": {
+        "de": "Im Griechischen bleibt die Wortstellung wie im Aussagesatz. Nur die Intonation steigt am Ende. Geschrieben wird das griechische Fragezeichen (;)."
+      },
+      "contrast": {
+        "de": "Deutsch bildet Ja/Nein-Fragen meist durch Inversion; Griechisch nutzt oft die Intonation ohne Wortstellungsänderung."
+      },
+      "examples": [
+        {
+          "l1": "Sprichst du Griechisch?",
+          "l2": "Μιλάς ελληνικά;",
+          "hint": {
+            "de": "Gleiche Wortstellung wie die Aussage."
+          }
+        },
+        {
+          "l1": "Ist das dein Buch?",
+          "l2": "Είναι το βιβλίο σου;",
+          "hint": {
+            "de": "Fragezeichen ist ;."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μιλάς ελληνικά.",
+        "correct": "Μιλάς ελληνικά;",
+        "why": "Ohne Fragezeichen und steigende Intonation wirkt der Satz als Aussage."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Mache daraus eine Intonationsfrage: „Θέλεις καφέ.“"
+        },
+        "solution": "Θέλεις καφέ;",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Intonationsfragen sind in A1 mündlich die häufigste Frageform."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_qst_002",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "Fragewörter: ποιος, τι, πού, πότε, πώς, γιατί"
+      },
+      "summary": {
+        "de": "W-Fragen beginnen mit dem Fragewort; ποιος wird dekliniert, die anderen sind unveränderlich."
+      },
+      "explanation": {
+        "de": "ποιος/ποια/ποιο = wer/welcher; τι = was; πού = wo; πότε = wann; πώς = wie; γιατί = warum; πόσο = wie viel. Die Fragewörter stehen am Satzanfang."
+      },
+      "contrast": {
+        "de": "Deutsche W-Wörter stehen ebenfalls vorn, aber griechische Fragewörter wie ποιος haben Genus- und Kasusformen."
+      },
+      "examples": [
+        {
+          "l1": "Wo wohnst du?",
+          "l2": "Πού μένεις;",
+          "hint": {
+            "de": "πού = wo."
+          }
+        },
+        {
+          "l1": "Was machst du?",
+          "l2": "Τι κάνεις;",
+          "hint": {
+            "de": "τι = was."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Πού μένεις εσύ;",
+        "correct": "Πού μένεις;",
+        "why": "Das Subjektpronomen ist in neutralen Fragen nicht nötig."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Frage nach dem Ort: „Du wohnst in Athen.“"
+        },
+        "solution": "Πού μένεις;",
+        "accepted": [
+          "Πού μένεις εσύ;"
+        ]
+      },
+      "exam_focus": {
+        "de": "W-Fragen sind in A1 für Alltagsgespräche unverzichtbar."
+      },
+      "prerequisites": [
+        "gr_a1_el_qst_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_qst_003",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "Verneinung δεν und μην"
+      },
+      "summary": {
+        "de": "δεν verneint die Indikativformen; μην steht vor Konjunktiv- und Imperativformen."
+      },
+      "explanation": {
+        "de": "δεν steht vor dem Verb im Indikativ: Δεν μιλάω. μην (bzw. μη vor Vokal) steht vor Formen mit να oder im Imperativ: Μη μιλάς! όχι ist das alleinstehende „Nein“."
+      },
+      "contrast": {
+        "de": "Deutsch verneint mit einem einzigen „nicht“; Griechisch unterscheidet δεν (Indikativ) und μην (Konjunktiv/Imperativ)."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche nicht Griechisch.",
+          "l2": "Δεν μιλάω ελληνικά.",
+          "hint": {
+            "de": "δεν vor dem Verb."
+          }
+        },
+        {
+          "l1": "Sprich nicht!",
+          "l2": "Μη μιλάς!",
+          "hint": {
+            "de": "μην/μη im negativen Imperativ."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μην μιλάω ελληνικά.",
+        "correct": "Δεν μιλάω ελληνικά.",
+        "why": "Im Indikativ steht δεν, nicht μην."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Verneine: „Θέλω καφέ.“"
+        },
+        "solution": "Δεν θέλω καφέ.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "δεν und μην sind zentrale A1-Strukturen; die Unterscheidung wird oft geprüft."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_qst_004",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "Antworten mit ναι und όχι"
+      },
+      "summary": {
+        "de": "ναι = ja, όχι = nein; auf negative Fragen antwortet man im Griechischen anders als im Deutschen."
+      },
+      "explanation": {
+        "de": "Auf eine negative Frage wie „Δεν είσαι κουρασμένος;“ antwortet man mit „Ναι, δεν είμαι“ (wörtl. „Ja, ich bin nicht“), um die Verneinung zu bestätigen. Mit „Όχι, είμαι“ widerspricht man."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet „doch“ für Widerspruch; Griechisch nutzt όχι + positiven Satz oder ναι + negativen Satz."
+      },
+      "examples": [
+        {
+          "l1": "Bist du nicht müde? — Doch, ich bin müde.",
+          "l2": "Δεν είσαι κουρασμένος; — Όχι, είμαι.",
+          "hint": {
+            "de": "όχι + positiver Satz = Widerspruch."
+          }
+        },
+        {
+          "l1": "Bist du nicht müde? — Nein, ich bin nicht müde.",
+          "l2": "Δεν είσαι κουρασμένος; — Ναι, δεν είμαι.",
+          "hint": {
+            "de": "ναι + negativer Satz = Bestätigung."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Δεν είσαι κουρασμένος; — Ναι, είμαι.",
+        "correct": "Δεν είσαι κουρασμένος; — Όχι, είμαι.",
+        "why": "Um zu widersprechen, verwendet man όχι + positiven Satz."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Antworte widersprechend: „Δεν θέλεις καφέ;“"
+        },
+        "solution": "Όχι, θέλω.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Die Antwortlogik auf negative Fragen ist in A1 mündlich wichtig."
+      },
+      "prerequisites": [
+        "gr_a1_el_qst_003"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_001",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "Präsens: Verbklasse A (-ω)"
+      },
+      "summary": {
+        "de": "Regelmässige Verben der Klasse A enden auf -ω und haben die Endungen -ω, -εις, -ει, -ουμε, -ετε, -ουν."
+      },
+      "explanation": {
+        "de": "Beispiel μένω (wohnen): μένω, μένεις, μένει, μένουμε, μένετε, μένουν. Die Betonung bleibt auf dem Stamm."
+      },
+      "contrast": {
+        "de": "Deutsche Verbendungen sind oft hörbar; griechische Endungen sind es auch, aber die Muster unterscheiden sich."
+      },
+      "examples": [
+        {
+          "l1": "Ich wohne in Athen.",
+          "l2": "Μένω στην Αθήνα.",
+          "hint": {
+            "de": "μένω."
+          }
+        },
+        {
+          "l1": "Wir wohnen hier.",
+          "l2": "Μένουμε εδώ.",
+          "hint": {
+            "de": "μένουμε."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ μένεις στην Αθήνα.",
+        "correct": "Εγώ μένω στην Αθήνα.",
+        "why": "Die 1. Person Singular endet auf -ω, nicht auf -εις."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Ihr wohnt.“ (μένω, εσείς)"
+        },
+        "solution": "Μένετε.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Verben der Klasse A sind der Kern des A1-Präsens."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_vrb_002",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "Präsens: Verbklasse B (-άω/-ώ)"
+      },
+      "summary": {
+        "de": "Verben wie μιλάω/μιλώ haben Endungen auf -άω oder -ώ und teils unterschiedliche Formen."
+      },
+      "explanation": {
+        "de": "μιλάω: μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε. Die Formen auf -ώ sind oft gleichbedeutend."
+      },
+      "contrast": {
+        "de": "Diese Verbklasse hat keine direkte deutsche Entsprechung; die Formen müssen gelernt werden."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche Griechisch.",
+          "l2": "Μιλάω ελληνικά.",
+          "hint": {
+            "de": "μιλάω."
+          }
+        },
+        {
+          "l1": "Sie sprechen gut.",
+          "l2": "Μιλάνε καλά.",
+          "hint": {
+            "de": "μιλάνε."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μιλάω ελληνικά;",
+        "correct": "Μιλάς ελληνικά;",
+        "why": "Für die Frage „Sprichst du?“ braucht man die 2. Person μιλάς."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Du sprichst.“ (μιλάω)"
+        },
+        "solution": "Μιλάς.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "μιλάω ist eines der häufigsten A1-Verben."
+      },
+      "prerequisites": [
+        "gr_a1_el_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_003",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "Subjektpronomen und Verbendung"
+      },
+      "summary": {
+        "de": "Die Verbendung zeigt die Person; Subjektpronomen stehen nur zur Betonung."
+      },
+      "explanation": {
+        "de": "Im Griechischen sind die Personalpronomen εγώ, εσύ, αυτός/αυτή/αυτό, εμείς, εσείς, αυτοί/αυτές/αυτά oft nicht nötig, weil die Verbform eindeutig ist."
+      },
+      "contrast": {
+        "de": "Deutsch braucht das Subjektpronomen obligatorisch; Griechisch lässt es in neutralen Sätzen weg."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin Student.",
+          "l2": "Είμαι φοιτητής.",
+          "hint": {
+            "de": "χωρίς εγώ."
+          }
+        },
+        {
+          "l1": "Du bist nett.",
+          "l2": "Είσαι ευγενικός.",
+          "hint": {
+            "de": "χωρίς εσύ."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εσύ είσαι ευγενικός;",
+        "correct": "Είσαι ευγενικός;",
+        "why": "Das Subjektpronomen ist in neutralen Fragen nicht nötig."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze neutral: „Wir sind hier.“"
+        },
+        "solution": "Είμαστε εδώ.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Der Wegfall der Subjektpronomen ist ein typischer A1-Kontrast zum Deutschen."
+      },
+      "prerequisites": [
+        "gr_a1_el_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_vrb_004",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "πηγαίνω/πάω + σε"
+      },
+      "summary": {
+        "de": "πηγαίνω und πάω bedeuten „gehen“; das Ziel steht mit σε + Akkusativ."
+      },
+      "explanation": {
+        "de": "πάω ist die häufigere Alltagsform: Πάω στο σπίτι. πηγαίνω ist etwas formeller. σε verschmilzt mit dem Artikel (στον, στην, στο)."
+      },
+      "contrast": {
+        "de": "Deutsch „gehen“ ist regelmässig; griechisch πηγαίνω/πάω sind unregelmässig und verlangen σε + Akkusativ."
+      },
+      "examples": [
+        {
+          "l1": "Ich gehe nach Hause.",
+          "l2": "Πάω στο σπίτι.",
+          "hint": {
+            "de": "πάω + σε + Akkusativ."
+          }
+        },
+        {
+          "l1": "Wir gehen ins Kino.",
+          "l2": "Πηγαίνουμε σινεμά.",
+          "hint": {
+            "de": "πηγαίνουμε."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Πάω το σπίτι.",
+        "correct": "Πάω στο σπίτι.",
+        "why": "Das Ziel braucht die Präposition σε (hier verschmolzen zu στο)."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Ich gehe zur Schule.“"
+        },
+        "solution": "Πάω στο σχολείο.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "πηγαίνω/πάω + σε ist in A1 für Ortsangaben zentral."
+      },
+      "prerequisites": [
+        "gr_a1_el_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_imai_001",
+      "category": "imai_exo",
+      "scope": "el",
+      "title": {
+        "de": "είμαι: είμαι, είσαι, είναι …"
+      },
+      "summary": {
+        "de": "είμαι ist das unregelmässige Verb „sein“."
+      },
+      "explanation": {
+        "de": "Die Präsensformen: είμαι, είσαι, είναι, είμαστε, είστε, είναι. Sie sind unregelmässig und müssen auswendig gelernt werden."
+      },
+      "contrast": {
+        "de": "Deutsch „sein“ ist ebenfalls unregelmässig; die Formen sind aber nicht vergleichbar."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin Schweizer.",
+          "l2": "Είμαι Ελβετός.",
+          "hint": {
+            "de": "είμαι."
+          }
+        },
+        {
+          "l1": "Sie sind hier.",
+          "l2": "Είστε εδώ.",
+          "hint": {
+            "de": "είστε."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ είσαι Ελβετός.",
+        "correct": "Είμαι Ελβετός.",
+        "why": "Die 1. Person Singular von είμαι ist είμαι."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Wir sind.“"
+        },
+        "solution": "Είμαστε.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "είμαι ist in jeder A1-Prüfung zentral."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_imai_002",
+      "category": "imai_exo",
+      "scope": "el",
+      "title": {
+        "de": "έχω: έχω, έχεις, έχει …"
+      },
+      "summary": {
+        "de": "έχω ist das unregelmässige Verb „haben“."
+      },
+      "explanation": {
+        "de": "Die Präsensformen: έχω, έχεις, έχει, έχουμε, έχετε, έχουν."
+      },
+      "contrast": {
+        "de": "Deutsch „haben“ ist regelmässiger; griechisch έχω hat unregelmässige Formen."
+      },
+      "examples": [
+        {
+          "l1": "Ich habe ein Buch.",
+          "l2": "Έχω ένα βιβλίο.",
+          "hint": {
+            "de": "έχω."
+          }
+        },
+        {
+          "l1": "Sie haben Zeit.",
+          "l2": "Έχετε χρόνο.",
+          "hint": {
+            "de": "έχετε."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ έχεις ένα βιβλίο.",
+        "correct": "Έχω ένα βιβλίο.",
+        "why": "Die 1. Person Singular endet auf -ω, nicht auf -εις."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Sie (αυτοί) haben.“"
+        },
+        "solution": "Έχουν.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "έχω ist für Besitz und Zustände in A1 unverzichtbar."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_imai_003",
+      "category": "imai_exo",
+      "scope": "el",
+      "title": {
+        "de": "Alter und Zustände mit έχω"
+      },
+      "summary": {
+        "de": "Griechisch sagt „Ich habe 20 Jahre“ und „Ich habe Hunger“ – wie im Deutschen teilweise anders."
+      },
+      "explanation": {
+        "de": "έχω + Nomen: Έχω 20 χρόνια (Ich bin 20), Έχω πείνα (Ich habe Hunger), Έχω δίψα (Ich habe Durst)."
+      },
+      "contrast": {
+        "de": "„Ich habe Hunger“ entspricht έχω πείνα ✓, aber „Ich bin 20“ heisst έχω 20 χρόνια (wörtl. „ich habe 20 Jahre“) – hier weicht Griechisch vom Deutschen ab."
+      },
+      "examples": [
+        {
+          "l1": "Ich habe Hunger.",
+          "l2": "Έχω πείνα.",
+          "hint": {
+            "de": "έχω + Nomen."
+          }
+        },
+        {
+          "l1": "Ich bin 20 Jahre alt.",
+          "l2": "Έχω 20 χρόνια.",
+          "hint": {
+            "de": "Alter mit έχω."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Είμαι 20 χρόνια.",
+        "correct": "Έχω 20 χρόνια.",
+        "why": "Das Alter wird im Griechischen mit έχω ausgedrückt."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Ich habe Durst.“"
+        },
+        "solution": "Έχω δίψα.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "έχω + Nomen für Alter und Zustände ist ein typischer A1-Kontrast."
+      },
+      "prerequisites": [
+        "gr_a1_el_imai_002"
+      ]
+    },
+    {
+      "id": "gr_a1_el_imai_004",
+      "category": "imai_exo",
+      "scope": "el",
+      "title": {
+        "de": "πάω/πηγαίνω (gehen)"
+      },
+      "summary": {
+        "de": "πάω und πηγαίνω sind unregelmässige Verben für „gehen“; πάω ist die Alltagsform."
+      },
+      "explanation": {
+        "de": "πάω: πάω, πας, πάει, πάμε, πάτε, πάνε. πηγαίνω ist etwas formeller und wird ähnlich konjugiert."
+      },
+      "contrast": {
+        "de": "Deutsch „gehen“ ist regelmässig; griechisch πάω/πηγαίνω sind unregelmässig."
+      },
+      "examples": [
+        {
+          "l1": "Ich gehe nach Hause.",
+          "l2": "Πάω στο σπίτι.",
+          "hint": {
+            "de": "πάω."
+          }
+        },
+        {
+          "l1": "Sie gehen ins Kino.",
+          "l2": "Πάνε σινεμά.",
+          "hint": {
+            "de": "πάνε."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ πας στο σπίτι.",
+        "correct": "Πάω στο σπίτι.",
+        "why": "Die 1. Person Singular von πάω ist πάω."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Wir gehen.“"
+        },
+        "solution": "Πάμε.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "πάω ist in A1 für Alltagsbewegungen sehr häufig."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_imai_005",
+      "category": "imai_exo",
+      "scope": "el",
+      "title": {
+        "de": "υπάρχει/υπάρχουν = es gibt"
+      },
+      "summary": {
+        "de": "υπάρχει (Singular) und υπάρχουν (Plural) bedeuten „es gibt“."
+      },
+      "explanation": {
+        "de": "υπάρχει ένα βιβλίο = es gibt ein Buch; υπάρχουν βιβλία = es gibt Bücher. Das Verb richtet sich nach dem folgenden Nomen."
+      },
+      "contrast": {
+        "de": "Deutsch „es gibt“ ist unveränderlich; griechisch υπάρχει/υπάρχουν richtet sich nach dem Nomen."
+      },
+      "examples": [
+        {
+          "l1": "Es gibt ein Problem.",
+          "l2": "Υπάρχει ένα πρόβλημα.",
+          "hint": {
+            "de": "υπάρχει + Singular."
+          }
+        },
+        {
+          "l1": "Es gibt viele Leute.",
+          "l2": "Υπάρχουν πολλοί άνθρωποι.",
+          "hint": {
+            "de": "υπάρχουν + Plural."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Υπάρχει πολλοί άνθρωποι.",
+        "correct": "Υπάρχουν πολλοί άνθρωποι.",
+        "why": "Bei pluralem Nomen steht υπάρχουν."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Es gibt ein Kino.“"
+        },
+        "solution": "Υπάρχει ένα σινεμά.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "υπάρχει/υπάρχουν ist in A1 für Ortsbeschreibungen nützlich."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_mdl_001",
+      "category": "modal_verbs",
+      "scope": "el",
+      "title": {
+        "de": "μπορώ, θέλω, πρέπει + να + Verb"
+      },
+      "summary": {
+        "de": "Modalverben stehen mit να + konjugiertem Verb (Konjunktiv)."
+      },
+      "explanation": {
+        "de": "μπορώ (können), θέλω (wollen), πρέπει (müssen) werden konjugiert; danach folgt να + Verb. Beispiel: Μπορώ να μιλήσω. πρέπει ist unpersönlich und bleibt in der 3. Person Singular."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet Modalverb + Infinitiv; Griechisch braucht να + konjugiertes Verb."
+      },
+      "examples": [
+        {
+          "l1": "Ich kann schwimmen.",
+          "l2": "Μπορώ να κολυμπήσω.",
+          "hint": {
+            "de": "μπορώ + να + Verb."
+          }
+        },
+        {
+          "l1": "Ich muss gehen.",
+          "l2": "Πρέπει να φύγω.",
+          "hint": {
+            "de": "πρέπει bleibt unverändert."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μπορώ κολυμπήσω.",
+        "correct": "Μπορώ να κολυμπήσω.",
+        "why": "Nach Modalverben steht να + konjugiertes Verb."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Ich will kommen.“"
+        },
+        "solution": "Θέλω να έρθω.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "μπορώ, θέλω, πρέπει + να sind A1-Kernstrukturen für Wünsche und Pflichten."
+      },
+      "prerequisites": [
+        "gr_a1_el_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_nou_001",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "Genus: αρσενικό, θηλυκό, ουδέτερο"
+      },
+      "summary": {
+        "de": "Griechische Nomen haben drei Genera: maskulin (ο), feminin (η), neutrum (το)."
+      },
+      "explanation": {
+        "de": "Das Genus ist nicht immer am Wort erkennbar. Typische Endungen: -ος (maskulin), -η (feminin), -ο/-ι/-μα (neutrum). Der Artikel zeigt das Genus."
+      },
+      "contrast": {
+        "de": "Deutsch hat ebenfalls drei Genera, aber die Zuordnung weicht oft ab: το τραπέζι (Neutrum) ≠ der Tisch (Maskulin)."
+      },
+      "examples": [
+        {
+          "l1": "der Tisch",
+          "l2": "το τραπέζι",
+          "hint": {
+            "de": "Genus weicht ab: Neutrum."
+          }
+        },
+        {
+          "l1": "die Schule",
+          "l2": "το σχολείο",
+          "hint": {
+            "de": "Neutrum, nicht feminin."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ο τραπέζι",
+        "correct": "το τραπέζι",
+        "why": "τραπέζι ist neutrum; der Artikel muss το sein."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle den Artikel: „___ βιβλίο“ (Buch, neutrum)."
+        },
+        "solution": "το",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Genus und Artikel sind in A1 ständig präsent."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_nou_002",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "Bestimmter Artikel: ο, η, το – und der Akkusativ"
+      },
+      "summary": {
+        "de": "Der bestimmte Artikel hat Nominativ- und Akkusativformen: ο/τον, η/την, το/το."
+      },
+      "explanation": {
+        "de": "Nominativ: ο (mask.), η (fem.), το (neut.). Akkusativ: τον, την, το. Der Akkusativ steht nach Verben und Präpositionen."
+      },
+      "contrast": {
+        "de": "Deutsch verändert den Artikel im Akkusativ nur beim Maskulinum (der → den); Griechisch verändert ihn bei Maskulinum und Femininum."
+      },
+      "examples": [
+        {
+          "l1": "Der Mann ist hier.",
+          "l2": "Ο άντρας είναι εδώ.",
+          "hint": {
+            "de": "Nominativ ο."
+          }
+        },
+        {
+          "l1": "Ich sehe den Mann.",
+          "l2": "Βλέπω τον άντρα.",
+          "hint": {
+            "de": "Akkusativ τον."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω ο άντρας.",
+        "correct": "Βλέπω τον άντρα.",
+        "why": "Das direkte Objekt steht im Akkusativ mit τον."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze den Akkusativartikel: „Βλέπω ___ γυναίκα.“"
+        },
+        "solution": "την",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Nominativ- und Akkusativartikel sind in A1 grundlegend."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_nou_003",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "Unbestimmter Artikel: ένας, μία, ένα"
+      },
+      "summary": {
+        "de": "ένας (mask.), μία (fem.), ένα (neut.) bedeuten „ein/eine“; im Plural gibt es keinen unbestimmten Artikel."
+      },
+      "explanation": {
+        "de": "ένας άντρας, μία γυναίκα, ένα παιδί. Im Plural verwendet man entweder keinen Artikel oder den bestimmten Artikel."
+      },
+      "contrast": {
+        "de": "Deutsch hat keinen Plural für „ein“; Griechisch ebenso wenig, aber die Formen sind anders."
+      },
+      "examples": [
+        {
+          "l1": "ein Mann",
+          "l2": "ένας άντρας",
+          "hint": {
+            "de": "ένας."
+          }
+        },
+        {
+          "l1": "eine Frau",
+          "l2": "μία γυναίκα",
+          "hint": {
+            "de": "μία."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ένας γυναίκα",
+        "correct": "μία γυναίκα",
+        "why": "γυναίκα ist feminin; der unbestimmte Artikel ist μία."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „___ παιδί“ (ein Kind, neutrum)."
+        },
+        "solution": "ένα",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Der unbestimmte Artikel ist in A1 für Vorstellungen und Beschreibungen wichtig."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_nou_004",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "Artikel vor Eigennamen"
+      },
+      "summary": {
+        "de": "Griechisch setzt den bestimmten Artikel auch vor Personennamen, Städten und Ländern."
+      },
+      "explanation": {
+        "de": "ο Γιάννης, η Μαρία, η Αθήνα, η Ελλάδα. Der Artikel ist im Griechischen bei Eigennamen obligatorisch."
+      },
+      "contrast": {
+        "de": "Im Deutschen stehen Eigennamen normalerweise ohne Artikel; im Griechischen ist der Artikel Pflicht."
+      },
+      "examples": [
+        {
+          "l1": "Giannis ist hier.",
+          "l2": "Ο Γιάννης είναι εδώ.",
+          "hint": {
+            "de": "Artikel vor dem Namen."
+          }
+        },
+        {
+          "l1": "Ich wohne in Athen.",
+          "l2": "Μένω στην Αθήνα.",
+          "hint": {
+            "de": "η Αθήνα."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Γιάννης είναι εδώ.",
+        "correct": "Ο Γιάννης είναι εδώ.",
+        "why": "Vor Personennamen steht im Griechischen der bestimmte Artikel."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze den Artikel: „___ Μαρία είναι εδώ.“"
+        },
+        "solution": "Η",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Der Artikel vor Eigennamen ist ein typischer A1-Kontrast zum Deutschen."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_002"
+      ]
+    },
+    {
+      "id": "gr_a1_el_det_001",
+      "category": "determiners_quantifiers",
+      "scope": "shared",
+      "title": {
+        "de": "πολύς, λίγος, πόσος"
+      },
+      "summary": {
+        "de": "Mengenwörter wie πολύς (viel), λίγος (wenig), πόσος (wie viel) werden dekliniert."
+      },
+      "explanation": {
+        "de": "πολύς άντρας, πολλή γυναίκα, πολύ παιδί. Sie richten sich in Genus, Numerus und Kasus nach dem Nomen."
+      },
+      "contrast": {
+        "de": "Deutsch „viel“ ist unveränderlich; griechisch πολύς wird dekliniert."
+      },
+      "examples": [
+        {
+          "l1": "viele Leute",
+          "l2": "πολλοί άνθρωποι",
+          "hint": {
+            "de": "πολλοί maskulin Plural."
+          }
+        },
+        {
+          "l1": "wie viele Bücher?",
+          "l2": "πόσα βιβλία;",
+          "hint": {
+            "de": "πόσα neutrum Plural."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "πολύ άνθρωποι",
+        "correct": "πολλοί άνθρωποι",
+        "why": "Vor maskulinem Plural steht πολλοί, nicht πολύ."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „___ γυναίκες“ (viele Frauen)."
+        },
+        "solution": "πολλές",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Mengenwörter sind in A1 für Einkaufen und Beschreiben nützlich."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_det_002",
+      "category": "determiners_quantifiers",
+      "scope": "shared",
+      "title": {
+        "de": "λίγο, πολύ, αρκετά als Adverbien"
+      },
+      "summary": {
+        "de": "λίγο (ein wenig), πολύ (sehr/viel), αρκετά (genug) können Adverbien sein."
+      },
+      "explanation": {
+        "de": "Als Adverbien sind sie unveränderlich: Μιλάω λίγο. Είναι πολύ καλός. Έχω αρκετά."
+      },
+      "contrast": {
+        "de": "Deutsch „sehr“ und „viel“ sind ebenfalls getrennt; Griechisch verteilt πολύ ähnlich, aber λίγο ist unveränderlich."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche ein wenig Griechisch.",
+          "l2": "Μιλάω λίγο ελληνικά.",
+          "hint": {
+            "de": "λίγο als Adverb."
+          }
+        },
+        {
+          "l1": "Er ist sehr nett.",
+          "l2": "Είναι πολύ ευγενικός.",
+          "hint": {
+            "de": "πολύ + Adjektiv."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μιλάω λίγος ελληνικά.",
+        "correct": "Μιλάω λίγο ελληνικά.",
+        "why": "Als Adverb bleibt λίγο unverändert."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Sie ist sehr schön.“"
+        },
+        "solution": "Είναι πολύ όμορφη.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Adverbien wie λίγο und πολύ sind in A1 häufig."
+      },
+      "prerequisites": [
+        "gr_a1_el_det_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_pro_001",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Subjektpronomen: εγώ, εσύ, αυτός …"
+      },
+      "summary": {
+        "de": "Die Subjektpronomen sind εγώ, εσύ, αυτός/αυτή/αυτό, εμείς, εσείς, αυτοί/αυτές/αυτά."
+      },
+      "explanation": {
+        "de": "Sie werden nur zur Betonung oder zum Kontrast verwendet; die Verbendung zeigt die Person."
+      },
+      "contrast": {
+        "de": "Deutsch braucht das Subjektpronomen obligatorisch; Griechisch lässt es in neutralen Sätzen weg."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin hier.",
+          "l2": "Είμαι εδώ.",
+          "hint": {
+            "de": "εγώ nicht nötig."
+          }
+        },
+        {
+          "l1": "Ich (betont) bin hier, nicht er.",
+          "l2": "Εγώ είμαι εδώ, όχι αυτός.",
+          "hint": {
+            "de": "εγώ zur Betonung."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Εγώ είμαι εδώ.",
+        "correct": "Είμαι εδώ.",
+        "why": "In einem neutralen Satz ist das Subjektpronomen nicht nötig."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze neutral: „Du bist Student.“"
+        },
+        "solution": "Είσαι φοιτητής.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Der fakultative Gebrauch der Subjektpronomen ist ein zentraler A1-Kontrast."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_pro_002",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Objektpronomen: με, σε, τον, την, το …"
+      },
+      "summary": {
+        "de": "Die schwachen Objektpronomen stehen vor dem Verb: με, σε, τον, την, το, μας, σας, τους, τις, τα."
+      },
+      "explanation": {
+        "de": "Beispiel: Με βλέπεις; = Siehst du mich? Τον ξέρω. = Ich kenne ihn. Die Pronomen stehen vor dem konjugierten Verb."
+      },
+      "contrast": {
+        "de": "Deutsche Objektpronomen stehen oft nach dem Verb; griechische stehen davor."
+      },
+      "examples": [
+        {
+          "l1": "Ich sehe ihn.",
+          "l2": "Τον βλέπω.",
+          "hint": {
+            "de": "τον vor βλέπω."
+          }
+        },
+        {
+          "l1": "Siehst du mich?",
+          "l2": "Με βλέπεις;",
+          "hint": {
+            "de": "με vor βλέπεις."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω τον.",
+        "correct": "Τον βλέπω.",
+        "why": "Das Objektpronomen steht vor dem Verb."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Ersetze: „Βλέπω τη Μαρία.“ → „___ βλέπω.“"
+        },
+        "solution": "Τη",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Objektpronomen sind A1 und werden regelmässig geprüft."
+      },
+      "prerequisites": [
+        "gr_a1_el_pro_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_pro_003",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Possessivpronomen: μου, σου, του, της …"
+      },
+      "summary": {
+        "de": "Die schwachen Possessivpronomen stehen nach dem Nomen, das den Artikel trägt: το βιβλίο μου."
+      },
+      "explanation": {
+        "de": "μου (mein), σου (dein), του/της/του (sein/ihr), μας (unser), σας (euer/Ihr), τους/τους/τους (ihr). Der Artikel steht vor dem Nomen."
+      },
+      "contrast": {
+        "de": "Deutsch hat eigene Possessivbegleiter (mein, dein …), die vor dem Nomen stehen; Griechisch stellt das Pronomen nach und braucht den Artikel."
+      },
+      "examples": [
+        {
+          "l1": "mein Buch",
+          "l2": "το βιβλίο μου",
+          "hint": {
+            "de": "Artikel + Nomen + μου."
+          }
+        },
+        {
+          "l1": "ihre Tasche",
+          "l2": "η τσάντα της",
+          "hint": {
+            "de": "της = ihr."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "μου βιβλίο",
+        "correct": "το βιβλίο μου",
+        "why": "Das Possessivpronomen steht nach dem Nomen, das den Artikel trägt."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „meine Mutter“"
+        },
+        "solution": "η μητέρα μου",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Possessivpronomen mit Artikel sind ein typischer A1-Kontrast."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_002"
+      ]
+    },
+    {
+      "id": "gr_a1_el_pro_004",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Demonstrativpronomen: αυτός, αυτή, αυτό"
+      },
+      "summary": {
+        "de": "αυτός/αυτή/αυτό bedeuten „dieser/diese/dieses“ und werden dekliniert."
+      },
+      "explanation": {
+        "de": "αυτός ο άντρας = dieser Mann; αυτή η γυναίκα = diese Frau; αυτό το παιδί = dieses Kind. Das Demonstrativpronomen steht vor dem Artikel + Nomen."
+      },
+      "contrast": {
+        "de": "Deutsch „dieser“ steht vor dem Nomen; Griechisch braucht zusätzlich den Artikel."
+      },
+      "examples": [
+        {
+          "l1": "dieses Buch",
+          "l2": "αυτό το βιβλίο",
+          "hint": {
+            "de": "αυτό + το + Nomen."
+          }
+        },
+        {
+          "l1": "diese Frau",
+          "l2": "αυτή η γυναίκα",
+          "hint": {
+            "de": "αυτή + η + Nomen."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "αυτό βιβλίο",
+        "correct": "αυτό το βιβλίο",
+        "why": "Zwischen Demonstrativpronomen und Nomen steht der Artikel."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „dieser Mann“"
+        },
+        "solution": "αυτός ο άντρας",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Demonstrativpronomen sind A1 und helfen beim Zeigen und Beschreiben."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_002"
+      ]
+    },
+    {
+      "id": "gr_a1_el_pro_005",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Reflexivpronomen: τον εαυτό μου"
+      },
+      "summary": {
+        "de": "Reflexivität wird mit τον εαυτό μου (mich), τον εαυτό σου (dich) usw. ausgedrückt."
+      },
+      "explanation": {
+        "de": "Der Ausdruck besteht aus dem Akkusativ von εαυτός + Possessivpronomen: Βλέπω τον εαυτό μου = Ich sehe mich."
+      },
+      "contrast": {
+        "de": "Deutsche Reflexivpronomen (mich, dich) sind einfacher; Griechisch verwendet eine längere Form."
+      },
+      "examples": [
+        {
+          "l1": "Ich sehe mich im Spiegel.",
+          "l2": "Βλέπω τον εαυτό μου στον καθρέφτη.",
+          "hint": {
+            "de": "τον εαυτό μου."
+          }
+        },
+        {
+          "l1": "Sie liebt sich.",
+          "l2": "Αγαπάει τον εαυτό της.",
+          "hint": {
+            "de": "τον εαυτό της."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Βλέπω με.",
+        "correct": "Βλέπω τον εαυτό μου.",
+        "why": "Für „mich selbst“ verwendet man τον εαυτό μου, nicht με."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Du siehst dich.“"
+        },
+        "solution": "Βλέπεις τον εαυτό σου.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Reflexivkonstruktionen sind in A1 weniger häufig, aber nützlich für Alltagssätze."
+      },
+      "prerequisites": [
+        "gr_a1_el_pro_002",
+        "gr_a1_el_pro_003"
+      ]
+    },
+    {
+      "id": "gr_a1_el_adj_001",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "Adjektivdeklination: -ος, -η, -ο"
+      },
+      "summary": {
+        "de": "Adjektive werden in Genus, Numerus und Kasus an das Nomen angeglichen: μεγάλος, μεγάλη, μεγάλο."
+      },
+      "explanation": {
+        "de": "Die häufigste Klasse endet auf -ος (mask.), -η (fem.), -ο (neut.). Im Akkusativ: μεγάλο, μεγάλη, μεγάλο."
+      },
+      "contrast": {
+        "de": "Deutsch gleicht Adjektive ebenfalls an, aber die Endungen sind anders und es gibt keine Kasusendungen wie im Griechischen."
+      },
+      "examples": [
+        {
+          "l1": "ein grosses Haus",
+          "l2": "ένα μεγάλο σπίτι",
+          "hint": {
+            "de": "μεγάλο neutrum."
+          }
+        },
+        {
+          "l1": "eine grosse Frau",
+          "l2": "μία μεγάλη γυναίκα",
+          "hint": {
+            "de": "μεγάλη feminin."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "μία μεγάλος γυναίκα",
+        "correct": "μία μεγάλη γυναίκα",
+        "why": "γυναίκα ist feminin; das Adjektiv braucht die feminine Form -η."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde die feminine Form: „μεγάλος“"
+        },
+        "solution": "μεγάλη",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Adjektivangleichung ist in A1 bei Beschreibungen sehr häufig."
+      },
+      "prerequisites": [
+        "gr_a1_el_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_adj_002",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "Stellung der Adjektive"
+      },
+      "summary": {
+        "de": "Adjektive stehen meist vor dem Nomen, anders als im Deutschen oft nachgestellt."
+      },
+      "explanation": {
+        "de": "Im Griechischen steht das Adjektiv normalerweise vor dem Nomen: ένα μεγάλο σπίτι. Nachstellung ist möglich, aber markiert."
+      },
+      "contrast": {
+        "de": "Deutsch stellt Adjektive meist vor das Nomen; Griechisch ebenfalls, aber die Reihenfolge mit Artikel ist anders."
+      },
+      "examples": [
+        {
+          "l1": "ein grosses Haus",
+          "l2": "ένα μεγάλο σπίτι",
+          "hint": {
+            "de": "Adjektiv vor Nomen."
+          }
+        },
+        {
+          "l1": "die schöne Stadt",
+          "l2": "η όμορφη πόλη",
+          "hint": {
+            "de": "Artikel + Adjektiv + Nomen."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ένα σπίτι μεγάλο",
+        "correct": "ένα μεγάλο σπίτι",
+        "why": "Die neutrale Stellung ist Adjektiv vor Nomen; Nachstellung ist betont."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Stelle richtig: „ένα / βιβλίο / καλό“"
+        },
+        "solution": "ένα καλό βιβλίο",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Die Adjektivstellung ist ein typischer A1-Kontrast zum Deutschen."
+      },
+      "prerequisites": [
+        "gr_a1_el_adj_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_adj_003",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "Steigerung: πιο … από"
+      },
+      "summary": {
+        "de": "Der Komparativ wird mit πιο + Adjektiv + από gebildet: πιο μεγάλος από."
+      },
+      "explanation": {
+        "de": "πιο μεγάλος από εμένα = grösser als ich. Der Superlativ wird mit ο πιο … gebildet: ο πιο μεγάλος = der grösste."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet -er/als und am …-sten; Griechisch nutzt πιο … από."
+      },
+      "examples": [
+        {
+          "l1": "Er ist grösser als ich.",
+          "l2": "Είναι πιο ψηλός από εμένα.",
+          "hint": {
+            "de": "πιο … από."
+          }
+        },
+        {
+          "l1": "Sie ist die grösste.",
+          "l2": "Είναι η πιο ψηλή.",
+          "hint": {
+            "de": "ο/η/το πιο …"
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Είναι ψηλότερος από εμένα.",
+        "correct": "Είναι πιο ψηλός από εμένα.",
+        "why": "Im A1-Griechisch ist πιο + Adjektiv die normale Komparativform; synthetische Formen sind seltener."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „grösser als“"
+        },
+        "solution": "πιο μεγάλος από",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Vergleiche mit πιο … από sind A1 und werden in Prüfungen verwendet."
+      },
+      "prerequisites": [
+        "gr_a1_el_adj_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_adj_004",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "πολύ vs. πολλά"
+      },
+      "summary": {
+        "de": "πολύ (sehr) steht vor Adjektiven und Adverbien; πολλά (viele) steht bei Nomen."
+      },
+      "explanation": {
+        "de": "Είναι πολύ καλός = Er ist sehr gut. Έχει πολλά βιβλία = Er hat viele Bücher. πολύ ist unveränderlich als Adverb; πολλά ist der Plural von πολύς."
+      },
+      "contrast": {
+        "de": "Deutsch „sehr“ und „viele“ sind getrennt; Griechisch unterscheidet πολύ (adverbial) und πολλά (adjektivisch)."
+      },
+      "examples": [
+        {
+          "l1": "Er ist sehr nett.",
+          "l2": "Είναι πολύ ευγενικός.",
+          "hint": {
+            "de": "πολύ + Adjektiv."
+          }
+        },
+        {
+          "l1": "Er hat viele Bücher.",
+          "l2": "Έχει πολλά βιβλία.",
+          "hint": {
+            "de": "πολλά + Nomen."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Είναι πολλά ευγενικός.",
+        "correct": "Είναι πολύ ευγενικός.",
+        "why": "Vor Adjektiven steht πολύ, nicht πολλά."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „Έχει ___ φίλους.“ (viele Freunde)"
+        },
+        "solution": "πολλούς",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "πολύ und πολλά sind häufige A1-Wörter; die Verteilung ist prüfungsrelevant."
+      },
+      "prerequisites": [
+        "gr_a1_el_adj_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_prp_001",
+      "category": "prepositions",
+      "scope": "shared",
+      "title": {
+        "de": "σε, από, με, για + Akkusativ"
+      },
+      "summary": {
+        "de": "Die Basispräpositionen σε (in/nach), από (aus/von), με (mit), για (für) stehen mit dem Akkusativ."
+      },
+      "explanation": {
+        "de": "σε + Akkusativ = in/nach; από + Akkusativ = aus/von; με + Akkusativ = mit; για + Akkusativ = für. Die Präposition σε verschmilzt mit dem Artikel: στον, στην, στο."
+      },
+      "contrast": {
+        "de": "Deutsche Präpositionen regieren verschiedene Kasus; griechische Basispräpositionen verlangen den Akkusativ."
+      },
+      "examples": [
+        {
+          "l1": "Ich wohne in Athen.",
+          "l2": "Μένω στην Αθήνα.",
+          "hint": {
+            "de": "σε + την = στην."
+          }
+        },
+        {
+          "l1": "Ich komme aus der Schweiz.",
+          "l2": "Είμαι από την Ελβετία.",
+          "hint": {
+            "de": "από + Akkusativ."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μένω σε η Αθήνα.",
+        "correct": "Μένω στην Αθήνα.",
+        "why": "σε + η verschmilzt zu στην; die getrennte Form ist falsch."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze die Präposition: „Πάω ___ σχολείο.“ (in die Schule)"
+        },
+        "solution": "στο",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Basispräpositionen mit Akkusativ sind in A1 für Orts- und Richtungsangaben zentral."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_el_prp_002",
+      "category": "prepositions",
+      "scope": "shared",
+      "title": {
+        "de": "Verschmelzungen σε + Artikel"
+      },
+      "summary": {
+        "de": "σε verschmilzt mit dem Artikel: στον, στην, στο, στους, στις, στα."
+      },
+      "explanation": {
+        "de": "σε + τον = στον, σε + την = στην, σε + το = στο; Plural: στους, στις, στα. Diese Formen sind obligatorisch."
+      },
+      "contrast": {
+        "de": "Deutsch kennt keine solchen Verschmelzungen; Griechisch verlangt sie."
+      },
+      "examples": [
+        {
+          "l1": "ins Kino",
+          "l2": "στο σινεμά",
+          "hint": {
+            "de": "σε + το = στο."
+          }
+        },
+        {
+          "l1": "zu den Freunden",
+          "l2": "στους φίλους",
+          "hint": {
+            "de": "σε + τους = στους."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "σε το σινεμά",
+        "correct": "στο σινεμά",
+        "why": "σε + το wird zwingend zu στο."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde die Verschmelzung: „σε + την“"
+        },
+        "solution": "στην",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Die Verschmelzungen sind in A1 Pflicht und werden häufig geprüft."
+      },
+      "prerequisites": [
+        "gr_a1_el_prp_001"
+      ]
+    },
+    {
+      "id": "gr_a1_el_cnj_001",
+      "category": "conjunctions",
+      "scope": "shared",
+      "title": {
+        "de": "και, αλλά, ή, γιατί, να"
+      },
+      "summary": {
+        "de": "και (und), αλλά (aber), ή (oder), γιατί (weil/denn), να (dass/zu) verbinden Sätze."
+      },
+      "explanation": {
+        "de": "και verbindet Hauptsätze; αλλά drückt Gegensatz aus; ή ist „oder“; γιατί bedeutet „weil“ oder „denn“; να leitet Konjunktivsätze ein (z. B. Θέλω να φύγω)."
+      },
+      "contrast": {
+        "de": "Deutsches „weil“ schickt das Verb ans Ende; griechisch γιατί ändert die Wortstellung nicht. να hat keine direkte deutsche Entsprechung."
+      },
+      "examples": [
+        {
+          "l1": "Ich bleibe zu Hause, weil ich müde bin.",
+          "l2": "Μένω στο σπίτι γιατί είμαι κουρασμένος.",
+          "hint": {
+            "de": "γιατί + normale Wortstellung."
+          }
+        },
+        {
+          "l1": "Ich will gehen.",
+          "l2": "Θέλω να φύγω.",
+          "hint": {
+            "de": "να + Verb."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Μένω στο σπίτι γιατί κουρασμένος είμαι.",
+        "correct": "Μένω στο σπίτι γιατί είμαι κουρασμένος.",
+        "why": "Nach γιατί bleibt die normale SVO-Wortstellung."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Verbinde: „Είμαι κουρασμένος“ + „θέλω να κοιμηθώ“ mit και."
+        },
+        "solution": "Είμαι κουρασμένος και θέλω να κοιμηθώ.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "και, αλλά, ή, γιατί und να sind A1-Konjunktionen für einfache Satzverbindungen."
+      },
+      "prerequisites": [
+        "gr_a1_el_syn_001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1030 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "0.1.0",
+  "generated": "2026-12-17",
+  "direction": { "l1": "de", "l2": "it" },
+  "l1_variant": "de-CH",
+  "l2_variant": "it-IT",
+  "ui_languages": ["de"],
+  "content_status": "draft",
+  "review": { "status": "draft", "reviewed_by": null, "reviewed_at": null },
+  "sources": ["CEFR A1 descriptors", "CILS A1", "CELI A1", "telc Italiano A1"],
+  "levels_info": {
+    "level": "A1",
+    "title": { "de": "Erste Schritte" },
+    "can_do": { "de": "Einfache Sätze über sich und den Alltag bilden und verstehen." },
+    "exams": ["CILS A1", "CELI A1", "telc Italiano A1"]
+  },
+  "field_docs": {
+    "schema_version": "Version des Datenschemas. Diese Datei folgt 2.0.0, identisch zu grammar_a1_de_en.json, grammar_a1_de_es.json und grammar_a1_de_fr.json.",
+    "content_version": "Version des Inhalts dieser Datei, unabhängig von der Schemaversion.",
+    "generated": "Erstellungsdatum im Format JJJJ-MM-TT.",
+    "direction": "Lernrichtung: l1 = Ausgangssprache (de), l2 = Zielsprache (it).",
+    "l1_variant": "Variante der Ausgangssprache. de-CH bedeutet Schweizer Standarddeutsch, also ss statt ß.",
+    "l2_variant": "Variante der Zielsprache. it-IT bedeutet Standarditalienisch, wie es in Lehrmitteln unterrichtet wird.",
+    "ui_languages": "Sprachen, in denen erklärende Texte vorliegen. Hier nur Deutsch, weil die Zielgruppe deutschsprachig ist.",
+    "content_status": "Redaktioneller Stand des Inhalts: draft, review oder published.",
+    "review": "Prüfvermerk mit status (draft oder reviewed), reviewed_by (Person oder null) und reviewed_at (Datum oder null).",
+    "sources": "Referenzrahmen und Prüfungsformate, an denen sich Auswahl und Umfang orientieren.",
+    "levels_info": "Rahmendaten der Stufe: level, title, can_do und exams.",
+    "categories": "Liste der Kategorien. Der Spine ist in allen Sprachpaaren gleich (scope shared); italienische Besonderheiten tragen scope it.",
+    "categories.id": "Kennung der Kategorie, zum Beispiel sentence_structure oder essere_avere.",
+    "categories.scope": "shared = Kategorie kommt in allen Sprachpaaren vor; it = italienisch-spezifisch.",
+    "categories.parent": "Optional: übergeordnete Kategorie, zum Beispiel verbs_tenses für essere_avere.",
+    "categories.title": "Kurztitel der Kategorie, lokalisiert als { de: ... }.",
+    "blocks": "Liste der Lernblöcke in empfohlener Lesereihenfolge.",
+    "id": "Eindeutige Block-Kennung: Präfix gr_a1_it_ plus Kategorie-Kurzform plus laufende Nummer, zum Beispiel gr_a1_it_syn_001. Kurzformen: syn, qst, vrb, esa (essere_avere), mdl, nou, det, pro, adj, prp, cnj.",
+    "category": "Verweis auf die id einer Kategorie aus categories.",
+    "level": "GER-Stufe des Blocks. In dieser Datei durchgehend A1; Grenzfälle sind im exam_focus markiert.",
+    "title": "Kurztitel des Blocks, lokalisiert als { de: ... }.",
+    "summary": "Kernaussage in ein bis zwei Sätzen, lokalisiert als { de: ... }.",
+    "explanation": "Ausführliche, anfängertaugliche Erklärung auf Deutsch, lokalisiert als { de: ... }.",
+    "contrast": "Vergleich mit dem Deutschen und Hinweis auf typische Transferfehler, lokalisiert als { de: ... }.",
+    "examples": "Liste von Beispielsätzen mit l1, l2 und optionalem hint.",
+    "examples.l1": "Deutscher Satz (Ausgangssprache, de-CH).",
+    "examples.l2": "Italienischer Satz (Zielsprache, it-IT) mit korrekten Akzenten.",
+    "examples.hint": "Optionaler kurzer Hinweis zum Beispiel, lokalisiert als { de: ... }.",
+    "pitfall": "Typischer Fehler deutschsprachiger Lernender, kein generischer Fehler.",
+    "pitfall.wrong": "Falscher italienischer Satz.",
+    "pitfall.correct": "Richtiger italienischer Satz.",
+    "pitfall.why": "Begründung auf Deutsch als einfacher String, mit Bezug auf den Transfer aus dem Deutschen.",
+    "quick_check": "Kurze Selbstkontrolle mit task, solution und accepted.",
+    "quick_check.task": "Aufgabenstellung, lokalisiert als { de: ... }.",
+    "quick_check.solution": "Italienische Musterlösung als String.",
+    "quick_check.accepted": "Liste weiterer akzeptierter italienischer Lösungen. Leer, wenn es keine echten Varianten gibt.",
+    "exam_focus": "Hinweis zur Prüfungsrelevanz in CILS A1, CELI A1 und telc Italiano A1, lokalisiert als { de: ... }.",
+    "prerequisites": "Liste von Block-IDs, die vorher gelesen sein sollten. Leere Liste, wenn keine nötig sind."
+  },
+  "categories": [
+    { "id": "sentence_structure", "scope": "shared", "title": { "de": "Satzbau und Wortstellung" } },
+    { "id": "questions_negation", "scope": "shared", "title": { "de": "Fragen und Verneinung" } },
+    { "id": "verbs_tenses", "scope": "shared", "title": { "de": "Verben und Zeiten" } },
+    { "id": "nouns_articles", "scope": "shared", "title": { "de": "Nomen und Artikel" } },
+    { "id": "determiners_quantifiers", "scope": "shared", "parent": "nouns_articles", "title": { "de": "Begleiter und Mengenwörter" } },
+    { "id": "pronouns", "scope": "shared", "title": { "de": "Pronomen" } },
+    { "id": "adjectives_adverbs", "scope": "shared", "title": { "de": "Adjektive, Adverbien, Steigerung" } },
+    { "id": "prepositions", "scope": "shared", "title": { "de": "Präpositionen" } },
+    { "id": "conjunctions", "scope": "shared", "parent": "sentence_structure", "title": { "de": "Konjunktionen" } },
+    { "id": "essere_avere", "scope": "it", "parent": "verbs_tenses", "title": { "de": "essere, avere, stare, c'è und ci sono" } },
+    { "id": "modal_verbs", "scope": "it", "parent": "verbs_tenses", "title": { "de": "Modalverben: potere, volere, dovere" } }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_it_syn_001",
+      "category": "sentence_structure",
+      "level": "A1",
+      "title": { "de": "Grundmuster SVO – und warum das Subjekt oft fehlt" },
+      "summary": { "de": "Italienische Aussagesätze folgen dem Muster Subjekt – Verb – Objekt. Das Subjektpronomen lässt man meist weg, weil die Verbendung die Person schon zeigt." },
+      "explanation": { "de": "Der neutrale Satzbau ist wie im Deutschen Subjekt – Verb – Objekt: Marco mangia una mela. Anders als im Deutschen steht das Personalpronomen aber normalerweise nicht im Satz: Parlo italiano heisst «Ich spreche Italienisch». Die Endung -o zeigt bereits, dass nur io gemeint sein kann. Pronomen setzt du nur zum Betonen oder Gegenüberstellen: Io parlo italiano, tu parli tedesco. Auch unpersönliche Ausdrücke kommen ohne Subjekt aus: Piove (es regnet), Fa freddo (es ist kalt)." },
+      "contrast": { "de": "Im Deutschen ist das Subjekt Pflicht: «Ich spreche Italienisch» ohne «ich» ist kein Satz. Im Italienischen ist das Pronomen die Ausnahme, nicht die Regel. Das deutsche «es» in «es regnet» fällt ebenfalls weg: Piove." },
+      "examples": [
+        { "l1": "Ich spreche Italienisch.", "l2": "Parlo italiano.", "hint": { "de": "Kein io nötig: Die Endung -o zeigt die 1. Person Singular." } },
+        { "l1": "Marco isst einen Apfel.", "l2": "Marco mangia una mela." },
+        { "l1": "Ich wohne in Bern, und du wohnst in Zürich.", "l2": "Io abito a Berna, tu abiti a Zurigo.", "hint": { "de": "Hier stehen io und tu, weil zwei Personen gegenübergestellt werden." } },
+        { "l1": "Es regnet.", "l2": "Piove.", "hint": { "de": "Kein Subjekt und kein «es»." } }
+      ],
+      "pitfall": {
+        "wrong": "Io parlo italiano e io abito a Roma.",
+        "correct": "Parlo italiano e abito a Roma.",
+        "why": "Deutschsprachige setzen vor jedes Verb ein Pronomen, weil sie es aus dem Deutschen gewohnt sind. Falsch ist es nicht, aber es klingt schwerfällig. Lass das Pronomen weg, solange du nichts betonen willst."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze ohne Subjektpronomen: «Ich lerne Italienisch und wohne in Mailand.» (lernen = imparare, wohnen = abitare)" },
+        "solution": "Imparo l'italiano e abito a Milano.",
+        "accepted": ["Studio l'italiano e abito a Milano.", "Imparo l'italiano e vivo a Milano."]
+      },
+      "exam_focus": { "de": "In CILS A1 und CELI A1 werden kurze Aussagesätze über die eigene Person erwartet. Prüfe im Schreibtext, ob du unnötige Pronomen gesetzt hast." },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_it_syn_002",
+      "category": "sentence_structure",
+      "level": "A1",
+      "title": { "de": "Imperativ: Aufforderungen mit tu, noi und Lei" },
+      "summary": { "de": "Die Befehlsform für tu endet bei -are-Verben auf -a (Parla!), bei -ere- und -ire-Verben auf -i (Prendi!, Dormi!). Verneint steht non plus Infinitiv." },
+      "explanation": { "de": "tu: -are → -a (Parla!, Ascolta!), -ere und -ire → -i (Prendi!, Dormi!). noi: Parliamo! Andiamo! voi: Parlate! Dormite! Die Verneinung mit tu bildet man anders als im Deutschen: non + Infinitiv, also Non parlare!, Non fumare! Höflich mit Lei enden -are-Verben auf -i (Entri!, Scusi!), -ere- und -ire-Verben auf -a (Prenda!, Dorma!). Diese Lei-Formen lernst du als fertige Formeln, nicht als eigenes Grammatikkapitel. Häufige Kurzformen: Va'!, Fa' attenzione!, Dimmi!" },
+      "contrast": { "de": "Im Deutschen bleibt die Verbform bei der Verneinung gleich: «Sprich!» – «Sprich nicht!». Im Italienischen wechselt sie zum Infinitiv: Parla! – Non parlare! Ausserdem steht das Subjektpronomen auch beim Imperativ nicht im Satz." },
+      "examples": [
+        { "l1": "Sprich langsamer, bitte!", "l2": "Parla più lentamente, per favore!" },
+        { "l1": "Nimm den Bus!", "l2": "Prendi l'autobus!" },
+        { "l1": "Sprich nicht Deutsch!", "l2": "Non parlare tedesco!", "hint": { "de": "Verneinter Imperativ mit tu: non + Infinitiv, nicht non + parla." } },
+        { "l1": "Kommen Sie herein!", "l2": "Entri, per favore!", "hint": { "de": "Höflichkeitsform Lei: entrare → Entri. Als Formel merken." } },
+        { "l1": "Gehen wir!", "l2": "Andiamo!" }
+      ],
+      "pitfall": {
+        "wrong": "Non parla tedesco!",
+        "correct": "Non parlare tedesco!",
+        "why": "Im Deutschen bleibt die Form bei der Verneinung gleich («Sprich nicht!»). Im Italienischen steht nach non der Infinitiv: Non parlare!, Non toccare!, Non aspettare!"
+      },
+      "quick_check": {
+        "task": { "de": "Bilde den verneinten Imperativ für tu: «Warte nicht hier!» (warten = aspettare)" },
+        "solution": "Non aspettare qui!",
+        "accepted": ["Non aspettare qua!"]
+      },
+      "exam_focus": { "de": "Kurze Anweisungen und Bitten gehören zu allen A1-Prüfungen. Die Lei-Form wird als feste Formel geprüft (Scusi, Entri, Mi dica), nicht als eigene Zeitform." },
+      "prerequisites": ["gr_a1_it_syn_001", "gr_a1_it_vrb_001"]
+    },
+    {
+      "id": "gr_a1_it_syn_003",
+      "category": "sentence_structure",
+      "level": "A1",
+      "title": { "de": "piacere: Mi piace und Mi piacciono" },
+      "summary": { "de": "«Etwas mögen» heisst mi piace – wörtlich «es gefällt mir». Das Gefallende ist das Subjekt, darum steht das Verb im Singular oder Plural." },
+      "explanation": { "de": "Die Person steht als kleines Pronomen vor dem Verb: mi (mir), ti (dir), ci (uns), vi (euch). Das Verb richtet sich nach dem, was gefällt: Mi piace il calcio (Einzahl), Mi piacciono i libri (Mehrzahl). Verneinung: Non mi piace. Frage: Ti piace la pizza? Verstärkung: Mi piace molto. Für A1 reichen mi, ti, ci, vi und die beiden Formen piace und piacciono; die übrigen Personen kommen später." },
+      "contrast": { "de": "Im Deutschen ist die Person das Subjekt: «Ich mag Bücher.» Im Italienischen ist die Sache das Subjekt: Mi piacciono i libri – wörtlich «Mir gefallen die Bücher». Das Deutsche kennt diesen Bau von «mir gefällt», nutzt ihn aber viel seltener. Ein «Io piaccio i libri» gibt es nicht." },
+      "examples": [
+        { "l1": "Ich mag Fussball.", "l2": "Mi piace il calcio.", "hint": { "de": "il calcio ist Einzahl, darum piace." } },
+        { "l1": "Ich mag Bücher.", "l2": "Mi piacciono i libri.", "hint": { "de": "i libri ist Mehrzahl, darum piacciono." } },
+        { "l1": "Magst du Pizza?", "l2": "Ti piace la pizza?" },
+        { "l1": "Ich mag das nicht.", "l2": "Non mi piace." },
+        { "l1": "Wir mögen Rom sehr.", "l2": "Ci piace molto Roma." }
+      ],
+      "pitfall": {
+        "wrong": "Mi piace i libri.",
+        "correct": "Mi piacciono i libri.",
+        "why": "Deutschsprachige behandeln mi piace als festen Block für «ich mag». Das Verb richtet sich aber nach dem, was gefällt: Einzahl → piace, Mehrzahl → piacciono."
+      },
+      "quick_check": {
+        "task": { "de": "Setze piace oder piacciono ein: «Ich mag italienische Filme.» → Mi … i film italiani." },
+        "solution": "Mi piacciono i film italiani.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Über Vorlieben sprechen ist A1-Kernstoff in jeder mündlichen Prüfung. Achte besonders auf die Pluralform piacciono." },
+      "prerequisites": ["gr_a1_it_syn_001", "gr_a1_it_pro_002"]
+    },
+    {
+      "id": "gr_a1_it_qst_001",
+      "category": "questions_negation",
+      "level": "A1",
+      "title": { "de": "Ja/Nein-Fragen: gleiche Wortstellung, andere Betonung" },
+      "summary": { "de": "Eine Entscheidungsfrage entsteht im Italienischen allein durch die steigende Stimme am Satzende: Parli italiano?" },
+      "explanation": { "de": "Aussagesatz Parli italiano. und Frage Parli italiano? sind geschrieben fast identisch; nur die Intonation steigt und das Fragezeichen kommt dazu. Es gibt kein Hilfsverb wie englisches do und keine Umschreibung wie französisches est-ce que. Eine Umstellung der Wörter ist nicht nötig. Häufig sind Anhängsel wie vero? oder no?: Vieni anche tu, vero? Die höfliche Form lautet Lei parla italiano?" },
+      "contrast": { "de": "Im Deutschen stellst du das Verb nach vorn: «Sprichst du Italienisch?». Im Italienischen bleibt alles stehen, nur die Stimme hebt sich. Umgangssprachlich kennt auch das Deutsche diese Frage («Du sprichst Italienisch?»), schriftlich ist sie dort aber nicht die Standardform – im Italienischen ist sie völlig normal." },
+      "examples": [
+        { "l1": "Sprichst du Italienisch?", "l2": "Parli italiano?" },
+        { "l1": "Wohnst du in Mailand?", "l2": "Abiti a Milano?" },
+        { "l1": "Ist das dein Buch?", "l2": "È il tuo libro?", "hint": { "de": "Auch mit essere bleibt die Wortstellung gleich." } },
+        { "l1": "Du kommst auch, oder?", "l2": "Vieni anche tu, vero?" }
+      ],
+      "pitfall": {
+        "wrong": "Tu parli italiano.",
+        "correct": "Parli italiano?",
+        "why": "Deutschsprachige verlassen sich auf die Wortstellung, weil sie die Frage im Deutschen markiert. Im Italienischen ändert sich die Wortstellung nicht; die Frage erkennst du nur an Fragezeichen und steigender Stimme. Ohne Fragezeichen bleibt es ein Aussagesatz."
+      },
+      "quick_check": {
+        "task": { "de": "Mache aus dem Aussagesatz eine Frage, ohne die Wortstellung zu ändern: «Abiti a Roma.»" },
+        "solution": "Abiti a Roma?",
+        "accepted": ["Tu abiti a Roma?", "Abiti a Roma, vero?"]
+      },
+      "exam_focus": { "de": "In der mündlichen A1-Prüfung musst du einfache Fragen stellen und verstehen. Achte auf die steigende Intonation; eine deutsche Verb-Erst-Stellung fällt sofort auf." },
+      "prerequisites": ["gr_a1_it_syn_001", "gr_a1_it_vrb_001"]
+    },
+    {
+      "id": "gr_a1_it_qst_002",
+      "category": "questions_negation",
+      "level": "A1",
+      "title": { "de": "W-Fragen: chi, che cosa, dove, quando, come, perché, quanto" },
+      "summary": { "de": "Fragewort + Verb (+ Subjekt am Ende). Das Subjekt steht bei Fragen meist hinter dem Verb: Dove abita Marco?" },
+      "explanation": { "de": "Die wichtigsten Fragewörter: chi (wer), che cosa / cosa / che (was), dove (wo, wohin), quando (wann), come (wie), perché (warum), quanto (wie viel), quanti / quante (wie viele), quale (welcher). Alle drei Formen für «was» sind korrekt. Präpositionen stehen vor dem Fragewort: Di dove sei? (Woher bist du?), Con chi vai? (Mit wem gehst du?). Uhrzeiten fragst du mit A che ora?, den Preis mit Quanto costa?" },
+      "contrast": { "de": "Auch im Deutschen steht das Fragewort vorn, aber das Subjekt folgt direkt: «Wo wohnt Marco?». Im Italienischen rutscht das Subjekt hinter das Verb: Dove abita Marco? Präpositionen bleiben vor dem Fragewort (Di dove sei?), statt wie im gesprochenen Deutschen am Satzende zu stehen («Wo kommst du her?»)." },
+      "examples": [
+        { "l1": "Wo wohnst du?", "l2": "Dove abiti?" },
+        { "l1": "Wo wohnt Marco?", "l2": "Dove abita Marco?", "hint": { "de": "Das Subjekt steht hinter dem Verb." } },
+        { "l1": "Was machst du heute Abend?", "l2": "Che cosa fai stasera?", "hint": { "de": "Auch Cosa fai stasera? und Che fai stasera? sind korrekt." } },
+        { "l1": "Woher kommst du?", "l2": "Di dove sei?" },
+        { "l1": "Wie alt bist du?", "l2": "Quanti anni hai?", "hint": { "de": "Wörtlich «Wie viele Jahre hast du?» – mit avere, nicht mit essere." } },
+        { "l1": "Wie viel kostet das?", "l2": "Quanto costa?" }
+      ],
+      "pitfall": {
+        "wrong": "Dove Marco abita?",
+        "correct": "Dove abita Marco?",
+        "why": "Nach dem Fragewort kommt im Italienischen zuerst das Verb. Deutschsprachige behalten die deutsche Reihenfolge Fragewort – Subjekt – Verb; das klingt im Italienischen falsch."
+      },
+      "quick_check": {
+        "task": { "de": "Frage nach dem Ort: «… abita Anna?» (wo)" },
+        "solution": "Dove abita Anna?",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Die Fragewörter sind Pflichtstoff jeder A1-Prüfung. Besonders häufig: Come ti chiami?, Dove abiti?, Quanti anni hai?, Quanto costa?" },
+      "prerequisites": ["gr_a1_it_qst_001"]
+    },
+    {
+      "id": "gr_a1_it_qst_003",
+      "category": "questions_negation",
+      "level": "A1",
+      "title": { "de": "Verneinung: non direkt vor dem Verb" },
+      "summary": { "de": "Ein einziges Wort verneint den ganzen Satz: non. Es steht immer unmittelbar vor dem Verb, nur ein Objektpronomen darf dazwischentreten." },
+      "explanation": { "de": "Non parlo tedesco. Non è italiano. Non ho fame. Anders als deutsches «nicht», das im Satz wandert, hat non einen festen Platz. Zwischen non und Verb darf nur ein Objektpronomen stehen: Non lo so, Non mi piace. Ein «nicht» am Satzende gibt es nicht. non deckt «nicht» und «kein» gleichermassen ab: Non ho una macchina (Ich habe kein Auto). Die Kurzantwort auf eine Frage lautet No." },
+      "contrast": { "de": "Deutsch: «Ich spreche nicht Deutsch» oder «Ich spreche Deutsch nicht» – die Position von nicht ist flexibel. Italienisch: non steht starr vor dem Verb, egal welcher Teil verneint wird. Du musst also nicht überlegen, wohin das Negationswort wandert, sondern nur das Verb finden." },
+      "examples": [
+        { "l1": "Ich spreche kein Deutsch.", "l2": "Non parlo tedesco.", "hint": { "de": "Ein non genügt für «nicht» und «kein»." } },
+        { "l1": "Ich weiss es nicht.", "l2": "Non lo so.", "hint": { "de": "Das Pronomen lo steht zwischen non und Verb." } },
+        { "l1": "Ich habe keinen Hunger.", "l2": "Non ho fame." },
+        { "l1": "Das ist nicht mein Buch.", "l2": "Non è il mio libro." }
+      ],
+      "pitfall": {
+        "wrong": "Parlo non tedesco.",
+        "correct": "Non parlo tedesco.",
+        "why": "Deutschsprachige setzen non dorthin, wo im Deutschen «nicht» steht. non gehört aber immer vor das Verb, nie hinter es."
+      },
+      "quick_check": {
+        "task": { "de": "Verneine: «Capisco l'italiano.»" },
+        "solution": "Non capisco l'italiano.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Grundstoff für alle A1-Prüfungen: non muss im Hörverstehen sicher erkannt und im Schreibtext korrekt gesetzt werden." },
+      "prerequisites": ["gr_a1_it_syn_001"]
+    },
+    {
+      "id": "gr_a1_it_qst_004",
+      "category": "questions_negation",
+      "level": "A1",
+      "title": { "de": "Doppelte Verneinung: non … niente, mai, nessuno, più" },
+      "summary": { "de": "Nach non folgt ein zweites Negationswort: Non capisco niente. Non fumo mai. Im Deutschen steht nur eine Negation." },
+      "explanation": { "de": "Die häufigen Paare: non … niente / nulla (nichts), non … mai (nie), non … nessuno (niemand, kein), non … più (nicht mehr), non … ancora (noch nicht). Steht das Negationswort vor dem Verb, entfällt non: Nessuno parla. Als Kurzantwort steht es allein: Che cosa fai? – Niente. Die zwei Wörter heben sich nicht auf; zusammen bedeuten sie eine einfache Verneinung." },
+      "contrast": { "de": "Deutsch: «Ich sage nichts» – eine Negation; «Ich sage nicht nichts» wäre eine Bejahung. Italienisch braucht zwei: Non dico niente. Wörtlich «Ich sage nicht nichts», gemeint ist schlicht «Ich sage nichts». Genauso: «Ich trinke nie Kaffee» → Non bevo mai caffè." },
+      "examples": [
+        { "l1": "Ich verstehe nichts.", "l2": "Non capisco niente.", "hint": { "de": "Zwei Negationswörter, eine Verneinung." } },
+        { "l1": "Ich rauche nie.", "l2": "Non fumo mai." },
+        { "l1": "Hier ist niemand.", "l2": "Non c'è nessuno." },
+        { "l1": "Ich arbeite nicht mehr.", "l2": "Non lavoro più." },
+        { "l1": "Was machst du? – Nichts.", "l2": "Che cosa fai? – Niente.", "hint": { "de": "Als Kurzantwort steht niente ohne non." } }
+      ],
+      "pitfall": {
+        "wrong": "Capisco niente.",
+        "correct": "Non capisco niente.",
+        "why": "Aus dem Deutschen übernimmst du die einfache Negation («Ich verstehe nichts»). Steht niente, mai oder nessuno hinter dem Verb, muss zusätzlich non vor dem Verb stehen."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze mit doppelter Verneinung: «Ich trinke nie Wein.» (Wein = vino)" },
+        "solution": "Non bevo mai vino.",
+        "accepted": ["Non bevo mai il vino."]
+      },
+      "exam_focus": { "de": "non … niente und non … mai sind A1-Standard; non … nessuno und non … più kommen in A1-Hörtexten vor. Das zweite Negationswort wird schriftlich oft vergessen." },
+      "prerequisites": ["gr_a1_it_qst_003"]
+    },
+    {
+      "id": "gr_a1_it_vrb_001",
+      "category": "verbs_tenses",
+      "level": "A1",
+      "title": { "de": "-are-Verben: parlare" },
+      "summary": { "de": "Die grösste Verbgruppe endet auf -are. Stamm plus -o, -i, -a, -iamo, -ate, -ano." },
+      "explanation": { "de": "parlare: parlo, parli, parla, parliamo, parlate, parlano. Weitere häufige Verben: abitare, mangiare, comprare, lavorare, studiare, ascoltare, guardare, arrivare, chiamare. Betonung: PAR-lo, PAR-li, PAR-la, par-LIA-mo, par-LA-te, PAR-la-no – bei loro liegt der Ton wieder auf dem Stamm. Rechtschreibung: -care und -gare schreiben vor i und e ein h (cercare → tu cerchi, pagare → tu paghi); -ciare und -giare verlieren das i (mangiare → tu mangi, cominciare → tu cominci)." },
+      "contrast": { "de": "Deutsch: ich sprech-e, du sprich-st, er sprich-t – die Endungen sind hörbar und die Pronomen Pflicht. Italienisch: Die Endungen sind ebenfalls hörbar (anders als im Französischen), aber das Pronomen fällt weg. Die Endung ist damit die einzige Information über die Person; du musst sie wirklich sicher sprechen und schreiben." },
+      "examples": [
+        { "l1": "Ich spreche Italienisch und Englisch.", "l2": "Parlo italiano e inglese." },
+        { "l1": "Wo wohnst du?", "l2": "Dove abiti?" },
+        { "l1": "Wir kaufen Brot.", "l2": "Compriamo pane.", "hint": { "de": "Betonung: com-PRIA-mo." } },
+        { "l1": "Ihr arbeitet viel.", "l2": "Lavorate molto." },
+        { "l1": "Sie (Mehrzahl) lernen Deutsch.", "l2": "Studiano tedesco.", "hint": { "de": "Betonung: STU-dia-no, nicht stu-DIA-no." } },
+        { "l1": "Du bezahlst die Rechnung.", "l2": "Paghi il conto.", "hint": { "de": "pagare → paghi: Das h hält den harten g-Laut." } }
+      ],
+      "pitfall": {
+        "wrong": "Noi parlamo italiano.",
+        "correct": "Noi parliamo italiano.",
+        "why": "Die noi-Endung ist -iamo, nicht -amo. Deutschsprachige kürzen das i weg, weil sie -amo aus dem Spanischen oder Lateinischen kennen. Merke: -are → -iamo."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die noi-Form von mangiare: «Noi … una pizza.»" },
+        "solution": "Noi mangiamo una pizza.",
+        "accepted": ["Mangiamo una pizza."]
+      },
+      "exam_focus": { "de": "Die sechs Präsensendungen sind Kernstoff jeder A1-Prüfung. In Schreibaufgaben zählen vor allem parlare, abitare, lavorare und studiare." },
+      "prerequisites": ["gr_a1_it_syn_001"]
+    },
+    {
+      "id": "gr_a1_it_vrb_002",
+      "category": "verbs_tenses",
+      "level": "A1",
+      "title": { "de": "-ere- und -ire-Verben: prendere, dormire" },
+      "summary": { "de": "Zweite Gruppe -ere: -o, -i, -e, -iamo, -ete, -ono. Dritte Gruppe -ire vom Typ dormire: -o, -i, -e, -iamo, -ite, -ono." },
+      "explanation": { "de": "prendere: prendo, prendi, prende, prendiamo, prendete, prendono. dormire: dormo, dormi, dorme, dormiamo, dormite, dormono. Häufige -ere-Verben: leggere, scrivere, vedere, vivere, chiedere, rispondere, vendere. Häufige -ire-Verben ohne Einschub: partire, aprire, sentire, servire. Die beiden Reihen sind fast identisch; der einzige Unterschied liegt bei voi: -ete gegenüber -ite. Du musst also vor allem die Infinitivendung kennen." },
+      "contrast": { "de": "Im Deutschen gehören «nehmen» und «schlafen» zu völlig verschiedenen Mustern. Im Italienischen sind es zwei beinahe gleiche Endungsreihen. Der Lernaufwand liegt nicht in der Konjugation, sondern darin, ob ein Verb auf -are, -ere oder -ire endet." },
+      "examples": [
+        { "l1": "Ich nehme den Zug.", "l2": "Prendo il treno." },
+        { "l1": "Liest du ein Buch?", "l2": "Leggi un libro?", "hint": { "de": "leggere → leggi: Das g bleibt vor i weich, kein h." } },
+        { "l1": "Wir schlafen acht Stunden.", "l2": "Dormiamo otto ore." },
+        { "l1": "Wann fahrt ihr ab?", "l2": "Quando partite?", "hint": { "de": "partire ist ein -ire-Verb ohne Einschub: voi partite." } },
+        { "l1": "Sie (Mehrzahl) öffnen das Fenster.", "l2": "Aprono la finestra." }
+      ],
+      "pitfall": {
+        "wrong": "Voi dormete.",
+        "correct": "Voi dormite.",
+        "why": "Die voi-Endung der -ire-Verben ist -ite, nicht -ete. Deutschsprachige vermischen die beiden Reihen, weil sie sich sonst so ähnlich sind."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze: «Voi … il giornale ogni mattina.» (lesen = leggere)" },
+        "solution": "Voi leggete il giornale ogni mattina.",
+        "accepted": ["Leggete il giornale ogni mattina."]
+      },
+      "exam_focus": { "de": "A1-Prüfungen setzen regelmässige -ere- und -ire-Verben im Präsens voraus, besonders prendere, leggere, scrivere, dormire, partire und sentire." },
+      "prerequisites": ["gr_a1_it_vrb_001"]
+    },
+    {
+      "id": "gr_a1_it_vrb_003",
+      "category": "verbs_tenses",
+      "level": "A1",
+      "title": { "de": "-ire-Verben mit -isc-: finire, capire, preferire" },
+      "summary": { "de": "Ein Teil der -ire-Verben schiebt -isc- zwischen Stamm und Endung: finisco, finisci, finisce, finiscono – aber finiamo und finite." },
+      "explanation": { "de": "finire: finisco, finisci, finisce, finiamo, finite, finiscono. Häufige Verben dieser Gruppe: capire, preferire, pulire, spedire, costruire. Der Einschub -isc- hat keine Bedeutung, er ist reiner Formbestandteil. Bei noi und voi fehlt er immer. Betonung: fi-NIS-co, fi-NI-sci, fi-NIS-ce, fi-NIS-co-no. Ob ein Verb -isc- nimmt, steht im Wörterbuch, meist als Hinweis «(isc)». Für A1 lohnt es sich, die fünf häufigsten Verben als Gruppe zu lernen." },
+      "contrast": { "de": "Das Deutsche hat nichts Vergleichbares: «ich beende, du beendest» – kein Einschub. Auch das Französische kennt dieses Muster nicht. Es ist eine italienische Besonderheit, die du als zweite -ire-Reihe mitlernst." },
+      "examples": [
+        { "l1": "Ich verstehe nicht.", "l2": "Non capisco.", "hint": { "de": "capire gehört zur -isc-Gruppe." } },
+        { "l1": "Verstehst du?", "l2": "Capisci?" },
+        { "l1": "Was ziehst du vor?", "l2": "Che cosa preferisci?" },
+        { "l1": "Wir beenden die Arbeit um sechs.", "l2": "Finiamo il lavoro alle sei.", "hint": { "de": "Bei noi kein -isc-." } },
+        { "l1": "Sie (Mehrzahl) putzen das Haus.", "l2": "Puliscono la casa." }
+      ],
+      "pitfall": {
+        "wrong": "Noi finisciamo il lavoro.",
+        "correct": "Noi finiamo il lavoro.",
+        "why": "-isc- erscheint nur bei io, tu, lui/lei und loro. Deutschsprachige ziehen es durch alle Personen, weil sie es einmal als Kennzeichen des Verbs gelernt haben."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die tu-Form von capire: «Tu … l'italiano?»" },
+        "solution": "Tu capisci l'italiano?",
+        "accepted": ["Capisci l'italiano?"]
+      },
+      "exam_focus": { "de": "capire und preferire gehören zum A1-Wortschatz (Non capisco!, Preferisco il tè). Sobald diese Verben vorkommen, werden die -isc-Formen aktiv erwartet." },
+      "prerequisites": ["gr_a1_it_vrb_002"]
+    },
+    {
+      "id": "gr_a1_it_vrb_004",
+      "category": "verbs_tenses",
+      "level": "A1",
+      "title": { "de": "Häufige unregelmässige Verben: andare, fare, venire, uscire, dire, bere" },
+      "summary": { "de": "Ein paar sehr häufige Verben folgen keinem Muster. Sie werden als ganze Reihe gelernt, weil sie einen grossen Teil der Alltagssprache ausmachen." },
+      "explanation": { "de": "andare: vado, vai, va, andiamo, andate, vanno. fare: faccio, fai, fa, facciamo, fate, fanno. venire: vengo, vieni, viene, veniamo, venite, vengono. uscire: esco, esci, esce, usciamo, uscite, escono. dire: dico, dici, dice, diciamo, dite, dicono. bere: bevo, bevi, beve, beviamo, bevete, bevono. Die noi-Formen sind oft regelmässig (andiamo, usciamo), die voi-Formen weichen häufig ab (fate, dite). Lerne die Reihen laut, am besten in ganzen Sätzen." },
+      "contrast": { "de": "Wie im Deutschen («ich gehe» neben «ich bin») gibt es auch im Italienischen starke Unregelmässigkeiten. Neu ist: Weil das Subjektpronomen fehlt, musst du die Formen besonders sicher beherrschen – vado und vanno unterscheiden sich nur im Wort, nicht im Pronomen." },
+      "examples": [
+        { "l1": "Ich gehe ins Kino.", "l2": "Vado al cinema.", "hint": { "de": "andare: vado, vai, va, andiamo, andate, vanno." } },
+        { "l1": "Was machst du?", "l2": "Che cosa fai?" },
+        { "l1": "Kommst du mit uns?", "l2": "Vieni con noi?" },
+        { "l1": "Wir gehen um acht aus.", "l2": "Usciamo alle otto." },
+        { "l1": "Ihr trinkt einen Kaffee.", "l2": "Bevete un caffè." },
+        { "l1": "Sie (Mehrzahl) sagen die Wahrheit.", "l2": "Dicono la verità." }
+      ],
+      "pitfall": {
+        "wrong": "Ando a Roma.",
+        "correct": "Vado a Roma.",
+        "why": "andare ist unregelmässig; ando gibt es nicht. Deutschsprachige bilden die Formen nach dem -are-Muster, weil der Infinitiv so aussieht. Lerne die Reihe als Ganzes."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die io-Form von fare: «… colazione alle sette.» (frühstücken = fare colazione)" },
+        "solution": "Faccio colazione alle sette.",
+        "accepted": ["Io faccio colazione alle sette."]
+      },
+      "exam_focus": { "de": "andare, fare, venire, uscire, bere und dire sind A1-Pflichtwortschatz. In der mündlichen Prüfung kommen sie fast immer vor (Che cosa fai? Dove vai?)." },
+      "prerequisites": ["gr_a1_it_vrb_001", "gr_a1_it_vrb_002"]
+    },
+    {
+      "id": "gr_a1_it_vrb_005",
+      "category": "verbs_tenses",
+      "level": "A1",
+      "title": { "de": "Präsens für die Zukunft: Domani vado a Roma" },
+      "summary": { "de": "Für nahe Zukunft benutzt Italienisch meist das Präsens plus Zeitangabe. Eine Konstruktion wie «werden + Infinitiv» oder französisch «aller + Infinitiv» braucht es nicht." },
+      "explanation": { "de": "Domani parto. Stasera mangiamo fuori. Fra due giorni vado a Milano. L'anno prossimo studio in Italia. Entscheidend ist die Zeitangabe: domani, stasera, dopo, fra un'ora, la settimana prossima, quest'estate. Das Präsens drückt ausserdem aus, was jetzt geschieht: Che cosa fai? – Studio. Ein eigenes Futur (partirò) existiert, gehört aber zu A2 und wird hier nicht gebraucht." },
+      "contrast": { "de": "Deutsch bildet Zukunft oft mit «werden»: «Morgen werde ich fahren», umgangssprachlich aber auch «Morgen fahre ich». Italienisch nimmt praktisch immer diesen zweiten Weg. Französisch sagt Je vais partir – eine solche Konstruktion gibt es im Italienischen nicht: andare + Infinitiv existiert nicht." },
+      "examples": [
+        { "l1": "Morgen fahre ich nach Rom.", "l2": "Domani vado a Roma." },
+        { "l1": "Heute Abend essen wir auswärts.", "l2": "Stasera mangiamo fuori." },
+        { "l1": "In einer Stunde kommt Marco.", "l2": "Fra un'ora arriva Marco.", "hint": { "de": "fra oder tra plus Zeitangabe heisst «in … (Zeit)»." } },
+        { "l1": "Was machst du am Wochenende?", "l2": "Che cosa fai nel fine settimana?" }
+      ],
+      "pitfall": {
+        "wrong": "Vado a partire domani.",
+        "correct": "Domani parto.",
+        "why": "Deutschsprachige mit Französischkenntnissen bauen «aller + Infinitiv» nach. Im Italienischen gibt es das nicht; Präsens plus Zeitangabe ist die normale Form für die nahe Zukunft."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze im Präsens mit Zeitangabe: «Nächste Woche arbeiten wir in Mailand.»" },
+        "solution": "La settimana prossima lavoriamo a Milano.",
+        "accepted": ["La prossima settimana lavoriamo a Milano.", "Lavoriamo a Milano la settimana prossima."]
+      },
+      "exam_focus": { "de": "In A1-Aufgaben wie «Was machst du am Wochenende?» wird Zukunft mit Präsens plus Zeitangabe erwartet. Das Futur semplice ist A2-Stoff." },
+      "prerequisites": ["gr_a1_it_vrb_001", "gr_a1_it_vrb_004"]
+    },
+    {
+      "id": "gr_a1_it_esa_001",
+      "category": "essere_avere",
+      "level": "A1",
+      "title": { "de": "essere: sono, sei, è, siamo, siete, sono" },
+      "summary": { "de": "essere heisst «sein». Die Formen sind unregelmässig und gehören zu den häufigsten Wörtern der Sprache." },
+      "explanation": { "de": "io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono. io und loro haben dieselbe Form (sono); ohne Pronomen entscheidet der Zusammenhang. Gebrauch: Name, Beruf, Herkunft, Eigenschaft – Sono Marco. Sono tedesco. Sono stanco. È insegnante. Vor Berufsbezeichnungen steht meist kein Artikel. Wichtig für die Schrift: è mit Akzent heisst «ist», e ohne Akzent heisst «und»." },
+      "contrast": { "de": "Wie im Deutschen ist «sein» unregelmässig. Neu ist, dass io und loro gleich heissen: Sono tedesco kann «ich bin Deutscher» oder «sie sind Deutsche» bedeuten. Im Deutschen hörst du den Unterschied sofort, im Italienischen oft erst am Zusammenhang." },
+      "examples": [
+        { "l1": "Ich bin Deutscher und wohne in der Schweiz.", "l2": "Sono tedesco e abito in Svizzera." },
+        { "l1": "Bist du müde?", "l2": "Sei stanco?" },
+        { "l1": "Sie ist Lehrerin.", "l2": "È insegnante.", "hint": { "de": "Vor dem Beruf steht kein Artikel." } },
+        { "l1": "Wir sind Schweizer.", "l2": "Siamo svizzeri." },
+        { "l1": "Sind Sie Herr Rossi?", "l2": "Lei è il signor Rossi?", "hint": { "de": "Höfliches Sie = Lei plus 3. Person Singular (è)." } }
+      ],
+      "pitfall": {
+        "wrong": "E italiano.",
+        "correct": "È italiano.",
+        "why": "Im Deutschen gibt es keine Akzente, darum wird das è oft ohne Akzent geschrieben. e ohne Akzent heisst «und»; nur è mit Akzent heisst «ist». Auch am Satzanfang behält das grosse È den Akzent."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die richtige Form von essere: «Voi … svizzeri?»" },
+        "solution": "Voi siete svizzeri?",
+        "accepted": ["Siete svizzeri?"]
+      },
+      "exam_focus": { "de": "essere ist das häufigste Verb in allen A1-Prüfungen: Steckbrief, Sich-vorstellen, Herkunft, Beruf. Die sechs Formen müssen sitzen." },
+      "prerequisites": ["gr_a1_it_syn_001"]
+    },
+    {
+      "id": "gr_a1_it_esa_002",
+      "category": "essere_avere",
+      "level": "A1",
+      "title": { "de": "avere: ho, hai, ha, abbiamo, avete, hanno" },
+      "summary": { "de": "avere heisst «haben». Das h am Anfang ist stumm: ho sprichst du wie «o». Geschrieben muss es trotzdem stehen." },
+      "explanation": { "de": "io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno. Gebrauch: Besitz (Ho una macchina), Alter (Ho vent'anni), Zustände (Ho fame). Das h ist im Italienischen immer stumm; es wird nur geschrieben, damit die Formen erkennbar bleiben. Darum klingen ha und a gleich, hanno und anno gleich, hai und ai gleich. Nur die Schrift und der Zusammenhang unterscheiden sie." },
+      "contrast": { "de": "Deutsch: «ich habe, du hast, er hat» – das h hörst du deutlich. Italienisch: ho, hai, ha klingen wie o, ai, a. Deutschsprachige sprechen das h oft mit und lassen es beim Schreiben weg. Richtig ist: geschrieben mit h, gesprochen ohne h." },
+      "examples": [
+        { "l1": "Ich habe ein Auto.", "l2": "Ho una macchina.", "hint": { "de": "h stumm: gesprochen «o una macchina»." } },
+        { "l1": "Hast du Zeit?", "l2": "Hai tempo?" },
+        { "l1": "Marco hat zwei Brüder.", "l2": "Marco ha due fratelli." },
+        { "l1": "Wir haben ein Haus in der Schweiz.", "l2": "Abbiamo una casa in Svizzera." },
+        { "l1": "Sie (Mehrzahl) haben viel Arbeit.", "l2": "Hanno molto lavoro." }
+      ],
+      "pitfall": {
+        "wrong": "O una macchina.",
+        "correct": "Ho una macchina.",
+        "why": "Weil das h stumm ist, lassen Deutschsprachige es beim Schreiben weg. Ohne h ist o kein Verb, sondern heisst «oder». Das h ist ein Schreibzeichen, kein Laut."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze avere in der voi-Form: «Voi … una penna?»" },
+        "solution": "Voi avete una penna?",
+        "accepted": ["Avete una penna?"]
+      },
+      "exam_focus": { "de": "avere gehört zum A1-Grundbestand (Besitz, Alter, ho fame, ho sete). In Diktaten und Schreibtexten zählt das fehlende h als Rechtschreibfehler." },
+      "prerequisites": ["gr_a1_it_esa_001"]
+    },
+    {
+      "id": "gr_a1_it_esa_003",
+      "category": "essere_avere",
+      "level": "A1",
+      "title": { "de": "stare: Befinden und Verlaufsform" },
+      "summary": { "de": "stare heisst «sich befinden, sich fühlen»: Come stai? – Sto bene. Mit stare plus Gerundium sagst du, was gerade passiert." },
+      "explanation": { "de": "sto, stai, sta, stiamo, state, stanno. Come stai? – Sto bene, grazie. Sto a casa heisst «ich bin zu Hause». Die Verlaufsform bildet man mit stare plus Gerundium: -are → -ando (parlando), -ere und -ire → -endo (leggendo, dormendo). Also Sto mangiando (ich esse gerade), Stiamo studiando (wir lernen gerade). Für das Befinden nimmt Italienisch stare, nicht essere: Sto bene, nicht Sono bene." },
+      "contrast": { "de": "Deutsch hat keine Verlaufsform: «Ich esse» und «Ich esse gerade» sind dieselbe Verbform. Italienisch kann den Unterschied zeigen: Mangio (allgemein) – Sto mangiando (jetzt gerade). Beim Befinden sagt das Deutsche «mir geht es gut», Italienisch nimmt dafür stare." },
+      "examples": [
+        { "l1": "Wie geht es dir?", "l2": "Come stai?" },
+        { "l1": "Mir geht es gut, danke.", "l2": "Sto bene, grazie.", "hint": { "de": "Nicht Sono bene." } },
+        { "l1": "Ich bin zu Hause.", "l2": "Sto a casa.", "hint": { "de": "Auch Sono a casa ist korrekt; stare betont den Aufenthalt." } },
+        { "l1": "Ich esse gerade.", "l2": "Sto mangiando.", "hint": { "de": "stare plus Gerundium auf -ando." } },
+        { "l1": "Wir lernen gerade Italienisch.", "l2": "Stiamo studiando italiano." }
+      ],
+      "pitfall": {
+        "wrong": "Sono bene, grazie.",
+        "correct": "Sto bene, grazie.",
+        "why": "Für «mir geht es gut» nimmt das Italienische stare, nicht essere. Deutschsprachige übersetzen das deutsche «sein» wörtlich; sono bene sagt man nicht."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze: «Ich lese gerade.» (lesen = leggere)" },
+        "solution": "Sto leggendo.",
+        "accepted": ["Io sto leggendo."]
+      },
+      "exam_focus": { "de": "Come stai? – Sto bene ist A1-Pflichtformel in jeder mündlichen Prüfung. stare plus Gerundium wird in A1 meist nur verstanden, aktiv ab A2 sicher erwartet." },
+      "prerequisites": ["gr_a1_it_esa_001", "gr_a1_it_vrb_001"]
+    },
+    {
+      "id": "gr_a1_it_esa_004",
+      "category": "essere_avere",
+      "level": "A1",
+      "title": { "de": "avere für Zustände: ho fame, ho freddo, ho vent'anni" },
+      "summary": { "de": "Wo das Deutsche «sein» benutzt, nimmt Italienisch oft avere: ho fame, ho sete, ho sonno, ho freddo, ho caldo, ho paura, ho vent'anni." },
+      "explanation": { "de": "Die wichtigsten Wendungen: ho fame (Hunger), ho sete (Durst), ho sonno (Schläfrigkeit), ho freddo (mir ist kalt), ho caldo (mir ist warm), ho paura (Angst), ho fretta (Eile). Das Alter steht ebenfalls mit avere: Quanti anni hai? – Ho vent'anni. Vor anni fällt der letzte Vokal der Zahl oft weg: venti anni → vent'anni, trenta anni → trent'anni. Diese Wendungen stehen ohne Artikel: ho fame, nicht ho la fame." },
+      "contrast": { "de": "Beim Hunger stimmen Deutsch und Italienisch überein: «Ich habe Hunger» = Ho fame. Beim Alter und bei Wärme oder Kälte weichen sie ab: «Ich BIN 20 Jahre alt» → Ho vent'anni; «Mir ist kalt» → Ho freddo, wörtlich «ich habe Kälte». Sono freddo würde heissen, dass du ein kühler Mensch bist." },
+      "examples": [
+        { "l1": "Ich habe Hunger.", "l2": "Ho fame.", "hint": { "de": "Wie im Deutschen mit haben/avere, ohne Artikel." } },
+        { "l1": "Ich bin 20 Jahre alt.", "l2": "Ho vent'anni.", "hint": { "de": "Nicht Sono 20 anni: Das Alter steht mit avere." } },
+        { "l1": "Mir ist kalt.", "l2": "Ho freddo." },
+        { "l1": "Hast du Durst?", "l2": "Hai sete?" },
+        { "l1": "Wir haben es eilig.", "l2": "Abbiamo fretta." },
+        { "l1": "Sie (Mehrzahl) haben Angst.", "l2": "Hanno paura." }
+      ],
+      "pitfall": {
+        "wrong": "Sono venti anni.",
+        "correct": "Ho vent'anni.",
+        "why": "Das Alter wird im Italienischen mit avere ausgedrückt («ich habe 20 Jahre»), nicht mit essere. Deutschsprachige übertragen «ich bin 20». Zudem fällt vor anni der letzte Vokal von venti weg: vent'anni."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze: «Ich bin müde und habe Durst.» (müde = stanco)" },
+        "solution": "Sono stanco e ho sete.",
+        "accepted": ["Sono stanca e ho sete.", "Ho sonno e ho sete."]
+      },
+      "exam_focus": { "de": "Alter, Hunger, Durst und Befinden sind Standardthemen in A1-Prüfungen. Die Wendung Quanti anni hai? – Ho … anni wird aktiv verlangt." },
+      "prerequisites": ["gr_a1_it_esa_002"]
+    },
+    {
+      "id": "gr_a1_it_esa_005",
+      "category": "essere_avere",
+      "level": "A1",
+      "title": { "de": "c'è und ci sono: es gibt, da ist, da sind" },
+      "summary": { "de": "c'è heisst «es gibt, da ist» (Einzahl), ci sono «es gibt, da sind» (Mehrzahl). Anders als deutsches «es gibt» richtet sich die Form nach dem Nomen." },
+      "explanation": { "de": "C'è un bar qui. Ci sono due farmacie. Fragen: C'è un bagno? Ci sono posti liberi? Verneinung: Non c'è tempo. Non ci sono problemi. c'è ist die Kurzform von ci plus è. unterscheide Vorhandensein und Beschreibung: C'è un bar (es gibt eine Bar) – È un bar (das ist eine Bar). Für «wo ist etwas» sagst du Dov'è la stazione?, nicht C'è la stazione?" },
+      "contrast": { "de": "Deutsch sagt immer «es gibt», egal ob Einzahl oder Mehrzahl. Italienisch wechselt: c'è und ci sono. Französisch hat mit il y a eine unveränderliche Form wie das Deutsche – im Italienischen musst du die Zahl beachten." },
+      "examples": [
+        { "l1": "Hier gibt es eine Bar.", "l2": "C'è un bar qui." },
+        { "l1": "In der Nähe gibt es zwei Apotheken.", "l2": "Ci sono due farmacie qui vicino." },
+        { "l1": "Gibt es hier ein WC?", "l2": "C'è un bagno qui?", "hint": { "de": "Sehr nützliche A1-Frage." } },
+        { "l1": "Es gibt keine Probleme.", "l2": "Non ci sono problemi." },
+        { "l1": "Wo ist der Bahnhof?", "l2": "Dov'è la stazione?", "hint": { "de": "Dov'è = dove plus è: «wo ist», nicht «es gibt»." } }
+      ],
+      "pitfall": {
+        "wrong": "C'è due farmacie.",
+        "correct": "Ci sono due farmacie.",
+        "why": "Das Deutsche benutzt «es gibt» für Einzahl und Mehrzahl gleich. Im Italienischen steht bei Mehrzahl ci sono. Deutschsprachige behalten c'è für alles."
+      },
+      "quick_check": {
+        "task": { "de": "Setze c'è oder ci sono ein: «… molti turisti in città.»" },
+        "solution": "Ci sono molti turisti in città.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "c'è und ci sind in A1-Hörtexten zu Stadt, Weg und Zimmer allgegenwärtig. In der Bildbeschreibung wird die Form aktiv erwartet." },
+      "prerequisites": ["gr_a1_it_esa_001", "gr_a1_it_qst_003"]
+    },
+    {
+      "id": "gr_a1_it_mdl_001",
+      "category": "modal_verbs",
+      "level": "A1",
+      "title": { "de": "potere, volere, dovere plus Infinitiv" },
+      "summary": { "de": "können = potere (posso), wollen = volere (voglio), müssen = dovere (devo). Danach steht der Infinitiv ohne zu." },
+      "explanation": { "de": "potere: posso, puoi, può, possiamo, potete, possono. volere: voglio, vuoi, vuole, vogliamo, volete, vogliono. dovere: devo, devi, deve, dobbiamo, dovete, devono. Satzbau: Posso entrare? Devo partire. Voglio mangiare. Verneinung: Non posso venire. Achtung Bedeutung: Non devo heisst «ich muss nicht», nicht «ich darf nicht»; «nicht dürfen» ist non posso. Für erlernte Fähigkeiten nimmt Italienisch sapere (so, sai, sa, sappiamo, sapete, sanno): So nuotare. Höflich bestellst du mit Vorrei un caffè, per favore." },
+      "contrast": { "de": "Deutsch «ich kann» deckt Fähigkeit und Erlaubnis ab. Italienisch trennt: So nuotare (ich kann schwimmen, Fähigkeit) – Posso nuotare (ich kann jetzt schwimmen, Möglichkeit). Nach dem Modalverb steht der Infinitiv ohne zu, während das Deutsche «ich will schlafen» ebenfalls ohne zu bildet – hier sind sich beide Sprachen ähnlich." },
+      "examples": [
+        { "l1": "Kann ich hereinkommen?", "l2": "Posso entrare?", "hint": { "de": "Nach dem Modalverb steht der Infinitiv ohne zu." } },
+        { "l1": "Ich muss um sieben aufstehen.", "l2": "Devo alzarmi alle sette.", "hint": { "de": "Das Reflexivpronomen hängt hinten an den Infinitiv: alzarsi → alzarmi." } },
+        { "l1": "Willst du einen Kaffee?", "l2": "Vuoi un caffè?" },
+        { "l1": "Wir können nicht kommen.", "l2": "Non possiamo venire." },
+        { "l1": "Ich kann schwimmen.", "l2": "So nuotare.", "hint": { "de": "Erlernte Fähigkeit: sapere, nicht potere." } },
+        { "l1": "Ich hätte gern einen Kaffee, bitte.", "l2": "Vorrei un caffè, per favore.", "hint": { "de": "Höfliche Bestellformel; als fertigen Ausdruck lernen, die Form selbst gehört zu A2." } }
+      ],
+      "pitfall": {
+        "wrong": "Posso parlare tre lingue.",
+        "correct": "So parlare tre lingue.",
+        "why": "Das deutsche «können» meint hier eine erlernte Fähigkeit. Dafür nimmt Italienisch sapere. potere bedeutet «die Möglichkeit oder Erlaubnis haben»: Posso parlare adesso heisst «ich kann jetzt sprechen»."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze: «Ich muss arbeiten, aber ich will schlafen.»" },
+        "solution": "Devo lavorare, ma voglio dormire.",
+        "accepted": ["Devo lavorare, però voglio dormire."]
+      },
+      "exam_focus": { "de": "Modalverben sind A1-Standard für Bitten und Absprachen (Posso…? Devo…? Vuoi…?). Vorrei … wird als Höflichkeitsformel erwartet, nicht als grammatische Zeitform." },
+      "prerequisites": ["gr_a1_it_vrb_001", "gr_a1_it_vrb_004"]
+    },
+    {
+      "id": "gr_a1_it_nou_001",
+      "category": "nouns_articles",
+      "level": "A1",
+      "title": { "de": "Genus und Plural: -o/-i, -a/-e, -e/-i" },
+      "summary": { "de": "Italienisch hat zwei Geschlechter. Die Endung zeigt meist Genus und Plural: -o → -i (männlich), -a → -e (weiblich), -e → -i (beides möglich)." },
+      "explanation": { "de": "il libro → i libri, la casa → le case, il ristorante → i ristoranti, la notte → le notti. Nomen auf -e können männlich oder weiblich sein (il cane, la notte); lerne sie immer mit Artikel. Unveränderlich bleiben Nomen auf betontem Vokal sowie Lehnwörter: la città → le città, il caffè → i caffè, il bar → i bar, lo sport → gli sport. Rechtschreibung: -ca und -ga werden zu -che und -ghe (banca → banche). Bei -co und -go gibt es zwei Muster (amico → amici, aber parco → parchi); diese lernst du am besten Wort für Wort." },
+      "contrast": { "de": "Das Deutsche hat drei Geschlechter, Italienisch zwei – und die Zuordnung stimmt oft nicht: das Auto → la macchina, der Schlüssel → la chiave, das Problem → il problema (männlich trotz -a). Neu ist auch der Plural am Nomen: libro → libri. Deutschsprachige verlassen sich auf den Artikel und vergessen die Nomenendung." },
+      "examples": [
+        { "l1": "Das Auto ist neu.", "l2": "La macchina è nuova.", "hint": { "de": "macchina ist weiblich, obwohl Deutsch «das Auto» sagt." } },
+        { "l1": "Der Schlüssel liegt auf dem Tisch.", "l2": "La chiave è sul tavolo.", "hint": { "de": "der Schlüssel → la chiave, also weiblich." } },
+        { "l1": "Ich habe zwei Bücher.", "l2": "Ho due libri.", "hint": { "de": "libro → libri: Der Plural steht am Nomen." } },
+        { "l1": "Die Probleme sind klein.", "l2": "I problemi sono piccoli.", "hint": { "de": "problema ist männlich, obwohl es auf -a endet." } },
+        { "l1": "In der Stadt gibt es viele Bars.", "l2": "In città ci sono molti bar.", "hint": { "de": "bar bleibt im Plural gleich; nur der Artikel zeigt die Mehrzahl." } }
+      ],
+      "pitfall": {
+        "wrong": "Ho due libro.",
+        "correct": "Ho due libri.",
+        "why": "Deutschsprachige halten den Artikel für ausreichend und lassen die Nomenendung im Singular. Der Plural steckt im Italienischen zwingend in der Endung: due libri, tre case, quattro studenti."
+      },
+      "quick_check": {
+        "task": { "de": "Setze in den Plural: «La casa è grande.»" },
+        "solution": "Le case sono grandi.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Genus und Plural sind A1-Grundstoff. Lerne jedes Nomen mit Artikel; häufig geprüft werden Wörter auf -e und unveränderliche wie città, caffè und bar." },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_it_nou_002",
+      "category": "nouns_articles",
+      "level": "A1",
+      "title": { "de": "Bestimmte Artikel: il, lo, la, l', i, gli, le" },
+      "summary": { "de": "Der bestimmte Artikel richtet sich nach Geschlecht, Zahl und Anlaut des folgenden Wortes. Vor s plus Konsonant, z, gn, ps, x, y steht lo/gli, vor Vokal l'/gli." },
+      "explanation": { "de": "Männlich Einzahl: il libro, lo studente, lo zaino, lo psicologo, l'amico, l'uomo. Weiblich Einzahl: la casa, l'amica. Männlich Mehrzahl: i libri, gli studenti, gli amici. Weiblich Mehrzahl: le case, le amiche – im weiblichen Plural gibt es keinen Apostroph. Fälle existieren nicht: il libro bleibt in jeder Funktion gleich; «dem Buch» oder «vom Buch» wird mit Präposition plus Artikel ausgedrückt (al libro, del libro)." },
+      "contrast": { "de": "Im Deutschen zeigt der Artikel den Fall: der Mann, den Mann, dem Mann. Im Italienischen gibt es keine Fälle, der Artikel bleibt gleich. Neu ist dafür die Lautregel: lo und gli vor «schwierigen» Anlauten. Deutschsprachige schreiben il studente, weil sie nur auf das Geschlecht achten." },
+      "examples": [
+        { "l1": "Der Student kommt aus Bern.", "l2": "Lo studente viene da Berna.", "hint": { "de": "s plus Konsonant → lo, nicht il." } },
+        { "l1": "Die Studenten lernen Italienisch.", "l2": "Gli studenti imparano l'italiano.", "hint": { "de": "Der Plural von lo ist gli." } },
+        { "l1": "Der Freund heisst Luca.", "l2": "L'amico si chiama Luca.", "hint": { "de": "Vor Vokal: l' mit Apostroph." } },
+        { "l1": "Die Freundinnen wohnen in Rom.", "l2": "Le amiche abitano a Roma.", "hint": { "de": "Weiblicher Plural ohne Apostroph: le amiche." } },
+        { "l1": "Der Rucksack ist schwer.", "l2": "Lo zaino è pesante.", "hint": { "de": "z → lo." } }
+      ],
+      "pitfall": {
+        "wrong": "Il studente è italiano.",
+        "correct": "Lo studente è italiano.",
+        "why": "Vor s plus Konsonant steht lo, im Plural gli. Deutschsprachige wählen nur nach dem Geschlecht und nehmen il, weil das der «normale» männliche Artikel ist."
+      },
+      "quick_check": {
+        "task": { "de": "Setze den richtigen bestimmten Artikel ein: «… zaino è nuovo.» (Rucksack, männlich, Anlaut z)" },
+        "solution": "Lo zaino è nuovo.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Die Artikelformen werden in A1-Schreibtexten stillschweigend mitgeprüft. Sichere dir il/la/l' und i/le; lo/gli wird bei studente, zaino und zucchero aktiv erwartet." },
+      "prerequisites": ["gr_a1_it_nou_001"]
+    },
+    {
+      "id": "gr_a1_it_nou_003",
+      "category": "nouns_articles",
+      "level": "A1",
+      "title": { "de": "Unbestimmte Artikel: un, uno, una, un'" },
+      "summary": { "de": "un (männlich, Standard), uno (vor s plus Konsonant, z, gn, ps), una (weiblich), un' (weiblich vor Vokal). Einen Plural gibt es nicht – dafür alcuni oder dei." },
+      "explanation": { "de": "un libro, un uomo, uno studente, uno zaino, una casa, un'amica. Wichtigste Regel: Der Apostroph steht nur bei weiblichen Nomen vor Vokal (un'amica), nie bei männlichen (un amico, un uomo). Der unbestimmte Artikel hat keinen Plural; für «einige» nimmst du alcuni libri, alcune case oder dei libri, delle case. Nach essere plus Beruf steht meist gar kein Artikel: Sono medico. Nach der Verneinung bleibt der Artikel stehen: Non ho una macchina." },
+      "contrast": { "de": "Wie im Deutschen gibt es ein/eine und keinen unbestimmten Plural. Neu sind die Lautregeln (uno vor s plus Konsonant und z) und der Apostroph nur bei weiblichen Wörtern. Französisch macht nach der Verneinung aus dem Artikel ein de (pas de voiture) – im Italienischen bleibt una einfach stehen." },
+      "examples": [
+        { "l1": "Ich habe einen Bruder und eine Schwester.", "l2": "Ho un fratello e una sorella." },
+        { "l1": "Das ist ein Student.", "l2": "È uno studente.", "hint": { "de": "s plus Konsonant → uno." } },
+        { "l1": "Ein Freund wohnt in Mailand.", "l2": "Un amico abita a Milano.", "hint": { "de": "Männlich vor Vokal: un ohne Apostroph." } },
+        { "l1": "Eine Freundin kommt aus Zürich.", "l2": "Un'amica viene da Zurigo.", "hint": { "de": "Weiblich vor Vokal: un' mit Apostroph." } },
+        { "l1": "Ich kaufe einige Bücher.", "l2": "Compro alcuni libri.", "hint": { "de": "Statt un im Plural: alcuni oder dei." } }
+      ],
+      "pitfall": {
+        "wrong": "Un'amico abita a Roma.",
+        "correct": "Un amico abita a Roma.",
+        "why": "Der Apostroph steht nur bei weiblichen Nomen vor Vokal (un'amica). Bei männlichen bleibt un ohne Apostroph: un amico, un uomo. Deutschsprachige setzen ihn nach Gehör und darum zu oft."
+      },
+      "quick_check": {
+        "task": { "de": "Setze den passenden unbestimmten Artikel ein: «Ho … zaino nuovo.»" },
+        "solution": "Ho uno zaino nuovo.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "un/una/un'/uno gehören beim Sich-vorstellen und Beschreiben zum A1-Pflichtstoff. un amico gegenüber un'amica ist ein klassischer Rechtschreibpunkt." },
+      "prerequisites": ["gr_a1_it_nou_002"]
+    },
+    {
+      "id": "gr_a1_it_det_001",
+      "category": "determiners_quantifiers",
+      "level": "A1",
+      "title": { "de": "Teilungsartikel: del, dello, della, dei, degli, delle" },
+      "summary": { "de": "Für «etwas, einige» von einer nicht zählbaren Menge nimmt Italienisch di plus Artikel: Bevo del latte. Anders als im Französischen ist das meist freiwillig." },
+      "explanation": { "de": "Die Verschmelzungen: di + il = del, di + lo = dello, di + la = della, di + l' = dell', di + i = dei, di + gli = degli, di + le = delle. Bevo del latte heisst «ich trinke etwas Milch». Genauso üblich ist die Form ohne Artikel: Bevo latte, Compro pane – das entspricht dem Deutschen. Alternativen für Mengen sind un po' di (ein wenig) und alcuni/alcune (einige). In verneinten Sätzen lässt man den Teilungsartikel meist weg: Non mangio carne." },
+      "contrast": { "de": "Deutsch lässt den Artikel bei Stoffnamen weg: «Ich trinke Milch.» Italienisch kann genau das: Bevo latte. Der Teilungsartikel betont «etwas davon». Im Französischen ist er Pflicht (je bois du lait), im Italienischen nicht – Deutschsprachige mit Französischkenntnissen setzen ihn darum zu häufig." },
+      "examples": [
+        { "l1": "Ich trinke Milch.", "l2": "Bevo latte.", "hint": { "de": "Ohne Artikel ist völlig korrekt, wie im Deutschen." } },
+        { "l1": "Ich trinke etwas Milch.", "l2": "Bevo del latte.", "hint": { "de": "del = di plus il; betont eine unbestimmte Menge." } },
+        { "l1": "Wir kaufen Brot und Obst.", "l2": "Compriamo del pane e della frutta." },
+        { "l1": "Ich hätte gern ein wenig Wasser, bitte.", "l2": "Vorrei un po' d'acqua, per favore.", "hint": { "de": "un po' di plus Nomen; vor Vokal un po' d'acqua." } },
+        { "l1": "Ich esse kein Fleisch.", "l2": "Non mangio carne.", "hint": { "de": "In der Verneinung meist ohne Teilungsartikel." } }
+      ],
+      "pitfall": {
+        "wrong": "Bevo di latte.",
+        "correct": "Bevo del latte.",
+        "why": "Der Teilungsartikel ist di plus Artikel, nicht di allein. Deutschsprachige lassen den Artikel weg, weil «etwas Milch» im Deutschen ohne Artikel steht. Ohne Artikel heisst es einfach Bevo latte."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze den Teilungsartikel: «Compro … pane.» (pane ist männlich: il pane)" },
+        "solution": "Compro del pane.",
+        "accepted": ["Compro pane."]
+      },
+      "exam_focus": { "de": "Der Teilungsartikel wird in A1 meist nur verstanden. Aktiv reichen un po' di, alcuni und die artikellose Form; wichtig sind sie in Bestellsituationen an Bar und Markt." },
+      "prerequisites": ["gr_a1_it_nou_002", "gr_a1_it_prp_002"]
+    },
+    {
+      "id": "gr_a1_it_det_002",
+      "category": "determiners_quantifiers",
+      "level": "A1",
+      "title": { "de": "Mengen: molto, poco, troppo und un chilo di" },
+      "summary": { "de": "molto, poco und troppo stehen direkt vor dem Nomen und gleichen sich an (molta pasta, molti libri). Nach Mass- und Mengenwörtern steht di ohne Artikel: un chilo di mele." },
+      "explanation": { "de": "Vor dem Nomen: molto pane, molta pasta, molti libri, molte mele; poco tempo, poca acqua, pochi amici; troppo, troppa, troppi, troppe. Vor einem Adjektiv oder Verb bleibt molto unveränderlich: molto bello, molto belle, Lavoro molto. Mengen mit di: un chilo di mele, un litro di latte, una bottiglia d'acqua, un etto di prosciutto, una tazza di tè, un po' di zucchero. Fragen nach Mengen: quanto, quanta, quanti, quante plus Nomen – Quante lingue parli?" },
+      "contrast": { "de": "Deutsch «viel Pasta» und «viele Bücher» unterscheidet nicht nach Geschlecht. Italienisch richtet molto nach Genus und Zahl des Nomens: molta pasta, molti libri. Vor einem Adjektiv bleibt es dagegen starr: molto belle. Bei Mengen braucht Italienisch ein di: «ein Kilo Äpfel» → un chilo di mele." },
+      "examples": [
+        { "l1": "Ich esse viel Pasta.", "l2": "Mangio molta pasta.", "hint": { "de": "pasta ist weiblich Einzahl → molta." } },
+        { "l1": "Wir haben viele Bücher.", "l2": "Abbiamo molti libri." },
+        { "l1": "Die Häuser sind sehr schön.", "l2": "Le case sono molto belle.", "hint": { "de": "Vor dem Adjektiv bleibt molto unveränderlich." } },
+        { "l1": "Ein Kilo Äpfel, bitte.", "l2": "Un chilo di mele, per favore.", "hint": { "de": "Nach der Mengenangabe steht di ohne Artikel." } },
+        { "l1": "Wie viele Sprachen sprichst du?", "l2": "Quante lingue parli?" }
+      ],
+      "pitfall": {
+        "wrong": "Mangio molto pasta.",
+        "correct": "Mangio molta pasta.",
+        "why": "Vor einem Nomen ist molto ein Begleiter und wird angeglichen. Nur vor Adjektiven und Verben bleibt es starr (molto bella, lavoro molto). Deutschsprachige kennen «viel» als unveränderliches Wort."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die richtige Form von molto: «Bevo … acqua.» (acqua ist weiblich Einzahl)" },
+        "solution": "Bevo molta acqua.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Einkaufen und Bestellen sind A1-Standardsituationen: un chilo di…, un litro di…, un po' di…, quanto/quanti. Die Angleichung von molto und poco wird im Schreibtext mitgeprüft." },
+      "prerequisites": ["gr_a1_it_det_001", "gr_a1_it_adj_001"]
+    },
+    {
+      "id": "gr_a1_it_pro_001",
+      "category": "pronouns",
+      "level": "A1",
+      "title": { "de": "Subjektpronomen und die Höflichkeitsform Lei" },
+      "summary": { "de": "io, tu, lui, lei, noi, voi, loro. Für «Sie» benutzt Italienisch Lei mit der 3. Person Singular – nicht wie im Deutschen mit der 3. Person Plural." },
+      "explanation": { "de": "io (ich), tu (du), lui (er), lei (sie, Einzahl), noi (wir), voi (ihr), loro (sie, Mehrzahl). Die Pronomen stehen meist nur zur Betonung, sonst fallen sie weg. Höflich ist Lei mit grossem L und dem Verb in der 3. Person Singular: Lei è tedesco? Lei parla italiano? Come si chiama? Mehrere Personen duzt man mit voi. Ein unpersönliches «man» drückt Italienisch mit si aus (Si mangia bene qui) – das ist A2-Stoff; in A1 genügt die Umschreibung mit noi oder mit den Leuten." },
+      "contrast": { "de": "Deutsch du/Sie entspricht tu/Lei. Wichtig: Das deutsche Sie steht mit der 3. Person Plural («Sie sind»), das italienische Lei mit der 3. Person Singular («Lei è», wörtlich «sie ist»). Das ist der häufigste Höflichkeitsfehler deutschsprachiger Lernender." },
+      "examples": [
+        { "l1": "Ich bin Anna, und du?", "l2": "Io sono Anna, e tu?", "hint": { "de": "Hier steht io zur Betonung; sonst lässt man es weg." } },
+        { "l1": "Sprichst du Italienisch?", "l2": "Tu parli italiano?", "hint": { "de": "Mit tu wird die Person betont; ohne Pronomen ist es equally richtig – im Italienischen üblicher." } },
+        { "l1": "Sind Sie Frau Rossi?", "l2": "Lei è la signora Rossi?", "hint": { "de": "Höfliches Sie = Lei plus è (3. Person Singular)." } },
+        { "l1": "Wie heissen Sie?", "l2": "Come si chiama?", "hint": { "de": "Höfliche Form: si chiama, nicht ti chiami." } },
+        { "l1": "Wir sind Schweizer, ihr seid Deutsche.", "l2": "Noi siamo svizzeri, voi siete tedeschi." }
+      ],
+      "pitfall": {
+        "wrong": "Lei siete tedesco?",
+        "correct": "Lei è tedesco?",
+        "why": "Deutschsprachige übertragen «Sie sind» und wählen eine Pluralform. Lei ist grammatisch 3. Person Singular: Lei è, Lei ha, Lei parla. Das Verb steht also im Singular."
+      },
+      "quick_check": {
+        "task": { "de": "Frage höflich nach der Herkunft: «Woher kommen Sie?» (venire, 3. Person Singular: viene)" },
+        "solution": "Di dove viene?",
+        "accepted": ["Da dove viene?", "Di dove viene Lei?", "Lei di dove viene?"]
+      },
+      "exam_focus": { "de": "In A1-Rollenspielen (Hotel, Kurs, Amt) wird die Höflichkeitsform erwartet. Achte auf Lei plus 3. Person Singular und auf Come si chiama?" },
+      "prerequisites": ["gr_a1_it_syn_001", "gr_a1_it_esa_001"]
+    },
+    {
+      "id": "gr_a1_it_pro_002",
+      "category": "pronouns",
+      "level": "A1",
+      "title": { "de": "Objektpronomen: mi, ti, lo, la, ci, vi, li, le – vor dem Verb" },
+      "summary": { "de": "Objektpronomen stehen im Italienischen vor dem Verb: Ti vedo. Lo conosco. Nur beim Infinitiv und beim Imperativ hängen sie hinten an." },
+      "explanation": { "de": "Direkte Pronomen: mi (mich), ti (dich), lo (ihn, es männlich), la (sie, es weiblich), ci (uns), vi (euch), li (sie männlich Mehrzahl), le (sie weiblich Mehrzahl). Höflich: La (Sie). Indirekt für A1 wichtig: mi (mir), ti (dir), gli (ihm), le (ihr). Stellung: vor dem konjugierten Verb (Ti chiamo domani), angehängt an den Infinitiv (Voglio chiamarti) und an den Imperativ (Chiamami!). In der Verneinung bleibt es zwischen non und Verb: Non lo so." },
+      "contrast": { "de": "Im Deutschen steht das Objektpronomen nach dem Verb: «Ich sehe dich.» Im Italienischen steht es davor: Ti vedo. Deutschsprachige sagen Vedo ti – das ist nicht möglich. Nur beim Infinitiv und Imperativ hängt es hinten an, ähnlich wie im deutschen «ruf mich an»." },
+      "examples": [
+        { "l1": "Ich sehe dich.", "l2": "Ti vedo.", "hint": { "de": "Pronomen vor dem Verb." } },
+        { "l1": "Kennst du Marco? – Ja, ich kenne ihn.", "l2": "Conosci Marco? – Sì, lo conosco." },
+        { "l1": "Ich rufe dich morgen an.", "l2": "Ti chiamo domani." },
+        { "l1": "Wir wollen dich besuchen.", "l2": "Vogliamo visitarti.", "hint": { "de": "Beim Infinitiv hängt das Pronomen hinten an: visitare plus ti." } },
+        { "l1": "Ich weiss es nicht.", "l2": "Non lo so." }
+      ],
+      "pitfall": {
+        "wrong": "Vedo ti domani.",
+        "correct": "Ti vedo domani.",
+        "why": "Deutschsprachige stellen das Objektpronomen hinter das Verb wie im Deutschen («Ich sehe dich»). Bei konjugierten Verben steht es im Italienischen immer davor."
+      },
+      "quick_check": {
+        "task": { "de": "Ersetze das Nomen durch ein Pronomen: «Mangio la pizza.»" },
+        "solution": "La mangio.",
+        "accepted": ["Io la mangio."]
+      },
+      "exam_focus": { "de": "lo/la/li/le sowie mi/ti sind A1-tauglich (Ti chiamo, Non lo so). Das ganze System der indirekten Pronomen wird in A1 meist nur rezeptiv geprüft, aktiv ab A2." },
+      "prerequisites": ["gr_a1_it_pro_001", "gr_a1_it_qst_003"]
+    },
+    {
+      "id": "gr_a1_it_pro_003",
+      "category": "pronouns",
+      "level": "A1",
+      "title": { "de": "Reflexivverben: chiamarsi, alzarsi, svegliarsi" },
+      "summary": { "de": "Wie im Deutschen gibt es Verben mit «sich». Das Pronomen wechselt mit der Person und steht vor dem Verb: mi chiamo, ti chiami, si chiama." },
+      "explanation": { "de": "chiamarsi: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. alzarsi: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano. Weitere A1-Verben: svegliarsi, lavarsi, vestirsi, sedersi, sentirsi. Der Infinitiv verliert das -e und hängt si an: chiamare plus si = chiamarsi. Vor dem konjugierten Verb steht das Pronomen davor, am Infinitiv hängt es hinten: Devo alzarmi presto. Höflich: Come si chiama?" },
+      "contrast": { "de": "Deutsch hat für die 3. Person immer dasselbe «sich». Italienisch hat sechs Formen: mi, ti, si, ci, vi, si. Der grössere Unterschied ist die Stellung: Deutsch «ich setze mich», Italienisch Mi siedo – das Pronomen steht vor dem Verb, nicht danach." },
+      "examples": [
+        { "l1": "Wie heisst du?", "l2": "Come ti chiami?" },
+        { "l1": "Ich heisse Anna.", "l2": "Mi chiamo Anna." },
+        { "l1": "Wir stehen um sieben auf.", "l2": "Ci alziamo alle sette." },
+        { "l1": "Wann steht ihr auf?", "l2": "A che ora vi alzate?" },
+        { "l1": "Ich muss früh aufstehen.", "l2": "Devo alzarmi presto.", "hint": { "de": "Am Infinitiv hängt das Pronomen hinten: alzare plus mi → alzarmi." } }
+      ],
+      "pitfall": {
+        "wrong": "Chiamo mi Anna.",
+        "correct": "Mi chiamo Anna.",
+        "why": "Das Reflexivpronomen steht vor dem konjugierten Verb. Deutschsprachige stellen es wie im Deutschen hinter das Verb («ich nenne mich»). Zudem muss die Person passen: mi, ti, si, ci, vi, si."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze: «Noi … alle sei.» (aufstehen = alzarsi)" },
+        "solution": "Noi ci alziamo alle sei.",
+        "accepted": ["Ci alziamo alle sei."]
+      },
+      "exam_focus": { "de": "Come ti chiami? – Mi chiamo … ist die häufigste A1-Formel überhaupt. Auch Tagesablauf-Beschreibungen (mi sveglio, mi alzo, mi lavo) werden in A1 verlangt." },
+      "prerequisites": ["gr_a1_it_pro_001", "gr_a1_it_vrb_001"]
+    },
+    {
+      "id": "gr_a1_it_pro_004",
+      "category": "pronouns",
+      "level": "A1",
+      "title": { "de": "Possessiva: il mio libro, la mia casa" },
+      "summary": { "de": "Possessivbegleiter gleichen sich an das Nomen an und stehen fast immer mit Artikel: il mio libro, la mia casa. suo/sua heisst «sein» und «ihr»." },
+      "explanation": { "de": "Formen: mio/mia/miei/mie, tuo/tua/tuoi/tue, suo/sua/suoi/sue, nostro/nostra/nostri/nostre, vostro/vostra/vostri/vostre, loro (unveränderlich). Regel: Artikel plus Possessiv plus Nomen – il mio libro, la tua borsa, i nostri figli. Ausnahme: Familienmitglieder im Singular stehen ohne Artikel: mia madre, mio fratello, tua sorella, sua moglie. Im Plural steht der Artikel wieder: i miei fratelli. Bei loro immer mit Artikel: la loro madre. suo/sua richtet sich nur nach dem Nomen, nicht nach dem Besitzer; für Klarheit sagst du la macchina di Anna." },
+      "contrast": { "de": "Deutsch «mein Buch» steht ohne Artikel, Italienisch verlangt il mio libro. Wie im Deutschen richtet sich die Form nach dem Nomen (mein Buch / meine Tasche). Neu ist: «sein» und «ihr» sind nicht unterscheidbar – suo fratello heisst «sein Bruder» und «ihr Bruder»." },
+      "examples": [
+        { "l1": "Das ist mein Buch.", "l2": "Questo è il mio libro.", "hint": { "de": "Anders als im Deutschen mit Artikel: il mio." } },
+        { "l1": "Wo ist deine Tasche?", "l2": "Dov'è la tua borsa?" },
+        { "l1": "Unsere Kinder lernen Italienisch.", "l2": "I nostri figli imparano l'italiano." },
+        { "l1": "Meine Mutter wohnt in Bern.", "l2": "Mia madre abita a Berna.", "hint": { "de": "Familienmitglied im Singular: kein Artikel." } },
+        { "l1": "Meine Brüder wohnen in Rom.", "l2": "I miei fratelli abitano a Roma.", "hint": { "de": "Im Plural steht der Artikel wieder: i miei fratelli." } },
+        { "l1": "Das ist ihr Auto (das Auto von Anna).", "l2": "È la sua macchina.", "hint": { "de": "sua kann «sein» oder «ihr» heissen; der Zusammenhang entscheidet." } }
+      ],
+      "pitfall": {
+        "wrong": "Questo è mio libro.",
+        "correct": "Questo è il mio libro.",
+        "why": "Deutschsprachige lassen den Artikel weg, weil «mein Buch» im Deutschen ohne Artikel steht. Im Italienischen steht vor dem Possessiv der bestimmte Artikel; Ausnahme sind Familienmitglieder im Singular (mia madre)."
+      },
+      "quick_check": {
+        "task": { "de": "Setze Artikel und Possessiv richtig ein: «… (mein) macchina è nuova.»" },
+        "solution": "La mia macchina è nuova.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Familie und Besitz sind A1-Kernthemen. Geprüft werden Artikel plus Possessiv (il mio …) und die artikellosen Familienbezeichnungen im Singular (mia madre, mio fratello)." },
+      "prerequisites": ["gr_a1_it_nou_002", "gr_a1_it_adj_001"]
+    },
+    {
+      "id": "gr_a1_it_pro_005",
+      "category": "pronouns",
+      "level": "A1",
+      "title": { "de": "Dieses und jenes: questo und quello" },
+      "summary": { "de": "questo/questa/questi/queste heisst «dieser, diese» (nah). quello folgt dem Muster des bestimmten Artikels: quel, quello, quell', quella, quei, quegli, quelle." },
+      "explanation": { "de": "questo libro, questa casa, questi libri, queste case; vor Vokal oft quest' (quest'anno, quest'amica). quello richtet sich nach demselben Anlaut wie der Artikel: il → quel libro, lo → quello studente, l' → quell'amico, la → quella casa, i → quei libri, gli → quegli studenti, le → quelle case. Alleinstehend: Questo è il mio libro. Che cos'è questo? Für A1 reicht dieses Muster; die Feinheiten kommen später." },
+      "contrast": { "de": "Deutsch «dieser, diese, dieses» richtet sich nach Genus, Zahl und Fall. Italienisch kennt keine Fälle, dafür die Lautregel des Artikels: quel libro, aber quello studente. Deutschsprachige benutzen überall quello, weil sie es als Grundform gelernt haben." },
+      "examples": [
+        { "l1": "Dieses Buch ist interessant.", "l2": "Questo libro è interessante." },
+        { "l1": "Diese Häuser sind alt.", "l2": "Queste case sono vecchie." },
+        { "l1": "Dieser Student kommt aus Bern.", "l2": "Questo studente viene da Berna.", "hint": { "de": "questo bleibt vor s plus Konsonant questo – anders als quello." } },
+        { "l1": "Jenes Buch dort ist teuer.", "l2": "Quel libro lì è caro.", "hint": { "de": "Vor normalem Konsonant: quel, wie il." } },
+        { "l1": "Was ist das?", "l2": "Che cos'è questo?" }
+      ],
+      "pitfall": {
+        "wrong": "Quello libro è mio.",
+        "correct": "Quel libro è mio.",
+        "why": "quello folgt dem Muster des bestimmten Artikels: il libro → quel libro, lo studente → quello studente. Deutschsprachige setzen überall quello, weil sie nur eine Form gelernt haben."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die richtige Form von questo: «… amiche abitano a Roma.»" },
+        "solution": "Queste amiche abitano a Roma.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "questo und questa werden in A1 aktiv erwartet, besonders beim Zeigen und Einkaufen (Quanto costa questo?). Die Formen von quello werden meist nur verstanden; aktiv sicher ab A2." },
+      "prerequisites": ["gr_a1_it_nou_002", "gr_a1_it_pro_004"]
+    },
+    {
+      "id": "gr_a1_it_adj_001",
+      "category": "adjectives_adverbs",
+      "level": "A1",
+      "title": { "de": "Angleichung: alto/alta/alti/alte, grande/grandi" },
+      "summary": { "de": "Adjektive richten sich nach Genus und Zahl des Nomens – auch nach dem Verb. Adverbien wie bene und molto bleiben unveränderlich." },
+      "explanation": { "de": "Zwei Muster: Adjektive auf -o haben vier Formen (alto, alta, alti, alte); Adjektive auf -e haben zwei (grande, grandi; verde, verdi; interessante, interessanti). Die Angleichung gilt auch nach essere: La casa è grande, Le case sono grandi. Nationalitäten folgen demselben Muster und werden klein geschrieben: tedesco, tedesca, tedeschi, tedesche. Adverbien bleiben starr: Marco parla bene, Anna parla bene, Loro parlano bene. Merke: buono ist ein Adjektiv, bene ist ein Adverb." },
+      "contrast": { "de": "Im Deutschen bleibt das Adjektiv nach «sein» endungslos: «Das Haus ist gross», «Die Häuser sind gross». Im Italienischen wird es immer angeglichen: grande, grandi. Genau dort vergessen Deutschsprachige die Endung. Zudem ist deutsch «gut» Adjektiv und Adverb zugleich – Italienisch trennt buono und bene." },
+      "examples": [
+        { "l1": "Das Haus ist gross.", "l2": "La casa è grande." },
+        { "l1": "Die Häuser sind gross.", "l2": "Le case sono grandi.", "hint": { "de": "grande → grandi im Plural, auch nach essere." } },
+        { "l1": "Anna ist Deutsche, Marco ist Deutscher.", "l2": "Anna è tedesca, Marco è tedesco.", "hint": { "de": "Nationalitäten werden angeglichen und klein geschrieben." } },
+        { "l1": "Wir haben zwei kleine Kinder.", "l2": "Abbiamo due bambini piccoli." },
+        { "l1": "Marco spricht gut Italienisch.", "l2": "Marco parla bene l'italiano.", "hint": { "de": "bene ist ein Adverb und bleibt unveränderlich, nicht buono." } }
+      ],
+      "pitfall": {
+        "wrong": "Le case sono grande.",
+        "correct": "Le case sono grandi.",
+        "why": "Nach «sein» bleibt das Adjektiv im Deutschen endungslos («die Häuser sind gross»). Im Italienischen wird es trotzdem angeglichen: grande → grandi."
+      },
+      "quick_check": {
+        "task": { "de": "Setze die richtige Form ein: «Le mie sorelle sono … (alto).»" },
+        "solution": "Le mie sorelle sono alte.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Die Angleichung ist der häufigste Grammatikfehler in A1-Schreibtexten. Geprüft wird sie überall: Personenbeschreibung, Familie, Nationalität, Farben." },
+      "prerequisites": ["gr_a1_it_nou_001"]
+    },
+    {
+      "id": "gr_a1_it_adj_002",
+      "category": "adjectives_adverbs",
+      "level": "A1",
+      "title": { "de": "Stellung: meist nach dem Nomen" },
+      "summary": { "de": "Das Adjektiv steht normalerweise hinter dem Nomen: una macchina rossa. Wenige häufige Adjektive stehen davor: bello, brutto, buono, grande, piccolo, giovane, vecchio, nuovo." },
+      "explanation": { "de": "Nachgestellt werden Farben, Nationalitäten, Formen und die meisten beschreibenden Adjektive: una macchina rossa, un ragazzo italiano, una tavola rotonda, un libro interessante. Vorgestellt werden kurze, häufige, oft wertende Adjektive: una bella città, un piccolo problema, una vecchia casa, un buon caffè. Vor männlichem Singular verkürzt sich buono meist zu buon (un buon caffè) und bello zu bel (un bel libro). Bei einigen Adjektiven ändert die Stellung die Bedeutung: un uomo grande (ein grosser Mann) gegenüber un grande uomo (ein bedeutender Mann) – Details kommen später." },
+      "contrast": { "de": "Deutsch stellt das Adjektiv vor das Nomen: «ein rotes Auto». Italienisch stellt es meist nach: una macchina rossa. Deutschsprachige schreiben una rossa macchina – das ist falsch. Nur die kleine Liste häufiger Adjektive steht wie im Deutschen davor." },
+      "examples": [
+        { "l1": "Ich habe ein rotes Auto.", "l2": "Ho una macchina rossa.", "hint": { "de": "Farben stehen immer nach dem Nomen." } },
+        { "l1": "Das ist ein interessantes Buch.", "l2": "È un libro interessante." },
+        { "l1": "Wir wohnen in einer schönen Stadt.", "l2": "Abitiamo in una bella città.", "hint": { "de": "bello steht vor dem Nomen." } },
+        { "l1": "Ich trinke einen guten Kaffee.", "l2": "Bevo un buon caffè.", "hint": { "de": "buono verkürzt sich vor männlichem Singular meist zu buon." } },
+        { "l1": "Sie haben ein kleines Haus.", "l2": "Hanno una casa piccola." }
+      ],
+      "pitfall": {
+        "wrong": "Ho una rossa macchina.",
+        "correct": "Ho una macchina rossa.",
+        "why": "Die deutsche Stellung vor dem Nomen ist im Italienischen nur bei wenigen Adjektiven möglich. Farben, Nationalitäten und die meisten anderen Adjektive stehen nach dem Nomen."
+      },
+      "quick_check": {
+        "task": { "de": "Stelle das Adjektiv richtig: «una camicia (bianca)»" },
+        "solution": "una camicia bianca",
+        "accepted": []
+      },
+      "exam_focus": { "de": "In A1-Beschreibungen von Kleidung, Wohnung und Personen wird die Stellung mitgeprüft. Lerne die kurze Liste der vorangestellten Adjektive; alles andere steht hinten." },
+      "prerequisites": ["gr_a1_it_adj_001"]
+    },
+    {
+      "id": "gr_a1_it_adj_003",
+      "category": "adjectives_adverbs",
+      "level": "A1",
+      "title": { "de": "Steigerung: più … di/che, il più, -issimo" },
+      "summary": { "de": "Komparativ: più oder meno plus Adjektiv, danach di bei Personen und Dingen, che beim Vergleich zweier Eigenschaften. Superlativ: il/la più … oder die Endung -issimo." },
+      "explanation": { "de": "Marco è più alto di Anna. Roma è più grande di Berna. Beim Vergleich zweier Adjektive, Verben oder Präpositionalausdrücke steht che: più interessante che utile. Vor Zahlen steht di: più di tre ore. Gleichheit: così … come oder tanto … quanto – Anna è alta come Marco. Relativer Superlativ: la città più bella d'Italia, il più alto della classe. Absoluter Superlativ: bellissimo, buonissimo (gleichwertig mit molto bello). Unregelmässig: buono → migliore, cattivo → peggiore; diese Formen brauchst du in A1 vor allem passiv." },
+      "contrast": { "de": "Deutsch bildet den Komparativ mit -er («grösser»); Italienisch immer mit più plus Adjektiv, die Adjektivform bleibt gleich. Für «als» steht di, wenn du zwei Personen oder Dinge vergleichst – nicht che. Aus «am schönsten» wird il più bello oder bellissimo." },
+      "examples": [
+        { "l1": "Marco ist grösser als Anna.", "l2": "Marco è più alto di Anna.", "hint": { "de": "Vor einem Namen steht di, nicht che." } },
+        { "l1": "Rom ist grösser als Bern.", "l2": "Roma è più grande di Berna." },
+        { "l1": "Dieses Buch ist interessanter als nützlich.", "l2": "Questo libro è più interessante che utile.", "hint": { "de": "Zwei Adjektive im Vergleich → che." } },
+        { "l1": "Anna ist so gross wie Marco.", "l2": "Anna è alta come Marco.", "hint": { "de": "Gleichheit: così … come oder tanto … quanto." } },
+        { "l1": "Das ist die schönste Stadt Italiens.", "l2": "È la città più bella d'Italia.", "hint": { "de": "Artikel plus più plus Adjektiv; di plus Artikel wird zu d'Italia." } },
+        { "l1": "Der Kaffee ist sehr gut.", "l2": "Il caffè è buonissimo.", "hint": { "de": "-issimo heisst «sehr …»; gleichwertig ist molto buono." } }
+      ],
+      "pitfall": {
+        "wrong": "Marco è più alto che Anna.",
+        "correct": "Marco è più alto di Anna.",
+        "why": "Beim Vergleich zweier Personen oder Dinge steht di. che benutzt man nur beim Vergleich zweier Eigenschaften, Verben oder Präpositionalausdrücke. Deutschsprachige setzen che für jedes «als»."
+      },
+      "quick_check": {
+        "task": { "de": "Übersetze: «Der Zug ist schneller als das Auto.» (schnell = veloce, der Zug = il treno)" },
+        "solution": "Il treno è più veloce della macchina.",
+        "accepted": ["Il treno è più veloce dell'auto.", "Il treno è più veloce dell'automobile."]
+      },
+      "exam_focus": { "de": "Vergleiche sind A1-tauglich (più … di, meno … di, come). Der Superlativ auf -issimo ist häufig (bellissimo, buonissimo); unregelmässige Formen wie migliore werden meist nur verstanden." },
+      "prerequisites": ["gr_a1_it_adj_001", "gr_a1_it_prp_002"]
+    },
+    {
+      "id": "gr_a1_it_prp_001",
+      "category": "prepositions",
+      "level": "A1",
+      "title": { "de": "a, in, di, da, con: Orte, Herkunft, Zeit" },
+      "summary": { "de": "Die wichtigsten Präpositionen: a (bei Städten und festen Orten), in (bei Ländern, Regionen, Verkehrsmitteln), di (Herkunft, Besitz), da (von … her, seit), con (mit)." },
+      "explanation": { "de": "Städte mit a: a Roma, a Berna, a Zurigo. Länder und Regionen mit in: in Italia, in Svizzera, in Toscana. Feste Wendungen: a casa, a scuola, a letto, a piedi; al cinema, al mare, al ristorante. Verkehrsmittel mit in: in treno, in aereo, in macchina, in bicicletta. Herkunft: Sono di Berna, aber Vengo da Berna. Uhrzeiten mit a plus Artikel: alle otto, a mezzogiorno. Wichtig: da plus Zeitdauer im Präsens heisst «seit»: Studio italiano da due mesi." },
+      "contrast": { "de": "Deutsch «in Rom» wird zu a Roma, «in der Schweiz» zu in Svizzera – die Wahl hängt von der Art des Ortes ab, nicht von der deutschen Präposition. Besonders wichtig: «seit zwei Jahren» heisst da due anni mit Präsens, nicht mit Vergangenheit. «zu Hause» ist a casa, «ins Kino» al cinema." },
+      "examples": [
+        { "l1": "Ich wohne in Bern.", "l2": "Abito a Berna.", "hint": { "de": "Städte mit a, nicht mit in." } },
+        { "l1": "Wir fahren in die Schweiz.", "l2": "Andiamo in Svizzera.", "hint": { "de": "Länder mit in, ohne Artikel." } },
+        { "l1": "Ich fahre mit dem Velo zur Arbeit.", "l2": "Vado al lavoro in bicicletta.", "hint": { "de": "Verkehrsmittel mit in; «zu Fuss» heisst a piedi." } },
+        { "l1": "Ich komme aus Zürich.", "l2": "Vengo da Zurigo.", "hint": { "de": "Herkunft mit venire plus da; mit essere heisst es Sono di Zurigo." } },
+        { "l1": "Ich lerne seit zwei Monaten Italienisch.", "l2": "Studio italiano da due mesi.", "hint": { "de": "da plus Zeitdauer plus Präsens = «seit …»." } },
+        { "l1": "Der Film beginnt um acht.", "l2": "Il film comincia alle otto.", "hint": { "de": "Uhrzeiten mit a plus Artikel: alle otto." } }
+      ],
+      "pitfall": {
+        "wrong": "Abito in Roma.",
+        "correct": "Abito a Roma.",
+        "why": "Vor Städtenamen steht a, vor Ländern und Regionen in. Deutschsprachige übertragen «in Rom» direkt und wählen in."
+      },
+      "quick_check": {
+        "task": { "de": "Ergänze die Präposition: «Domani vado … Italia.»" },
+        "solution": "Domani vado in Italia.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "Ortsangaben gehören zum A1-Kern: a plus Stadt, in plus Land, a casa, a scuola, in treno. In Hörverstehen und Wegbeschreibungen werden sie ständig gebraucht." },
+      "prerequisites": ["gr_a1_it_nou_002"]
+    },
+    {
+      "id": "gr_a1_it_prp_002",
+      "category": "prepositions",
+      "level": "A1",
+      "title": { "de": "Verschmelzungen: al, allo, alla, del, nel, dal, sul" },
+      "summary": { "de": "Präposition plus bestimmter Artikel verschmelzen zwingend: a + il = al, di + la = della, in + lo = nello, da + i = dai, su + le = sulle." },
+      "explanation": { "de": "a: al, allo, alla, all', ai, agli, alle. di: del, dello, della, dell', dei, degli, delle. da: dal, dallo, dalla, dall', dai, dagli, dalle. in: nel, nello, nella, nell', nei, negli, nelle. su: sul, sullo, sulla, sull', sui, sugli, sulle. con verschmilzt nicht zwingend (con il oder col). Beispiele: Vado al cinema. Il libro è sul tavolo. Vengo dalla Svizzera. È la macchina dei miei genitori. Nel fine settimana non lavoro. Länder ohne Artikel bleiben unverändert: in Italia." },
+      "contrast": { "de": "Das Deutsche kennt solche Verschmelzungen längst: in plus dem = im, zu plus dem = zum, von plus dem = vom. Neu ist die Menge: Im Italienischen verschmilzt fast jede Präposition mit jedem Artikel, und die Artikelform folgt der Lautregel (allo, dello, nello). Das Prinzip ist dir also vertraut, nur die Formen musst du üben." },
+      "examples": [
+        { "l1": "Ich gehe ins Kino.", "l2": "Vado al cinema.", "hint": { "de": "a plus il = al." } },
+        { "l1": "Das Buch liegt auf dem Tisch.", "l2": "Il libro è sul tavolo.", "hint": { "de": "su plus il = sul." } },
+        { "l1": "Ich komme aus der Schweiz.", "l2": "Vengo dalla Svizzera.", "hint": { "de": "da plus la = dalla; Länder mit Artikel brauchen die Verschmelzung." } },
+        { "l1": "Am Wochenende arbeiten wir nicht.", "l2": "Nel fine settimana non lavoriamo.", "hint": { "de": "in plus il = nel." } },
+        { "l1": "Das ist das Auto meiner Eltern.", "l2": "È la macchina dei miei genitori.", "hint": { "de": "di plus i = dei." } }
+      ],
+      "pitfall": {
+        "wrong": "Vado a il cinema.",
+        "correct": "Vado al cinema.",
+        "why": "Präposition und Artikel dürfen nicht nebeneinander stehen. Deutschsprachige schreiben beide Wörter aus, weil sie die Verschmelzung nicht als Pflicht sehen. a plus il ist immer al."
+      },
+      "quick_check": {
+        "task": { "de": "Verschmelze richtig: «Il gatto è (su + il) divano.»" },
+        "solution": "Il gatto è sul divano.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "al, alla, del, della, nel und dal sind in A1 allgegenwärtig (al cinema, alla stazione, del libro). Eine fehlende Verschmelzung zählt im Schreibtext als Fehler." },
+      "prerequisites": ["gr_a1_it_nou_002", "gr_a1_it_prp_001"]
+    },
+    {
+      "id": "gr_a1_it_cnj_001",
+      "category": "conjunctions",
+      "level": "A1",
+      "title": { "de": "Konjunktionen: e, ma, o, perché, quindi, se" },
+      "summary": { "de": "e (und), ma (aber), o (oder), perché (weil, denn, warum), quindi (also), se (wenn, falls). Nach perché bleibt die Wortstellung normal – anders als nach deutschem «weil»." },
+      "explanation": { "de": "e verbindet Wörter und Sätze; vor einem anderen e wird oft ed geschrieben (tu ed io). ma und però heissen «aber», o heisst «oder», quindi «also, deshalb». perché deckt Frage und Begründung ab: Perché studi italiano? – Perché mi piace. Nach perché folgt die ganz normale Wortstellung: perché sono stanco. se leitet reale Bedingungen ein und steht mit Präsens: Se vuoi, andiamo al cinema. anche heisst «auch» und steht vor dem betonten Wort." },
+      "contrast": { "de": "Deutsch «weil» schickt das Verb ans Satzende: «…, weil ich müde bin». Italienisch perché ändert nichts: … perché sono stanco. Deutschsprachige stellen das Verb nach hinten – das ist im Italienischen falsch. Auch «denn» und «warum» heissen beide perché, das unterscheidet das Deutsche." },
+      "examples": [
+        { "l1": "Ich lerne Italienisch, weil ich in Rom arbeite.", "l2": "Imparo l'italiano perché lavoro a Roma.", "hint": { "de": "Nach perché bleibt die normale Wortstellung: Verb, dann der Rest." } },
+        { "l1": "Warum lernst du Italienisch?", "l2": "Perché impari l'italiano?", "hint": { "de": "perché heisst «warum» und «weil»." } },
+        { "l1": "Ich bin müde, aber ich arbeite.", "l2": "Sono stanco, ma lavoro." },
+        { "l1": "Kaffee oder Tee?", "l2": "Caffè o tè?" },
+        { "l1": "Wenn du willst, gehen wir ins Kino.", "l2": "Se vuoi, andiamo al cinema.", "hint": { "de": "se plus Präsens; keine besondere Verbform nötig." } },
+        { "l1": "Marco spricht Italienisch und Deutsch.", "l2": "Marco parla italiano e tedesco." }
+      ],
+      "pitfall": {
+        "wrong": "Imparo l'italiano perché a Roma lavoro.",
+        "correct": "Imparo l'italiano perché lavoro a Roma.",
+        "why": "Im Deutschen steht das Verb nach «weil» am Satzende. Nach perché bleibt die italienische Wortstellung unverändert: Verb direkt nach perché, dann der Rest."
+      },
+      "quick_check": {
+        "task": { "de": "Verbinde mit perché: «Non esco. Piove.» (Ich gehe nicht aus, weil es regnet.)" },
+        "solution": "Non esco perché piove.",
+        "accepted": []
+      },
+      "exam_focus": { "de": "e, ma, o und perché reichen für A1 völlig aus. In kurzen E-Mails wird erwartet, dass du Sätze damit verbindest – bei normaler Wortstellung." },
+      "prerequisites": ["gr_a1_it_syn_001", "gr_a1_it_qst_002"]
+    }
+  ]
+}

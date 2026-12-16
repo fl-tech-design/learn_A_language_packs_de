@@ -1,0 +1,1875 @@
+{
+  "schema_version": "2.0.0",
+  "direction": {
+    "l1": "de",
+    "l2": "fr"
+  },
+  "l1_variant": "de-CH",
+  "l2_variant": "fr-FR",
+  "ui_languages": [
+    "de"
+  ],
+  "content_version": "0.1.0",
+  "content_status": "draft",
+  "generated": "2026-12-16",
+  "review": {
+    "status": "draft",
+    "reviewed_by": null
+  },
+  "sources": [
+    "CEFR A1 descriptors",
+    "DELF A1",
+    "telc Français A1"
+  ],
+  "levels_info": {
+    "level": "A1",
+    "title": {
+      "de": "Erste Schritte"
+    },
+    "can_do": {
+      "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+    },
+    "exams": [
+      "DELF A1",
+      "telc Français A1"
+    ]
+  },
+  "field_docs": {
+    "id": {
+      "description": "Eindeutige Block-ID mit Präfix gr_a1_fr_",
+      "example": "gr_a1_fr_syn_001"
+    },
+    "category": {
+      "description": "Kategorie-ID aus categories"
+    },
+    "scope": {
+      "description": "shared oder fr"
+    },
+    "title": {
+      "description": "Titel auf Deutsch"
+    },
+    "summary": {
+      "description": "Kurzbeschreibung auf Deutsch"
+    },
+    "explanation": {
+      "description": "Erklärung auf Deutsch"
+    },
+    "contrast": {
+      "description": "Kontrast Deutsch-Französisch auf Deutsch"
+    },
+    "examples": {
+      "description": "Beispiele mit l1 deutsch und l2 französisch"
+    },
+    "pitfall": {
+      "description": "Typischer Fehler deutscher Lernender; wrong und correct französisch, why deutsch"
+    },
+    "quick_check": {
+      "description": "Kurze Prüfaufgabe; task deutsch, solution und accepted französisch"
+    },
+    "exam_focus": {
+      "description": "Prüfungsrelevanz auf Deutsch"
+    },
+    "prerequisites": {
+      "description": "IDs vorausgesetzter Blöcke"
+    }
+  },
+  "categories": [
+    {
+      "id": "sentence_structure",
+      "title": {
+        "de": "Satzbau und Wortstellung"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "questions_negation",
+      "title": {
+        "de": "Fragen und Verneinung"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "verbs_tenses",
+      "title": {
+        "de": "Verben und Zeiten"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "nouns_articles",
+      "title": {
+        "de": "Nomen und Artikel"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "determiners_quantifiers",
+      "title": {
+        "de": "Begleiter und Mengenwörter"
+      },
+      "scope": "shared",
+      "parent": "nouns_articles"
+    },
+    {
+      "id": "pronouns",
+      "title": {
+        "de": "Pronomen"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "adjectives_adverbs",
+      "title": {
+        "de": "Adjektive, Adverbien, Steigerung"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "prepositions",
+      "title": {
+        "de": "Präpositionen"
+      },
+      "scope": "shared"
+    },
+    {
+      "id": "conjunctions",
+      "title": {
+        "de": "Konjunktionen"
+      },
+      "scope": "shared",
+      "parent": "sentence_structure"
+    },
+    {
+      "id": "etre_avoir",
+      "title": {
+        "de": "être, avoir, aller, il y a"
+      },
+      "scope": "fr",
+      "parent": "verbs_tenses"
+    },
+    {
+      "id": "modal_verbs",
+      "title": {
+        "de": "pouvoir, vouloir, devoir"
+      },
+      "scope": "fr",
+      "parent": "verbs_tenses"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gr_a1_fr_syn_001",
+      "category": "sentence_structure",
+      "scope": "shared",
+      "title": {
+        "de": "SVO und Imperativ"
+      },
+      "summary": {
+        "de": "Einfache Aussagesätze folgen Subjekt-Verb-Objekt; der Imperativ steht ohne Subjekt."
+      },
+      "explanation": {
+        "de": "Im Französischen steht das Subjektpronomen fast immer vor dem Verb. Beim Imperativ entfällt das Subjekt; bei -er-Verben verliert die tu-Form das -s."
+      },
+      "contrast": {
+        "de": "Deutsch und Französisch haben beide SVO, aber französische Subjektpronomen sind obligatorisch. Der Imperativ ist im Französischen oft kürzer als im Deutschen."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche Französisch.",
+          "l2": "Je parle français.",
+          "hint": {
+            "de": "Subjektpronomen je steht vor dem Verb."
+          }
+        },
+        {
+          "l1": "Sprich langsam!",
+          "l2": "Parle lentement !",
+          "hint": {
+            "de": "Imperativ ohne tu."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Parle tu lentement !",
+        "correct": "Parle lentement !",
+        "why": "Im französischen Imperativ steht kein Subjektpronomen."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde den Imperativ: „Iss!“ (manger, tu-Form)."
+        },
+        "solution": "Mange !",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "In DELF A1 werden einfache Aussagesätze und Aufforderungen häufig aktiv verwendet."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_syn_002",
+      "category": "sentence_structure",
+      "scope": "shared",
+      "title": {
+        "de": "on = „man“ und „wir“"
+      },
+      "summary": {
+        "de": "on bedeutet „man“ und wird im gesprochenen Französisch oft für „wir“ gebraucht."
+      },
+      "explanation": {
+        "de": "on steht mit der 3. Person Singular. In der Alltagssprache ersetzt on häufig nous; das Verb bleibt dann im Singular."
+      },
+      "contrast": {
+        "de": "Deutsch „man“ hat kein eigenes Verbparadigma; französisch on nutzt die 3. Person Singular. Für „wir“ ist on im gesprochenen Französisch sehr verbreitet."
+      },
+      "examples": [
+        {
+          "l1": "Man spricht hier Französisch.",
+          "l2": "On parle français ici.",
+          "hint": {
+            "de": "on + 3. Person Singular."
+          }
+        },
+        {
+          "l1": "Wir gehen ins Kino.",
+          "l2": "On va au cinéma.",
+          "hint": {
+            "de": "on = wir im Alltag."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "On parlons français ici.",
+        "correct": "On parle français ici.",
+        "why": "on wird immer mit der 3. Person Singular konjugiert."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze ein: „Man isst gut.“ (manger)"
+        },
+        "solution": "On mange bien.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "on ist in DELF A1 und telc A1 sehr häufig; nous bleibt ebenfalls wichtig."
+      },
+      "prerequisites": [
+        "gr_a1_fr_syn_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_syn_003",
+      "category": "sentence_structure",
+      "scope": "shared",
+      "title": {
+        "de": "c'est vs. il est"
+      },
+      "summary": {
+        "de": "c'est steht vor Nomen; il/elle est steht vor Adjektiven."
+      },
+      "explanation": {
+        "de": "Mit c'est identifiziert oder bezeichnet man eine Person oder Sache. Mit il est oder elle est beschreibt man eine Person oder Sache durch ein Adjektiv."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet „er ist“ auch zur Identifikation; Französisch trennt c'est + Nomen und il est + Adjektiv."
+      },
+      "examples": [
+        {
+          "l1": "Das ist mein Bruder.",
+          "l2": "C'est mon frère.",
+          "hint": {
+            "de": "c'est + Nomen."
+          }
+        },
+        {
+          "l1": "Er ist nett.",
+          "l2": "Il est gentil.",
+          "hint": {
+            "de": "il est + Adjektiv."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Il est mon frère.",
+        "correct": "C'est mon frère.",
+        "why": "Vor einem Nomen zur Identifikation steht c'est, nicht il est."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „Sie ist Lehrerin.“ (elle est / c'est)"
+        },
+        "solution": "Elle est professeure.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "c'est und il/elle est sind A1-Kernstrukturen für Vorstellung und Beschreibung."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_qst_001",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "Ja/Nein-Fragen mit Intonation"
+      },
+      "summary": {
+        "de": "Eine Aussage wird mit steigender Intonation zur Ja/Nein-Frage."
+      },
+      "explanation": {
+        "de": "Im gesprochenen Französisch ist die Intonationsfrage die einfachste Frageform: Die Wortstellung bleibt wie im Aussagesatz, nur die Stimme steigt am Ende."
+      },
+      "contrast": {
+        "de": "Deutsch bildet Ja/Nein-Fragen meist durch Inversion; Französisch hat zusätzlich die Intonationsfrage ohne Wortstellungsänderung."
+      },
+      "examples": [
+        {
+          "l1": "Sprichst du Französisch?",
+          "l2": "Tu parles français ?",
+          "hint": {
+            "de": "Aussagesatz + steigende Intonation."
+          }
+        },
+        {
+          "l1": "Ist das dein Buch?",
+          "l2": "C'est ton livre ?",
+          "hint": {
+            "de": "Keine Inversion nötig."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Tu parles français.",
+        "correct": "Tu parles français ?",
+        "why": "Ohne Fragezeichen und steigende Intonation wirkt der Satz als Aussage."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Mache daraus eine Intonationsfrage: „Tu aimes le café.“"
+        },
+        "solution": "Tu aimes le café ?",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Intonationsfragen sind in DELF A1 mündlich sehr relevant."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_qst_002",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "est-ce que und Inversion"
+      },
+      "summary": {
+        "de": "Ja/Nein-Fragen können mit est-ce que oder durch Inversion gebildet werden."
+      },
+      "explanation": {
+        "de": "est-ce que wird vor einen Aussagesatz gesetzt und ändert die Wortstellung nicht. Bei der Inversion werden Verb und Subjektpronomen vertauscht."
+      },
+      "contrast": {
+        "de": "Deutsch kennt vor allem die Inversion. Französisch bietet drei Wege: Intonation, est-ce que und Inversion."
+      },
+      "examples": [
+        {
+          "l1": "Sprichst du Französisch?",
+          "l2": "Est-ce que tu parles français ?",
+          "hint": {
+            "de": "est-ce que + Aussagesatz."
+          }
+        },
+        {
+          "l1": "Sprichst du Französisch?",
+          "l2": "Parles-tu français ?",
+          "hint": {
+            "de": "Inversion mit Bindestrich."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Est-ce que parles-tu français ?",
+        "correct": "Est-ce que tu parles français ?",
+        "why": "Nach est-ce que bleibt die normale Subjekt-Verb-Stellung."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde mit est-ce que: „Du aimes le café.“"
+        },
+        "solution": "Est-ce que tu aimes le café ?",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "est-ce que ist in A1-Prüfungen die sicherste und häufigste Frageform."
+      },
+      "prerequisites": [
+        "gr_a1_fr_qst_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_qst_003",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "Verneinung ne ... pas"
+      },
+      "summary": {
+        "de": "Die Verneinung besteht aus ne und pas; im Alltag fällt ne oft weg. Bei unbestimmtem Artikel wird pas de verwendet."
+      },
+      "explanation": {
+        "de": "ne steht vor dem konjugierten Verb, pas danach. In der gesprochenen Sprache wird ne häufig ausgelassen. Nach einer Verneinung wird un/une/des oft zu de."
+      },
+      "contrast": {
+        "de": "Deutsch verneint mit einem einzigen „nicht“; Französisch umrahmt das Verb mit ne ... pas."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche nicht Französisch.",
+          "l2": "Je ne parle pas français.",
+          "hint": {
+            "de": "ne vor dem Verb, pas danach."
+          }
+        },
+        {
+          "l1": "Ich habe kein Buch.",
+          "l2": "Je n'ai pas de livre.",
+          "hint": {
+            "de": "pas de bei unbestimmtem Artikel."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je ne parle pas de français.",
+        "correct": "Je ne parle pas français.",
+        "why": "Bei Sprachen steht ohne Artikel français; de wäre hier falsch."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Verneine: „Je mange un croissant.“"
+        },
+        "solution": "Je ne mange pas de croissant.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "ne ... pas und pas de sind zentrale A1-Strukturen."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_qst_004",
+      "category": "questions_negation",
+      "scope": "shared",
+      "title": {
+        "de": "W-Fragen"
+      },
+      "summary": {
+        "de": "W-Fragen beginnen mit qui, que/quoi, où, quand, comment, pourquoi oder combien."
+      },
+      "explanation": {
+        "de": "Die Fragewörter stehen am Satzanfang. Oft folgt est-ce que; bei qui kann auch die Inversion vorkommen. Que wird vor Vokal zu qu'."
+      },
+      "contrast": {
+        "de": "Deutsche W-Wörter stehen ebenfalls vorn, aber die Satzstellung danach ähnelt der Inversion. Französisch verwendet häufig est-ce que."
+      },
+      "examples": [
+        {
+          "l1": "Wo wohnst du?",
+          "l2": "Où est-ce que tu habites ?",
+          "hint": {
+            "de": "où + est-ce que."
+          }
+        },
+        {
+          "l1": "Was machst du?",
+          "l2": "Qu'est-ce que tu fais ?",
+          "hint": {
+            "de": "que wird vor Vokal zu qu'."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Où tu habites est-ce que ?",
+        "correct": "Où est-ce que tu habites ?",
+        "why": "Das Fragewort steht am Anfang; est-ce que folgt direkt danach."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Frage nach dem Ort: „Du wohnst in Paris.“"
+        },
+        "solution": "Où est-ce que tu habites ?",
+        "accepted": [
+          "Où habites-tu ?"
+        ]
+      },
+      "exam_focus": {
+        "de": "W-Fragen sind in DELF A1 für Alltagsgespräche unverzichtbar."
+      },
+      "prerequisites": [
+        "gr_a1_fr_qst_002"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_001",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "-er-Verben: parler"
+      },
+      "summary": {
+        "de": "Regelmässige -er-Verben haben die Endungen -e, -es, -e, -ons, -ez, -ent."
+      },
+      "explanation": {
+        "de": "Die meisten französischen Verben gehören zur -er-Gruppe. Man entfernt -er und hängt die Präsensendungen an."
+      },
+      "contrast": {
+        "de": "Im Deutschen sind die Endungen oft hörbar; im Französischen sind je/tu/il/ils oft gleichlautend."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche.",
+          "l2": "Je parle.",
+          "hint": {
+            "de": "parler → parle."
+          }
+        },
+        {
+          "l1": "Wir sprechen.",
+          "l2": "Nous parlons.",
+          "hint": {
+            "de": "Endung -ons."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je parlons français.",
+        "correct": "Je parle français.",
+        "why": "Die je-Form endet bei -er-Verben auf -e, nicht auf -ons."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Ihr sprecht.“ (parler, vous)"
+        },
+        "solution": "Vous parlez.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "-er-Verben sind der Kern des A1-Präsens."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_vrb_002",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "-ir- und -re-Verben"
+      },
+      "summary": {
+        "de": "finir und vendre zeigen die wichtigsten regelmässigen Muster der -ir- und -re-Gruppe."
+      },
+      "explanation": {
+        "de": "finir: je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent. vendre: je vends, tu vends, il vend, nous vendons, vous vendez, ils vendent."
+      },
+      "contrast": {
+        "de": "Deutsch hat keine vergleichbare Einteilung nach Infinitivendungen; diese Gruppen müssen mitgelernt werden."
+      },
+      "examples": [
+        {
+          "l1": "Ich beende.",
+          "l2": "Je finis.",
+          "hint": {
+            "de": "finir mit -is."
+          }
+        },
+        {
+          "l1": "Wir verkaufen.",
+          "l2": "Nous vendons.",
+          "hint": {
+            "de": "vendre mit -ons."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je finisssons.",
+        "correct": "Je finis.",
+        "why": "Die je-Form von finir ist finis, nicht finissons."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Sie verkaufen.“ (vendre, ils)"
+        },
+        "solution": "Ils vendent.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "finir und vendre sind in A1-Lehrwerken häufige Musterverben."
+      },
+      "prerequisites": [
+        "gr_a1_fr_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_003",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "Stumme Endungen"
+      },
+      "summary": {
+        "de": "je parle, tu parles, il parle und ils parlent klingen oft gleich."
+      },
+      "explanation": {
+        "de": "Viele Präsensendungen sind stumm. Man hört oft nur den Verbstamm; die Person ergibt sich aus dem Subjektpronomen."
+      },
+      "contrast": {
+        "de": "Im Deutschen sind Personendungen meist hörbar. Im Französischen tragen die Subjektpronomen die Unterscheidung."
+      },
+      "examples": [
+        {
+          "l1": "Ich spreche / du sprichst / er spricht.",
+          "l2": "Je parle / tu parles / il parle.",
+          "hint": {
+            "de": "Gleichlautend gesprochen."
+          }
+        },
+        {
+          "l1": "Sie sprechen.",
+          "l2": "Ils parlent.",
+          "hint": {
+            "de": "-ent ist stumm."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Il parlent.",
+        "correct": "Il parle.",
+        "why": "il steht im Singular; die Endung -ent gehört zu ils/elles."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle die richtige Form: „Sie (ils) sprechen.“"
+        },
+        "solution": "Ils parlent.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Stumme Endungen sind ein zentraler Hör- und Schreibkontrast in A1."
+      },
+      "prerequisites": [
+        "gr_a1_fr_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_vrb_004",
+      "category": "verbs_tenses",
+      "scope": "shared",
+      "title": {
+        "de": "aller + Infinitiv"
+      },
+      "summary": {
+        "de": "aller + Infinitiv drückt eine nahe Zukunft aus."
+      },
+      "explanation": {
+        "de": "aller wird im Präsens konjugiert und mit einem Infinitiv verbunden: Je vais partir = Ich werde gehen."
+      },
+      "contrast": {
+        "de": "Deutsch nutzt dafür oft Präsens + Zeitangabe oder „werden“. Französisch verwendet aller + Infinitiv."
+      },
+      "examples": [
+        {
+          "l1": "Ich werde gleich gehen.",
+          "l2": "Je vais partir tout de suite.",
+          "hint": {
+            "de": "aller + Infinitiv."
+          }
+        },
+        {
+          "l1": "Wir werden essen.",
+          "l2": "Nous allons manger.",
+          "hint": {
+            "de": "allons + manger."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je vais pars.",
+        "correct": "Je vais partir.",
+        "why": "Nach aller steht der Infinitiv, nicht eine konjugierte Form."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde: „Ich werde kommen.“"
+        },
+        "solution": "Je vais venir.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "aller + Infinitiv ist A1 und wird in DELF A1 für Pläne verwendet."
+      },
+      "prerequisites": [
+        "gr_a1_fr_eta_003"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_eta_001",
+      "category": "etre_avoir",
+      "scope": "fr",
+      "title": {
+        "de": "être: suis, es, est, sommes, êtes, sont"
+      },
+      "summary": {
+        "de": "être ist das unregelmässige Verb „sein“."
+      },
+      "explanation": {
+        "de": "Die Präsensformen von être müssen auswendig gelernt werden: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont."
+      },
+      "contrast": {
+        "de": "Deutsch „sein“ ist ebenfalls unregelmässig; die Formen sind aber nicht vergleichbar."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin Schweizer.",
+          "l2": "Je suis suisse.",
+          "hint": {
+            "de": "je suis."
+          }
+        },
+        {
+          "l1": "Sie sind hier.",
+          "l2": "Vous êtes ici.",
+          "hint": {
+            "de": "vous êtes."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je es suisse.",
+        "correct": "Je suis suisse.",
+        "why": "Die je-Form von être ist suis."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Wir sind.“"
+        },
+        "solution": "Nous sommes.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "être ist in jeder A1-Prüfung zentral."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_eta_002",
+      "category": "etre_avoir",
+      "scope": "fr",
+      "title": {
+        "de": "avoir: ai, as, a, avons, avez, ont"
+      },
+      "summary": {
+        "de": "avoir ist das unregelmässige Verb „haben“."
+      },
+      "explanation": {
+        "de": "Die Präsensformen von avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont."
+      },
+      "contrast": {
+        "de": "Deutsch „haben“ ist regelmässiger; französisch avoir hat viele unregelmässige Formen."
+      },
+      "examples": [
+        {
+          "l1": "Ich habe ein Buch.",
+          "l2": "J'ai un livre.",
+          "hint": {
+            "de": "j'ai."
+          }
+        },
+        {
+          "l1": "Sie haben Zeit.",
+          "l2": "Vous avez le temps.",
+          "hint": {
+            "de": "vous avez."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je ai un livre.",
+        "correct": "J'ai un livre.",
+        "why": "Vor Vokal wird je zu j'."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Sie (ils) haben.“"
+        },
+        "solution": "Ils ont.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "avoir ist für Alter, Hunger und Besitz in A1 unverzichtbar."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_eta_003",
+      "category": "etre_avoir",
+      "scope": "fr",
+      "title": {
+        "de": "aller: vais, vas, va, allons, allez, vont"
+      },
+      "summary": {
+        "de": "aller ist unregelmässig und bedeutet „gehen“."
+      },
+      "explanation": {
+        "de": "Die Präsensformen: je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont."
+      },
+      "contrast": {
+        "de": "Deutsch „gehen“ ist regelmässig; französisch aller hat unregelmässige Formen."
+      },
+      "examples": [
+        {
+          "l1": "Ich gehe nach Hause.",
+          "l2": "Je vais à la maison.",
+          "hint": {
+            "de": "je vais."
+          }
+        },
+        {
+          "l1": "Sie gehen ins Kino.",
+          "l2": "Ils vont au cinéma.",
+          "hint": {
+            "de": "ils vont."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je va à l'école.",
+        "correct": "Je vais à l'école.",
+        "why": "Die je-Form von aller ist vais."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Wir gehen.“"
+        },
+        "solution": "Nous allons.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "aller ist A1-Kernverb und Basis für die nahe Zukunft."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_eta_004",
+      "category": "etre_avoir",
+      "scope": "fr",
+      "title": {
+        "de": "avoir für Zustände"
+      },
+      "summary": {
+        "de": "Französisch sagt J'ai faim und J'ai 20 ans, wo Deutsch „Hunger haben“ und „20 sein“ sagt."
+      },
+      "explanation": {
+        "de": "Viele Zustände werden mit avoir ausgedrückt: avoir faim, avoir soif, avoir froid, avoir chaud, avoir 20 ans."
+      },
+      "contrast": {
+        "de": "J'ai faim = Ich habe Hunger ✓. J'ai 20 ans = Ich BIN 20 ✗ — hier weicht Französisch vom Deutschen ab."
+      },
+      "examples": [
+        {
+          "l1": "Ich habe Hunger.",
+          "l2": "J'ai faim.",
+          "hint": {
+            "de": "avoir faim."
+          }
+        },
+        {
+          "l1": "Ich bin 20 Jahre alt.",
+          "l2": "J'ai 20 ans.",
+          "hint": {
+            "de": "Alter mit avoir."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je suis 20 ans.",
+        "correct": "J'ai 20 ans.",
+        "why": "Das Alter wird im Französischen mit avoir ausgedrückt."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Ich habe Durst.“"
+        },
+        "solution": "J'ai soif.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "avoir faim/soif/froid und avoir ... ans sind typische A1-Prüfungsthemen."
+      },
+      "prerequisites": [
+        "gr_a1_fr_eta_002"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_eta_005",
+      "category": "etre_avoir",
+      "scope": "fr",
+      "title": {
+        "de": "il y a = „es gibt“"
+      },
+      "summary": {
+        "de": "il y a drückt Existenz aus und entspricht „es gibt“."
+      },
+      "explanation": {
+        "de": "il y a steht unverändert für Singular und Plural: Il y a un livre / Il y a des livres."
+      },
+      "contrast": {
+        "de": "Deutsch „es gibt“ ist ebenfalls unveränderlich; französisch il y a enthält avoir."
+      },
+      "examples": [
+        {
+          "l1": "Es gibt ein Kino hier.",
+          "l2": "Il y a un cinéma ici.",
+          "hint": {
+            "de": "il y a + Nomen."
+          }
+        },
+        {
+          "l1": "Es gibt viele Leute.",
+          "l2": "Il y a beaucoup de monde.",
+          "hint": {
+            "de": "auch im Plural unverändert."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Il y a des livres sont ici.",
+        "correct": "Il y a des livres ici.",
+        "why": "il y a bildet einen eigenen Existenzsatz; kein zusätzliches sont."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Es gibt ein Problem.“"
+        },
+        "solution": "Il y a un problème.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "il y a ist in DELF A1 häufig für Beschreibungen und Ortsangaben."
+      },
+      "prerequisites": [
+        "gr_a1_fr_eta_002"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_mdl_001",
+      "category": "modal_verbs",
+      "scope": "fr",
+      "title": {
+        "de": "pouvoir, vouloir, devoir + Infinitiv"
+      },
+      "summary": {
+        "de": "Die Modalverben pouvoir, vouloir und devoir stehen mit Infinitiv."
+      },
+      "explanation": {
+        "de": "je peux, je veux, je dois; tu peux, tu veux, tu dois; il peut, il veut, il doit. Das Modalverb wird konjugiert, der Infinitiv bleibt unverändert."
+      },
+      "contrast": {
+        "de": "Deutsch und Französisch ähneln sich: Modalverb + Infinitiv. Die Formen sind aber unregelmässig."
+      },
+      "examples": [
+        {
+          "l1": "Ich kann schwimmen.",
+          "l2": "Je peux nager.",
+          "hint": {
+            "de": "pouvoir + Infinitiv."
+          }
+        },
+        {
+          "l1": "Ich muss gehen.",
+          "l2": "Je dois partir.",
+          "hint": {
+            "de": "devoir + Infinitiv."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je peux je nage.",
+        "correct": "Je peux nager.",
+        "why": "Nach dem Modalverb steht der Infinitiv, kein konjugiertes Verb."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Ich will kommen.“"
+        },
+        "solution": "Je veux venir.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "pouvoir, vouloir und devoir sind A1-Kernverben für Wünsche und Pflichten."
+      },
+      "prerequisites": [
+        "gr_a1_fr_vrb_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_nou_001",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "Genus le/la"
+      },
+      "summary": {
+        "de": "Französische Nomen haben wie deutsche ein Genus, die Zuordnung weicht aber oft ab."
+      },
+      "explanation": {
+        "de": "le steht für maskulin, la für feminin. Endungen können helfen: -tion und -té sind oft feminin; -eau oft maskulin."
+      },
+      "contrast": {
+        "de": "la table ≠ der Tisch: Das Genus ist im Französischen oft anders als im Deutschen und muss mitgelernt werden."
+      },
+      "examples": [
+        {
+          "l1": "der Tisch",
+          "l2": "la table",
+          "hint": {
+            "de": "Genus weicht ab."
+          }
+        },
+        {
+          "l1": "die Nation",
+          "l2": "la nation",
+          "hint": {
+            "de": "-tion → oft feminin."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "le table",
+        "correct": "la table",
+        "why": "table ist feminin; das Genus muss mit dem Nomen gelernt werden."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle den Artikel: „___ école“ (feminin)."
+        },
+        "solution": "l'école",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Genus und Artikel sind in A1 ständig präsent, besonders in DELF A1."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_nou_002",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "Plural"
+      },
+      "summary": {
+        "de": "Meist wird -s angehängt; -al wird zu -aux, -eau zu -eaux, yeux ist unregelmässig."
+      },
+      "explanation": {
+        "de": "Der Plural wird oft nicht gesprochen. Geschrieben wird meist -s; bei -al → -aux und -eau → -eaux."
+      },
+      "contrast": {
+        "de": "Deutsch bildet Plural mit -e, -er, -n oder Umlaut; französisch ist -s die Regel, aber die Aussprache ändert sich oft nicht."
+      },
+      "examples": [
+        {
+          "l1": "die Bücher",
+          "l2": "les livres",
+          "hint": {
+            "de": "Plural -s."
+          }
+        },
+        {
+          "l1": "die Augen",
+          "l2": "les yeux",
+          "hint": {
+            "de": "unregelmässig."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "les chevauxs",
+        "correct": "les chevaux",
+        "why": "-al wird zu -aux; ein zusätzliches -s ist falsch."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde den Plural: „un animal“"
+        },
+        "solution": "des animaux",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Pluralformen wie animaux und yeux sind in A1 häufig."
+      },
+      "prerequisites": [
+        "gr_a1_fr_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_nou_003",
+      "category": "nouns_articles",
+      "scope": "shared",
+      "title": {
+        "de": "un/une/des und le/la/les; l' vor Vokal"
+      },
+      "summary": {
+        "de": "Unbestimmte und bestimmte Artikel richten sich nach Genus und Zahl; vor Vokal wird le/la zu l'."
+      },
+      "explanation": {
+        "de": "un = maskulin singular, une = feminin singular, des = plural. le/la/les sind bestimmt. Vor Vokal oder stummem h wird le/la zu l'."
+      },
+      "contrast": {
+        "de": "Deutsch hat ebenfalls Artikel, aber keine Elision wie l'école."
+      },
+      "examples": [
+        {
+          "l1": "ein Buch",
+          "l2": "un livre",
+          "hint": {
+            "de": "un + maskulin."
+          }
+        },
+        {
+          "l1": "die Schule",
+          "l2": "l'école",
+          "hint": {
+            "de": "Elision vor Vokal."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "le école",
+        "correct": "l'école",
+        "why": "Vor Vokal wird le/la zu l'."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze den Artikel: „___ ami“ (maskulin singular, bestimmt)."
+        },
+        "solution": "l'ami",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Artikel und Elision sind Basis für korrekte A1-Sätze."
+      },
+      "prerequisites": [
+        "gr_a1_fr_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_det_001",
+      "category": "determiners_quantifiers",
+      "scope": "shared",
+      "title": {
+        "de": "Teilungsartikel du/de la/des"
+      },
+      "summary": {
+        "de": "du/de la/des steht bei nicht zählbaren Mengen, wo Deutsch oft keinen Artikel setzt."
+      },
+      "explanation": {
+        "de": "Je mange du pain = Ich esse (etwas) Brot. du = de + le; de la vor femininen Nomen; des im Plural."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet bei Stoffnamen oft keinen Artikel; Französisch setzt den Teilungsartikel."
+      },
+      "examples": [
+        {
+          "l1": "Ich esse Brot.",
+          "l2": "Je mange du pain.",
+          "hint": {
+            "de": "du pain."
+          }
+        },
+        {
+          "l1": "Ich trinke Wasser.",
+          "l2": "Je bois de l'eau.",
+          "hint": {
+            "de": "de l' vor Vokal."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je mange le pain.",
+        "correct": "Je mange du pain.",
+        "why": "Bei einer unbestimmten Menge steht der Teilungsartikel du, nicht der bestimmte Artikel le."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „Ich esse Käse.“"
+        },
+        "solution": "Je mange du fromage.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Der Teilungsartikel ist ein typischer A1-Kontrast zum Deutschen."
+      },
+      "prerequisites": [
+        "gr_a1_fr_nou_003"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_det_002",
+      "category": "determiners_quantifiers",
+      "scope": "shared",
+      "title": {
+        "de": "beaucoup de, un peu de, combien de"
+      },
+      "summary": {
+        "de": "Mengenangaben werden mit de verbunden."
+      },
+      "explanation": {
+        "de": "beaucoup de = viel/viele; un peu de = ein wenig; combien de = wie viele. Nach diesen Ausdrücken steht de, nicht du/de la/des."
+      },
+      "contrast": {
+        "de": "Deutsch sagt „viele Leute“ ohne zusätzliche Präposition; Französisch braucht beaucoup de monde."
+      },
+      "examples": [
+        {
+          "l1": "Viele Leute",
+          "l2": "beaucoup de monde",
+          "hint": {
+            "de": "beaucoup de."
+          }
+        },
+        {
+          "l1": "Wie viele Bücher?",
+          "l2": "Combien de livres ?",
+          "hint": {
+            "de": "combien de."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "beaucoup des livres",
+        "correct": "beaucoup de livres",
+        "why": "Nach Mengenangaben steht de, nicht des."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „ein wenig Wasser“"
+        },
+        "solution": "un peu d'eau",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Mengenangaben mit de sind in A1 für Einkaufen und Alltag wichtig."
+      },
+      "prerequisites": [
+        "gr_a1_fr_det_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_pro_001",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Subjektpronomen"
+      },
+      "summary": {
+        "de": "je, tu, il, elle, nous, vous, ils, elles; tu/vous entsprechen du/Sie."
+      },
+      "explanation": {
+        "de": "Subjektpronomen stehen obligatorisch vor dem Verb. tu ist informell, vous formell oder plural. on ersetzt oft nous."
+      },
+      "contrast": {
+        "de": "Deutsch lässt Subjektpronomen oft weg; Französisch nicht. tu/vous ähnelt du/Sie."
+      },
+      "examples": [
+        {
+          "l1": "Ich bin hier.",
+          "l2": "Je suis ici.",
+          "hint": {
+            "de": "je obligatorisch."
+          }
+        },
+        {
+          "l1": "Sie (formell) sind nett.",
+          "l2": "Vous êtes gentil.",
+          "hint": {
+            "de": "vous = Sie."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Suis ici.",
+        "correct": "Je suis ici.",
+        "why": "Im Französischen muss das Subjektpronomen stehen."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „___ êtes étudiants.“ (formell/plural)"
+        },
+        "solution": "Vous",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Subjektpronomen sind in jeder A1-Äusserung obligatorisch."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_pro_002",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Objektpronomen"
+      },
+      "summary": {
+        "de": "me, te, le, la, nous, vous, les und lui/leur stehen vor dem Verb."
+      },
+      "explanation": {
+        "de": "Direkte Objektpronomen: me, te, le, la, nous, vous, les. Indirekte: lui, leur. Sie stehen vor dem konjugierten Verb."
+      },
+      "contrast": {
+        "de": "Deutsche Objektpronomen stehen oft nach dem Verb; französische stehen davor."
+      },
+      "examples": [
+        {
+          "l1": "Ich sehe ihn.",
+          "l2": "Je le vois.",
+          "hint": {
+            "de": "le vor vois."
+          }
+        },
+        {
+          "l1": "Ich gebe ihr das Buch.",
+          "l2": "Je lui donne le livre.",
+          "hint": {
+            "de": "lui vor donne."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je vois le.",
+        "correct": "Je le vois.",
+        "why": "Das Objektpronomen steht vor dem konjugierten Verb."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Ersetze: „Je vois Marie.“ → „Je ___ vois.“"
+        },
+        "solution": "la",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Objektpronomen sind A1 und werden in DELF A1 regelmässig geprüft."
+      },
+      "prerequisites": [
+        "gr_a1_fr_pro_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_pro_003",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Reflexivverben"
+      },
+      "summary": {
+        "de": "Reflexivverben wie se lever und s'appeler haben ein Reflexivpronomen vor dem Verb."
+      },
+      "explanation": {
+        "de": "je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent. Bei s'appeler: je m'appelle."
+      },
+      "contrast": {
+        "de": "Deutsche Reflexivverben ähneln sich, aber das französische Pronomen steht immer vor dem Verb."
+      },
+      "examples": [
+        {
+          "l1": "Ich stehe auf.",
+          "l2": "Je me lève.",
+          "hint": {
+            "de": "me vor lève."
+          }
+        },
+        {
+          "l1": "Ich heisse Anna.",
+          "l2": "Je m'appelle Anna.",
+          "hint": {
+            "de": "m' vor Vokal."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je lève me.",
+        "correct": "Je me lève.",
+        "why": "Das Reflexivpronomen steht vor dem Verb."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Konjugiere: „Du stehst auf.“ (se lever)"
+        },
+        "solution": "Tu te lèves.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "s'appeler und se lever sind typische A1-Verben für Vorstellung und Tagesablauf."
+      },
+      "prerequisites": [
+        "gr_a1_fr_pro_002"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_pro_004",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Possessiva mon/ma/mes, ton/ta/tes, son/sa/ses"
+      },
+      "summary": {
+        "de": "Possessivbegleiter richten sich nach dem Genus und Numerus des Nomens, nicht nach dem Besitzer."
+      },
+      "explanation": {
+        "de": "mon/ma/mes = mein; ton/ta/tes = dein; son/sa/ses = sein/ihr. Die Form richtet sich nach dem folgenden Nomen."
+      },
+      "contrast": {
+        "de": "Auch Deutsch richtet sich nach dem Nomen, aber sa bedeutet sowohl „sein“ als auch „ihr“."
+      },
+      "examples": [
+        {
+          "l1": "mein Buch",
+          "l2": "mon livre",
+          "hint": {
+            "de": "mon + maskulin."
+          }
+        },
+        {
+          "l1": "seine/ihre Tasche",
+          "l2": "son sac",
+          "hint": {
+            "de": "son = sein/ihr vor maskulin."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "sa livre",
+        "correct": "son livre",
+        "why": "livre ist maskulin; deshalb son, nicht sa."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „___ maison“ (mein, feminin)."
+        },
+        "solution": "ma",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Possessivbegleiter sind in A1 für Familie und Besitz zentral."
+      },
+      "prerequisites": [
+        "gr_a1_fr_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_pro_005",
+      "category": "pronouns",
+      "scope": "shared",
+      "title": {
+        "de": "Demonstrativa ce/cet/cette/ces"
+      },
+      "summary": {
+        "de": "ce/cet/cette/ces bedeuten „dieser/diese/dieses“."
+      },
+      "explanation": {
+        "de": "ce vor maskulinem Konsonanten, cet vor maskulinem Vokal/stummem h, cette feminin, ces plural."
+      },
+      "contrast": {
+        "de": "Deutsch unterscheidet der/die/das; Französisch ce/cet/cette/ces."
+      },
+      "examples": [
+        {
+          "l1": "dieses Buch",
+          "l2": "ce livre",
+          "hint": {
+            "de": "ce + maskulin."
+          }
+        },
+        {
+          "l1": "dieser Mann",
+          "l2": "cet homme",
+          "hint": {
+            "de": "cet vor stummem h."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "ce homme",
+        "correct": "cet homme",
+        "why": "Vor Vokal oder stummem h steht cet."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „___ école“ (diese Schule, feminin)."
+        },
+        "solution": "cette",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Demonstrativa sind A1 und helfen beim Zeigen und Beschreiben."
+      },
+      "prerequisites": [
+        "gr_a1_fr_nou_003"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_adj_001",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "Angleichung in Genus und Zahl"
+      },
+      "summary": {
+        "de": "Adjektive werden in Genus und Numerus an das Nomen angeglichen."
+      },
+      "explanation": {
+        "de": "petit/petite/petits/petites. Feminin oft mit -e, Plural mit -s."
+      },
+      "contrast": {
+        "de": "Deutsch gleicht Adjektive ebenfalls an, aber die Formen sind anders."
+      },
+      "examples": [
+        {
+          "l1": "ein kleines Mädchen",
+          "l2": "une petite fille",
+          "hint": {
+            "de": "petite feminin."
+          }
+        },
+        {
+          "l1": "kleine Bücher",
+          "l2": "des petits livres",
+          "hint": {
+            "de": "petits plural."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "une petit fille",
+        "correct": "une petite fille",
+        "why": "fille ist feminin; das Adjektiv braucht -e."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde die feminine Form: „grand“"
+        },
+        "solution": "grande",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Adjektivangleichung ist in A1 bei Beschreibungen sehr häufig."
+      },
+      "prerequisites": [
+        "gr_a1_fr_nou_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_adj_002",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "Stellung der Adjektive"
+      },
+      "summary": {
+        "de": "Meist steht das Adjektiv nach dem Nomen; einige häufige Adjektive stehen davor."
+      },
+      "explanation": {
+        "de": "un livre rouge = ein rotes Buch. Vor dem Nomen stehen petit, grand, beau, joli, bon, vieux, premier, dernier."
+      },
+      "contrast": {
+        "de": "Deutsch stellt Adjektive meist vor das Nomen; Französisch meist danach."
+      },
+      "examples": [
+        {
+          "l1": "ein rotes Buch",
+          "l2": "un livre rouge",
+          "hint": {
+            "de": "Adjektiv nach dem Nomen."
+          }
+        },
+        {
+          "l1": "ein kleines Haus",
+          "l2": "une petite maison",
+          "hint": {
+            "de": "petit steht davor."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "un rouge livre",
+        "correct": "un livre rouge",
+        "why": "Die meisten Adjektive stehen im Französischen nach dem Nomen."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Stelle richtig: „un livre / intéressant“"
+        },
+        "solution": "un livre intéressant",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Adjektivstellung ist ein typischer A1-Kontrast zum Deutschen."
+      },
+      "prerequisites": [
+        "gr_a1_fr_adj_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_adj_003",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "Steigerung"
+      },
+      "summary": {
+        "de": "plus ... que, aussi ... que und le/la plus ... bilden die Steigerung."
+      },
+      "explanation": {
+        "de": "plus grand que = grösser als; aussi grand que = so gross wie; le plus grand = der grösste."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet -er/als und am ...-sten; Französisch nutzt plus/aussi ... que."
+      },
+      "examples": [
+        {
+          "l1": "Er ist grösser als ich.",
+          "l2": "Il est plus grand que moi.",
+          "hint": {
+            "de": "plus ... que."
+          }
+        },
+        {
+          "l1": "Sie ist so gross wie ich.",
+          "l2": "Elle est aussi grande que moi.",
+          "hint": {
+            "de": "aussi ... que."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Il est plus grand comme moi.",
+        "correct": "Il est plus grand que moi.",
+        "why": "Der Vergleich wird mit que gebildet, nicht mit comme."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Übersetze: „grösser als“"
+        },
+        "solution": "plus grand que",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Vergleiche sind A1 und werden in DELF A1 für Personen und Dinge verwendet."
+      },
+      "prerequisites": [
+        "gr_a1_fr_adj_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_adj_004",
+      "category": "adjectives_adverbs",
+      "scope": "shared",
+      "title": {
+        "de": "très vs. beaucoup"
+      },
+      "summary": {
+        "de": "très steht vor Adjektiven; beaucoup steht bei Verben und Mengen."
+      },
+      "explanation": {
+        "de": "très gentil = sehr nett; il travaille beaucoup = er arbeitet viel; beaucoup de monde = viele Leute."
+      },
+      "contrast": {
+        "de": "Deutsch „sehr“ und „viel“ sind ebenfalls getrennt; Französisch verteilt très und beaucoup ähnlich, aber nicht identisch."
+      },
+      "examples": [
+        {
+          "l1": "Er ist sehr nett.",
+          "l2": "Il est très gentil.",
+          "hint": {
+            "de": "très + Adjektiv."
+          }
+        },
+        {
+          "l1": "Ich arbeite viel.",
+          "l2": "Je travaille beaucoup.",
+          "hint": {
+            "de": "beaucoup bei Verb."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Il est beaucoup gentil.",
+        "correct": "Il est très gentil.",
+        "why": "Vor Adjektiven steht très, nicht beaucoup."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Wähle: „Elle est ___ sympa.“ (sehr)"
+        },
+        "solution": "très",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "très und beaucoup sind häufige A1-Wörter; die Verteilung ist prüfungsrelevant."
+      },
+      "prerequisites": [
+        "gr_a1_fr_adj_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_prp_001",
+      "category": "prepositions",
+      "scope": "shared",
+      "title": {
+        "de": "à, en, de, avec; Städte und Länder"
+      },
+      "summary": {
+        "de": "à, en, de und avec sind Basispräpositionen; à/en stehen bei Städten und Ländern."
+      },
+      "explanation": {
+        "de": "à Paris = in Paris; en France = in Frankreich; de Paris = aus Paris; avec = mit."
+      },
+      "contrast": {
+        "de": "Deutsch verwendet „in“ für Stadt und Land; Französisch unterscheidet à (Stadt) und en (Land)."
+      },
+      "examples": [
+        {
+          "l1": "Ich wohne in Paris.",
+          "l2": "J'habite à Paris.",
+          "hint": {
+            "de": "à + Stadt."
+          }
+        },
+        {
+          "l1": "Ich wohne in Frankreich.",
+          "l2": "J'habite en France.",
+          "hint": {
+            "de": "en + Land."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "J'habite en Paris.",
+        "correct": "J'habite à Paris.",
+        "why": "Bei Städten steht à, nicht en."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Setze die Präposition: „Je vais ___ France.“"
+        },
+        "solution": "en",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "à/en bei Orten sind in A1 für Reisen und Wohnort wichtig."
+      },
+      "prerequisites": []
+    },
+    {
+      "id": "gr_a1_fr_prp_002",
+      "category": "prepositions",
+      "scope": "shared",
+      "title": {
+        "de": "Verschmelzungen au, aux, du, des"
+      },
+      "summary": {
+        "de": "à + le = au, à + les = aux, de + le = du, de + les = des; diese Verschmelzungen sind Pflicht."
+      },
+      "explanation": {
+        "de": "Man sagt au cinéma, aux États-Unis, du café, des livres. Die getrennten Formen à le, à les, de le, de les sind nicht korrekt."
+      },
+      "contrast": {
+        "de": "Deutsch kennt keine solchen Zwangsverschmelzungen; französisch sind sie obligatorisch."
+      },
+      "examples": [
+        {
+          "l1": "ins Kino",
+          "l2": "au cinéma",
+          "hint": {
+            "de": "à + le = au."
+          }
+        },
+        {
+          "l1": "von den Büchern",
+          "l2": "des livres",
+          "hint": {
+            "de": "de + les = des."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je vais à le cinéma.",
+        "correct": "Je vais au cinéma.",
+        "why": "à + le wird zwingend zu au."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Bilde die Verschmelzung: „de + les“"
+        },
+        "solution": "des",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "Verschmelzungen sind in A1 Pflicht und werden häufig geprüft."
+      },
+      "prerequisites": [
+        "gr_a1_fr_prp_001"
+      ]
+    },
+    {
+      "id": "gr_a1_fr_cnj_001",
+      "category": "conjunctions",
+      "scope": "shared",
+      "title": {
+        "de": "et, mais, ou, parce que, donc"
+      },
+      "summary": {
+        "de": "et, mais, ou, parce que und donc verbinden Sätze; parce que ändert die Wortstellung nicht."
+      },
+      "explanation": {
+        "de": "et = und, mais = aber, ou = oder, parce que = weil, donc = also. Nach parce que bleibt die normale Wortstellung."
+      },
+      "contrast": {
+        "de": "Deutsches „weil“ schickt das Verb ans Ende; französisch parce que nicht."
+      },
+      "examples": [
+        {
+          "l1": "Ich bleibe zu Hause, weil ich müde bin.",
+          "l2": "Je reste à la maison parce que je suis fatigué.",
+          "hint": {
+            "de": "parce que + normale Wortstellung."
+          }
+        },
+        {
+          "l1": "Ich bin müde, also gehe ich schlafen.",
+          "l2": "Je suis fatigué, donc je vais dormir.",
+          "hint": {
+            "de": "donc = also."
+          }
+        }
+      ],
+      "pitfall": {
+        "wrong": "Je reste à la maison parce que je suis fatigué.",
+        "correct": "Je reste à la maison parce que je suis fatigué.",
+        "why": "Dieser Satz ist korrekt; typischer Fehler wäre „parce que je suis fatigué“ mit Verb am Ende wie im Deutschen."
+      },
+      "quick_check": {
+        "task": {
+          "de": "Verbinde: „Je suis fatigué“ + „je vais dormir“ mit donc."
+        },
+        "solution": "Je suis fatigué, donc je vais dormir.",
+        "accepted": []
+      },
+      "exam_focus": {
+        "de": "einfache Konjunktionen sind A1 und werden in DELF A1 für Satzverbindungen genutzt."
+      },
+      "prerequisites": [
+        "gr_a1_fr_syn_001"
+      ]
+    }
+  ]
+}
