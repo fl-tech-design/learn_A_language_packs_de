@@ -480,6 +480,10 @@
         "Die Wohnung ist klein.",
         "Ich suche eine Wohnung."
       ],
+      "collocations": [
+        "eine Wohnung mieten",
+        "in einer Wohnung wohnen"
+      ],
       "audio": {
         "male": "audio/de/nouns/de_noun_die_wohnung_m.mp3",
         "female": "audio/de/nouns/de_noun_die_wohnung_f.mp3"
@@ -541,6 +545,10 @@
       "examples": [
         "Mein Zimmer ist groß.",
         "Das Zimmer hat ein Fenster."
+      ],
+      "collocations": [
+        "ein Zimmer buchen",
+        "das Zimmer aufräumen"
       ],
       "audio": {
         "male": "audio/de/nouns/de_noun_das_zimmer_m.mp3",
@@ -1191,6 +1199,10 @@
         "Der Kaffee ist heiß.",
         "Ich möchte einen Kaffee, bitte."
       ],
+      "collocations": [
+        "Kaffee trinken",
+        "Kaffee kochen"
+      ],
       "audio": {
         "male": "audio/de/nouns/de_noun_der_kaffee_m.mp3",
         "female": "audio/de/nouns/de_noun_der_kaffee_f.mp3"
@@ -1575,6 +1587,10 @@
         "Die Arbeit macht mir Spaß.",
         "Ich gehe zur Arbeit."
       ],
+      "collocations": [
+        "zur Arbeit gehen",
+        "Arbeit suchen"
+      ],
       "audio": {
         "male": "audio/de/nouns/de_noun_die_arbeit_m.mp3",
         "female": "audio/de/nouns/de_noun_die_arbeit_f.mp3"
@@ -1668,6 +1684,10 @@
         "Ich habe einen Termin um 10 Uhr.",
         "Der Termin ist wichtig."
       ],
+      "collocations": [
+        "einen Termin haben",
+        "einen Termin machen"
+      ],
       "audio": {
         "male": "audio/de/nouns/de_noun_der_termin_m.mp3",
         "female": "audio/de/nouns/de_noun_der_termin_f.mp3"
@@ -1698,6 +1718,10 @@
       "examples": [
         "Wir machen eine Pause.",
         "Die Pause ist um 12 Uhr."
+      ],
+      "collocations": [
+        "eine Pause machen",
+        "Pause haben"
       ],
       "audio": {
         "male": "audio/de/nouns/de_noun_die_pause_m.mp3",
@@ -1791,6 +1815,10 @@
       "examples": [
         "Ich schreibe eine E-Mail.",
         "Ich habe eine E-Mail bekommen."
+      ],
+      "collocations": [
+        "eine E-Mail schreiben",
+        "eine E-Mail schicken"
       ],
       "audio": {
         "male": "audio/de/nouns/de_noun_die_e_mail_m.mp3",
@@ -2041,6 +2069,10 @@
         "Sport ist gesund.",
         "Ich mache jeden Tag Sport."
       ],
+      "collocations": [
+        "Sport machen",
+        "Sport treiben"
+      ],
       "audio": {
         "male": "audio/de/nouns/de_noun_der_sport_m.mp3",
         "female": "audio/de/nouns/de_noun_der_sport_f.mp3"
@@ -2067,6 +2099,10 @@
       "examples": [
         "Das Kino ist neu.",
         "Wir gehen ins Kino."
+      ],
+      "collocations": [
+        "ins Kino gehen",
+        "einen Film im Kino sehen"
       ],
       "audio": {
         "male": "audio/de/nouns/de_noun_das_kino_m.mp3",
@@ -2099,6 +2135,10 @@
       "examples": [
         "Die Musik ist laut.",
         "Ich höre gern Musik."
+      ],
+      "collocations": [
+        "Musik hören",
+        "Musik machen"
       ],
       "audio": {
         "male": "audio/de/nouns/de_noun_die_musik_m.mp3",

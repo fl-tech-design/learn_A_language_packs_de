@@ -3,6 +3,17 @@
   "ipa": "ˈkaʊ̯fən",
   "conjugation_type": "regular",
   "separation": "none",
+  "collocations": [
+    "ein Auto kaufen",
+    "Brot kaufen"
+  ],
+  "word_family": [
+    "einkaufen",
+    "der Käufer"
+  ],
+  "antonyms": [
+    "verkaufen"
+  ],
   "past": {
     "translations": [
       "ich kaufte",

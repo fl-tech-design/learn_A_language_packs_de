@@ -3,6 +3,17 @@
   "ipa": "fɛɐ̯ˈkaʊ̯fən",
   "conjugation_type": "regular",
   "separation": "inseparable",
+  "collocations": [
+    "ein Auto verkaufen",
+    "ein Haus verkaufen"
+  ],
+  "word_family": [
+    "der Verkauf",
+    "der Verkäufer"
+  ],
+  "antonyms": [
+    "kaufen"
+  ],
   "past": {
     "translations": [
       "ich verkaufte",

@@ -8,6 +8,9 @@
             "Das Haus ist groß.",
             "Mein Bruder ist sehr groß."
         ],
+        "synonyms": [
+            "riesig"
+        ],
         "opposite": "klein",
         "comparative": "größer",
         "superlative": "am größten",
@@ -34,6 +37,9 @@
         "examples": [
             "Das Kind ist klein.",
             "Die Wohnung ist klein."
+        ],
+        "synonyms": [
+            "winzig"
         ],
         "opposite": "groß",
         "comparative": "kleiner",
@@ -224,6 +230,9 @@
             "Der Weg ist schmal.",
             "Das Bett ist schmal."
         ],
+        "synonyms": [
+            "eng"
+        ],
         "opposite": "breit",
         "comparative": "schmaler",
         "superlative": "am schmalsten",
@@ -413,6 +422,9 @@
             "Das Essen ist gut.",
             "Mir geht es gut."
         ],
+        "synonyms": [
+            "prima"
+        ],
         "opposite": "schlecht",
         "comparative": "besser",
         "superlative": "am besten",
@@ -440,6 +452,9 @@
             "Das Wetter ist schlecht.",
             "Der Film ist schlecht."
         ],
+        "synonyms": [
+            "schlimm"
+        ],
         "opposite": "gut",
         "comparative": "schlechter",
         "superlative": "am schlechtesten",
@@ -466,6 +481,9 @@
         "examples": [
             "Das Brot ist billig.",
             "Die Schuhe sind billig."
+        ],
+        "synonyms": [
+            "günstig"
         ],
         "opposite": "teuer",
         "comparative": "billiger",
@@ -521,6 +539,9 @@
             "Die Aufgabe ist einfach.",
             "Das ist ganz einfach."
         ],
+        "synonyms": [
+            "leicht"
+        ],
         "opposite": "schwierig",
         "comparative": "einfacher",
         "superlative": "am einfachsten",
@@ -547,6 +568,9 @@
         "examples": [
             "Die Frage ist schwierig.",
             "Deutsch ist nicht schwierig."
+        ],
+        "synonyms": [
+            "schwer"
         ],
         "opposite": "einfach",
         "comparative": "schwieriger",
@@ -602,6 +626,9 @@
             "Die Antwort ist richtig.",
             "Das ist richtig."
         ],
+        "synonyms": [
+            "korrekt"
+        ],
         "opposite": "falsch",
         "audio": {
             "male": "audio/de/adjectives/de_audio_richtig_m.mp3",
@@ -651,6 +678,9 @@
         "examples": [
             "Die Blume ist schön.",
             "Das Wetter ist schön."
+        ],
+        "synonyms": [
+            "hübsch"
         ],
         "opposite": "hässlich",
         "comparative": "schöner",
@@ -706,6 +736,9 @@
             "Das Buch ist interessant.",
             "Der Film ist interessant."
         ],
+        "synonyms": [
+            "spannend"
+        ],
         "opposite": "langweilig",
         "comparative": "interessanter",
         "superlative": "am interessantesten",
@@ -760,6 +793,9 @@
             "Der Stuhl ist bequem.",
             "Die Schuhe sind bequem."
         ],
+        "synonyms": [
+            "gemütlich"
+        ],
         "opposite": "unbequem",
         "comparative": "bequemer",
         "superlative": "am bequemsten",
@@ -786,6 +822,9 @@
         "examples": [
             "Die Tasche ist praktisch.",
             "Das ist sehr praktisch."
+        ],
+        "synonyms": [
+            "nützlich"
         ],
         "opposite": "unpraktisch",
         "comparative": "praktischer",
@@ -919,6 +958,9 @@
         "examples": [
             "Das Auto ist kaputt.",
             "Mein Handy ist kaputt."
+        ],
+        "synonyms": [
+            "defekt"
         ],
         "opposite": "ganz",
         "audio": {
@@ -1717,6 +1759,9 @@
             "Die Frau ist freundlich.",
             "Der Verkäufer ist freundlich."
         ],
+        "synonyms": [
+            "nett"
+        ],
         "opposite": "unfreundlich",
         "comparative": "freundlicher",
         "superlative": "am freundlichsten",
@@ -1744,6 +1789,9 @@
             "Der Nachbar ist nett.",
             "Das ist nett von dir."
         ],
+        "synonyms": [
+            "freundlich"
+        ],
         "opposite": "unfreundlich",
         "comparative": "netter",
         "superlative": "am nettesten",
@@ -1770,6 +1818,9 @@
         "examples": [
             "Der Film ist lustig.",
             "Er ist sehr lustig."
+        ],
+        "synonyms": [
+            "witzig"
         ],
         "opposite": "traurig",
         "comparative": "lustiger",
@@ -1824,6 +1875,9 @@
         "examples": [
             "Ich bin glücklich.",
             "Die Kinder sind glücklich."
+        ],
+        "synonyms": [
+            "froh"
         ],
         "opposite": "traurig",
         "comparative": "glücklicher",
@@ -1905,6 +1959,9 @@
         "examples": [
             "Das Essen ist lecker.",
             "Der Kuchen ist lecker."
+        ],
+        "synonyms": [
+            "köstlich"
         ],
         "comparative": "leckerer",
         "superlative": "am leckersten",

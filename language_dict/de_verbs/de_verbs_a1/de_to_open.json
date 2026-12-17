@@ -3,6 +3,17 @@
   "ipa": "ˈœfnən",
   "conjugation_type": "regular",
   "separation": "none",
+  "collocations": [
+    "die Tür öffnen",
+    "das Fenster öffnen"
+  ],
+  "word_family": [
+    "offen",
+    "die Öffnung"
+  ],
+  "antonyms": [
+    "schließen"
+  ],
   "past": {
     "translations": [
       "ich öffnete",
