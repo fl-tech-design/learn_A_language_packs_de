@@ -1,6 +1,8 @@
 {
   "infinitive": "gehen",
   "ipa": "ˈɡeːən",
+  "conjugation_type": "irregular",
+  "separation": "none",
   "past": {
     "translations": [
       "ich ging",

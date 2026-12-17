@@ -1,6 +1,8 @@
 {
   "infinitive": "müssen",
   "ipa": "ˈmʏsən",
+  "conjugation_type": "irregular",
+  "separation": "none",
   "past": {
     "translations": [
       "ich musste",

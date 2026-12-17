@@ -1,6 +1,8 @@
 {
   "infinitive": "können",
   "ipa": "ˈkœnən",
+  "conjugation_type": "irregular",
+  "separation": "none",
   "past": {
     "translations": [
       "ich konnte",

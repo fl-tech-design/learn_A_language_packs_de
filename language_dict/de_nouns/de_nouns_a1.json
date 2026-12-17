@@ -7,7 +7,9 @@
       "id": "people_01",
       "group": "people",
       "word": "der Mann",
+      "gender": "m",
       "plural": "die Männer",
+      "plural_type": "irregular",
       "ipa": "man",
       "examples": [
         "Der Mann ist groß.",
@@ -36,7 +38,9 @@
       "id": "people_02",
       "group": "people",
       "word": "die Frau",
+      "gender": "f",
       "plural": "die Frauen",
+      "plural_type": "regular",
       "ipa": "fʁaʊ̯",
       "examples": [
         "Die Frau ist Lehrerin.",
@@ -65,7 +69,9 @@
       "id": "people_03",
       "group": "people",
       "word": "das Kind",
+      "gender": "n",
       "plural": "die Kinder",
+      "plural_type": "regular",
       "ipa": "kɪnt",
       "examples": [
         "Das Kind spielt im Garten.",
@@ -94,7 +100,9 @@
       "id": "people_04",
       "group": "people",
       "word": "die Familie",
+      "gender": "f",
       "plural": "die Familien",
+      "plural_type": "regular",
       "ipa": "faˈmiːli̯ə",
       "examples": [
         "Meine Familie ist groß.",
@@ -123,7 +131,9 @@
       "id": "people_05",
       "group": "people",
       "word": "der Freund",
+      "gender": "m",
       "plural": "die Freunde",
+      "plural_type": "regular",
       "ipa": "fʁɔɪ̯nt",
       "examples": [
         "Das ist mein Freund.",
@@ -152,7 +162,9 @@
       "id": "people_06",
       "group": "people",
       "word": "die Freundin",
+      "gender": "f",
       "plural": "die Freundinnen",
+      "plural_type": "regular",
       "ipa": "ˈfʁɔɪ̯ndɪn",
       "examples": [
         "Meine Freundin heißt Anna.",
@@ -181,7 +193,9 @@
       "id": "people_07",
       "group": "people",
       "word": "der Vater",
+      "gender": "m",
       "plural": "die Väter",
+      "plural_type": "irregular",
       "ipa": "ˈfaːtɐ",
       "examples": [
         "Mein Vater arbeitet viel.",
@@ -210,7 +224,9 @@
       "id": "people_08",
       "group": "people",
       "word": "die Mutter",
+      "gender": "f",
       "plural": "die Mütter",
+      "plural_type": "irregular",
       "ipa": "ˈmʊtɐ",
       "examples": [
         "Meine Mutter ist Ärztin.",
@@ -239,7 +255,9 @@
       "id": "people_09",
       "group": "people",
       "word": "der Bruder",
+      "gender": "m",
       "plural": "die Brüder",
+      "plural_type": "irregular",
       "ipa": "ˈbʁuːdɐ",
       "examples": [
         "Mein Bruder ist zehn Jahre alt.",
@@ -268,7 +286,9 @@
       "id": "people_10",
       "group": "people",
       "word": "die Schwester",
+      "gender": "f",
       "plural": "die Schwestern",
+      "plural_type": "regular",
       "ipa": "ˈʃvɛstɐ",
       "examples": [
         "Meine Schwester wohnt in Hamburg.",
@@ -297,7 +317,9 @@
       "id": "people_11",
       "group": "people",
       "word": "der Sohn",
+      "gender": "m",
       "plural": "die Söhne",
+      "plural_type": "irregular",
       "ipa": "zoːn",
       "examples": [
         "Der Sohn spielt Fußball.",
@@ -326,7 +348,9 @@
       "id": "people_12",
       "group": "people",
       "word": "die Tochter",
+      "gender": "f",
       "plural": "die Töchter",
+      "plural_type": "irregular",
       "ipa": "ˈtɔxtɐ",
       "examples": [
         "Meine Tochter geht zur Schule.",
@@ -355,7 +379,9 @@
       "id": "people_13",
       "group": "people",
       "word": "der Junge",
+      "gender": "m",
       "plural": "die Jungen",
+      "plural_type": "regular",
       "ipa": "ˈjʊŋə",
       "examples": [
         "Der Junge ist sehr nett.",
@@ -384,7 +410,9 @@
       "id": "people_14",
       "group": "people",
       "word": "das Mädchen",
+      "gender": "n",
       "plural": "die Mädchen",
+      "plural_type": "regular",
       "ipa": "ˈmɛːtçən",
       "examples": [
         "Das Mädchen singt schön.",
@@ -413,7 +441,9 @@
       "id": "people_15",
       "group": "people",
       "word": "der Nachbar",
+      "gender": "m",
       "plural": "die Nachbarn",
+      "plural_type": "regular",
       "ipa": "ˈnaːxbaːɐ̯",
       "examples": [
         "Mein Nachbar ist freundlich.",
@@ -442,7 +472,9 @@
       "id": "home_01",
       "group": "home",
       "word": "die Wohnung",
+      "gender": "f",
       "plural": "die Wohnungen",
+      "plural_type": "regular",
       "ipa": "ˈvoːnʊŋ",
       "examples": [
         "Die Wohnung ist klein.",
@@ -471,7 +503,9 @@
       "id": "home_02",
       "group": "home",
       "word": "das Haus",
+      "gender": "n",
       "plural": "die Häuser",
+      "plural_type": "irregular",
       "ipa": "haʊ̯s",
       "examples": [
         "Das Haus ist alt.",
@@ -500,7 +534,9 @@
       "id": "home_03",
       "group": "home",
       "word": "das Zimmer",
+      "gender": "n",
       "plural": "die Zimmer",
+      "plural_type": "regular",
       "ipa": "ˈtsɪmɐ",
       "examples": [
         "Mein Zimmer ist groß.",
@@ -529,7 +565,9 @@
       "id": "home_04",
       "group": "home",
       "word": "die Küche",
+      "gender": "f",
       "plural": "die Küchen",
+      "plural_type": "regular",
       "ipa": "ˈkʏçə",
       "examples": [
         "Die Küche ist modern.",
@@ -558,7 +596,9 @@
       "id": "home_05",
       "group": "home",
       "word": "das Bad",
+      "gender": "n",
       "plural": "die Bäder",
+      "plural_type": "irregular",
       "ipa": "baːt",
       "examples": [
         "Das Bad ist sauber.",
@@ -587,7 +627,9 @@
       "id": "home_06",
       "group": "home",
       "word": "das Schlafzimmer",
+      "gender": "n",
       "plural": "die Schlafzimmer",
+      "plural_type": "regular",
       "ipa": "ˈʃlaːftsɪmɐ",
       "examples": [
         "Das Schlafzimmer ist oben.",
@@ -616,7 +658,9 @@
       "id": "home_07",
       "group": "home",
       "word": "das Wohnzimmer",
+      "gender": "n",
       "plural": "die Wohnzimmer",
+      "plural_type": "regular",
       "ipa": "ˈvoːntsɪmɐ",
       "examples": [
         "Im Wohnzimmer steht ein Sofa.",
@@ -645,7 +689,9 @@
       "id": "home_08",
       "group": "home",
       "word": "der Tisch",
+      "gender": "m",
       "plural": "die Tische",
+      "plural_type": "regular",
       "ipa": "tɪʃ",
       "examples": [
         "Der Tisch ist groß.",
@@ -674,7 +720,9 @@
       "id": "home_09",
       "group": "home",
       "word": "der Stuhl",
+      "gender": "m",
       "plural": "die Stühle",
+      "plural_type": "irregular",
       "ipa": "ʃtuːl",
       "examples": [
         "Der Stuhl ist bequem.",
@@ -703,7 +751,9 @@
       "id": "home_10",
       "group": "home",
       "word": "das Bett",
+      "gender": "n",
       "plural": "die Betten",
+      "plural_type": "regular",
       "ipa": "bɛt",
       "examples": [
         "Das Bett ist weich.",
@@ -732,7 +782,9 @@
       "id": "home_11",
       "group": "home",
       "word": "der Schrank",
+      "gender": "m",
       "plural": "die Schränke",
+      "plural_type": "irregular",
       "ipa": "ʃʁaŋk",
       "examples": [
         "Der Schrank ist neu.",
@@ -761,7 +813,9 @@
       "id": "home_12",
       "group": "home",
       "word": "das Sofa",
+      "gender": "n",
       "plural": "die Sofas",
+      "plural_type": "regular",
       "ipa": "ˈzoːfa",
       "examples": [
         "Das Sofa ist grau.",
@@ -790,7 +844,9 @@
       "id": "home_13",
       "group": "home",
       "word": "die Lampe",
+      "gender": "f",
       "plural": "die Lampen",
+      "plural_type": "regular",
       "ipa": "ˈlampə",
       "examples": [
         "Die Lampe ist kaputt.",
@@ -819,7 +875,9 @@
       "id": "home_14",
       "group": "home",
       "word": "die Tür",
+      "gender": "f",
       "plural": "die Türen",
+      "plural_type": "regular",
       "ipa": "tyːɐ̯",
       "examples": [
         "Die Tür ist offen.",
@@ -848,7 +906,9 @@
       "id": "home_15",
       "group": "home",
       "word": "das Fenster",
+      "gender": "n",
       "plural": "die Fenster",
+      "plural_type": "regular",
       "ipa": "ˈfɛnstɐ",
       "examples": [
         "Das Fenster ist groß.",
@@ -877,7 +937,9 @@
       "id": "home_16",
       "group": "home",
       "word": "der Balkon",
+      "gender": "m",
       "plural": "die Balkone",
+      "plural_type": "regular",
       "ipa": "balˈkoːn",
       "examples": [
         "Wir haben einen Balkon.",
@@ -906,7 +968,9 @@
       "id": "home_17",
       "group": "home",
       "word": "der Garten",
+      "gender": "m",
       "plural": "die Gärten",
+      "plural_type": "irregular",
       "ipa": "ˈɡaʁtən",
       "examples": [
         "Der Garten ist schön.",
@@ -935,7 +999,9 @@
       "id": "home_18",
       "group": "home",
       "word": "die Miete",
+      "gender": "f",
       "plural": "die Mieten",
+      "plural_type": "regular",
       "ipa": "ˈmiːtə",
       "examples": [
         "Die Miete ist teuer.",
@@ -964,7 +1030,9 @@
       "id": "food_01",
       "group": "food",
       "word": "das Brot",
+      "gender": "n",
       "plural": "die Brote",
+      "plural_type": "regular",
       "ipa": "bʁoːt",
       "examples": [
         "Das Brot ist frisch.",
@@ -993,7 +1061,9 @@
       "id": "food_02",
       "group": "food",
       "word": "der Käse",
+      "gender": "m",
       "plural": "die Käse",
+      "plural_type": "regular",
       "ipa": "ˈkɛːzə",
       "examples": [
         "Der Käse schmeckt gut.",
@@ -1022,7 +1092,9 @@
       "id": "food_03",
       "group": "food",
       "word": "der Apfel",
+      "gender": "m",
       "plural": "die Äpfel",
+      "plural_type": "irregular",
       "ipa": "ˈapfəl",
       "examples": [
         "Der Apfel ist rot.",
@@ -1051,7 +1123,9 @@
       "id": "food_04",
       "group": "food",
       "word": "die Banane",
+      "gender": "f",
       "plural": "die Bananen",
+      "plural_type": "regular",
       "ipa": "baˈnaːnə",
       "examples": [
         "Die Banane ist gelb.",
@@ -1080,7 +1154,9 @@
       "id": "food_05",
       "group": "food",
       "word": "das Wasser",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈvasɐ",
       "note": "meist Singular",
       "examples": [
@@ -1106,7 +1182,9 @@
       "id": "food_06",
       "group": "food",
       "word": "der Kaffee",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkafe",
       "note": "meist Singular",
       "examples": [
@@ -1132,7 +1210,9 @@
       "id": "food_07",
       "group": "food",
       "word": "der Tee",
+      "gender": "m",
       "plural": "die Tees",
+      "plural_type": "regular",
       "ipa": "teː",
       "examples": [
         "Der Tee schmeckt gut.",
@@ -1161,7 +1241,9 @@
       "id": "food_08",
       "group": "food",
       "word": "die Milch",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "mɪlç",
       "note": "meist ohne Plural",
       "examples": [
@@ -1187,7 +1269,9 @@
       "id": "food_09",
       "group": "food",
       "word": "das Ei",
+      "gender": "n",
       "plural": "die Eier",
+      "plural_type": "regular",
       "ipa": "aɪ̯",
       "examples": [
         "Das Ei ist gekocht.",
@@ -1216,7 +1300,9 @@
       "id": "food_10",
       "group": "food",
       "word": "der Fisch",
+      "gender": "m",
       "plural": "die Fische",
+      "plural_type": "regular",
       "ipa": "fɪʃ",
       "examples": [
         "Der Fisch ist lecker.",
@@ -1245,7 +1331,9 @@
       "id": "food_11",
       "group": "food",
       "word": "das Fleisch",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "flaɪ̯ʃ",
       "note": "meist Singular",
       "examples": [
@@ -1271,7 +1359,9 @@
       "id": "food_12",
       "group": "food",
       "word": "der Salat",
+      "gender": "m",
       "plural": "die Salate",
+      "plural_type": "regular",
       "ipa": "zaˈlaːt",
       "examples": [
         "Der Salat ist frisch.",
@@ -1300,7 +1390,9 @@
       "id": "food_13",
       "group": "food",
       "word": "die Suppe",
+      "gender": "f",
       "plural": "die Suppen",
+      "plural_type": "regular",
       "ipa": "ˈzʊpə",
       "examples": [
         "Die Suppe ist warm.",
@@ -1329,7 +1421,9 @@
       "id": "food_14",
       "group": "food",
       "word": "der Kuchen",
+      "gender": "m",
       "plural": "die Kuchen",
+      "plural_type": "regular",
       "ipa": "ˈkuːxən",
       "examples": [
         "Der Kuchen ist süß.",
@@ -1358,7 +1452,9 @@
       "id": "food_15",
       "group": "food",
       "word": "das Eis",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "aɪ̯s",
       "note": "meist Singular",
       "examples": [
@@ -1384,7 +1480,9 @@
       "id": "food_16",
       "group": "food",
       "word": "das Obst",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "oːpst",
       "note": "meist Singular",
       "examples": [
@@ -1410,7 +1508,9 @@
       "id": "food_17",
       "group": "food",
       "word": "das Gemüse",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ɡəˈmyːzə",
       "note": "meist Singular",
       "examples": [
@@ -1436,7 +1536,9 @@
       "id": "food_18",
       "group": "food",
       "word": "der Saft",
+      "gender": "m",
       "plural": "die Säfte",
+      "plural_type": "irregular",
       "ipa": "zaft",
       "examples": [
         "Der Saft ist süß.",
@@ -1465,7 +1567,9 @@
       "id": "work_01",
       "group": "work",
       "word": "die Arbeit",
+      "gender": "f",
       "plural": "die Arbeiten",
+      "plural_type": "regular",
       "ipa": "ˈaʁbaɪ̯t",
       "examples": [
         "Die Arbeit macht mir Spaß.",
@@ -1494,7 +1598,9 @@
       "id": "work_02",
       "group": "work",
       "word": "der Beruf",
+      "gender": "m",
       "plural": "die Berufe",
+      "plural_type": "regular",
       "ipa": "bəˈʁuːf",
       "examples": [
         "Was ist dein Beruf?",
@@ -1523,7 +1629,9 @@
       "id": "work_03",
       "group": "work",
       "word": "das Büro",
+      "gender": "n",
       "plural": "die Büros",
+      "plural_type": "regular",
       "ipa": "byˈʁoː",
       "examples": [
         "Das Büro ist im dritten Stock.",
@@ -1552,7 +1660,9 @@
       "id": "work_04",
       "group": "work",
       "word": "der Termin",
+      "gender": "m",
       "plural": "die Termine",
+      "plural_type": "regular",
       "ipa": "tɛʁˈmiːn",
       "examples": [
         "Ich habe einen Termin um 10 Uhr.",
@@ -1581,7 +1691,9 @@
       "id": "work_05",
       "group": "work",
       "word": "die Pause",
+      "gender": "f",
       "plural": "die Pausen",
+      "plural_type": "regular",
       "ipa": "ˈpaʊ̯zə",
       "examples": [
         "Wir machen eine Pause.",
@@ -1610,7 +1722,9 @@
       "id": "work_06",
       "group": "work",
       "word": "der Computer",
+      "gender": "m",
       "plural": "die Computer",
+      "plural_type": "regular",
       "ipa": "kɔmˈpjuːtɐ",
       "examples": [
         "Der Computer ist neu.",
@@ -1639,7 +1753,9 @@
       "id": "work_07",
       "group": "work",
       "word": "das Telefon",
+      "gender": "n",
       "plural": "die Telefone",
+      "plural_type": "regular",
       "ipa": "teleˈfoːn",
       "examples": [
         "Das Telefon klingelt.",
@@ -1668,7 +1784,9 @@
       "id": "work_08",
       "group": "work",
       "word": "die E-Mail",
+      "gender": "f",
       "plural": "die E-Mails",
+      "plural_type": "regular",
       "ipa": "ˈiːmeːl",
       "examples": [
         "Ich schreibe eine E-Mail.",
@@ -1697,7 +1815,9 @@
       "id": "work_09",
       "group": "work",
       "word": "der Tag",
+      "gender": "m",
       "plural": "die Tage",
+      "plural_type": "regular",
       "ipa": "taːk",
       "examples": [
         "Der Tag ist schön.",
@@ -1726,7 +1846,9 @@
       "id": "work_10",
       "group": "work",
       "word": "die Woche",
+      "gender": "f",
       "plural": "die Wochen",
+      "plural_type": "regular",
       "ipa": "ˈvɔxə",
       "examples": [
         "Die Woche ist lang.",
@@ -1755,7 +1877,9 @@
       "id": "work_11",
       "group": "work",
       "word": "der Monat",
+      "gender": "m",
       "plural": "die Monate",
+      "plural_type": "regular",
       "ipa": "ˈmoːnat",
       "examples": [
         "Der Monat ist fast vorbei.",
@@ -1784,7 +1908,9 @@
       "id": "work_12",
       "group": "work",
       "word": "das Jahr",
+      "gender": "n",
       "plural": "die Jahre",
+      "plural_type": "regular",
       "ipa": "jaːɐ̯",
       "examples": [
         "Das Jahr hat zwölf Monate.",
@@ -1813,7 +1939,9 @@
       "id": "work_13",
       "group": "work",
       "word": "die Uhr",
+      "gender": "f",
       "plural": "die Uhren",
+      "plural_type": "regular",
       "ipa": "uːɐ̯",
       "examples": [
         "Die Uhr ist kaputt.",
@@ -1842,7 +1970,9 @@
       "id": "work_14",
       "group": "work",
       "word": "der Morgen",
+      "gender": "m",
       "plural": "die Morgen",
+      "plural_type": "regular",
       "ipa": "ˈmɔʁɡən",
       "examples": [
         "Der Morgen ist ruhig.",
@@ -1871,7 +2001,9 @@
       "id": "work_15",
       "group": "work",
       "word": "der Abend",
+      "gender": "m",
       "plural": "die Abende",
+      "plural_type": "regular",
       "ipa": "ˈaːbənt",
       "examples": [
         "Der Abend ist schön.",
@@ -1900,7 +2032,9 @@
       "id": "leisure_01",
       "group": "leisure",
       "word": "der Sport",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ʃpɔʁt",
       "note": "meist Singular",
       "examples": [
@@ -1926,7 +2060,9 @@
       "id": "leisure_02",
       "group": "leisure",
       "word": "das Kino",
+      "gender": "n",
       "plural": "die Kinos",
+      "plural_type": "regular",
       "ipa": "ˈkiːno",
       "examples": [
         "Das Kino ist neu.",
@@ -1955,7 +2091,9 @@
       "id": "leisure_03",
       "group": "leisure",
       "word": "die Musik",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "muˈziːk",
       "note": "meist Singular",
       "examples": [
@@ -1981,7 +2119,9 @@
       "id": "leisure_04",
       "group": "leisure",
       "word": "der Park",
+      "gender": "m",
       "plural": "die Parks",
+      "plural_type": "regular",
       "ipa": "paʁk",
       "examples": [
         "Der Park ist groß.",
@@ -2010,7 +2150,9 @@
       "id": "leisure_05",
       "group": "leisure",
       "word": "das Wetter",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈvɛtɐ",
       "note": "meist Singular",
       "examples": [
@@ -2036,7 +2178,9 @@
       "id": "leisure_06",
       "group": "leisure",
       "word": "das Buch",
+      "gender": "n",
       "plural": "die Bücher",
+      "plural_type": "irregular",
       "ipa": "buːx",
       "examples": [
         "Das Buch ist interessant.",
@@ -2065,7 +2209,9 @@
       "id": "leisure_07",
       "group": "leisure",
       "word": "der Film",
+      "gender": "m",
       "plural": "die Filme",
+      "plural_type": "regular",
       "ipa": "fɪlm",
       "examples": [
         "Der Film ist gut.",
@@ -2094,7 +2240,9 @@
       "id": "leisure_08",
       "group": "leisure",
       "word": "das Spiel",
+      "gender": "n",
       "plural": "die Spiele",
+      "plural_type": "regular",
       "ipa": "ʃpiːl",
       "examples": [
         "Das Spiel ist lustig.",
@@ -2123,7 +2271,9 @@
       "id": "leisure_09",
       "group": "leisure",
       "word": "der Ball",
+      "gender": "m",
       "plural": "die Bälle",
+      "plural_type": "irregular",
       "ipa": "bal",
       "examples": [
         "Der Ball ist rund.",
@@ -2152,7 +2302,9 @@
       "id": "leisure_10",
       "group": "leisure",
       "word": "das Fahrrad",
+      "gender": "n",
       "plural": "die Fahrräder",
+      "plural_type": "irregular",
       "ipa": "ˈfaːɐ̯ʁaːt",
       "examples": [
         "Das Fahrrad ist neu.",
@@ -2181,7 +2333,9 @@
       "id": "leisure_11",
       "group": "leisure",
       "word": "der See",
+      "gender": "m",
       "plural": "die Seen",
+      "plural_type": "regular",
       "ipa": "zeː",
       "examples": [
         "Der See ist tief.",
@@ -2210,7 +2364,9 @@
       "id": "leisure_12",
       "group": "leisure",
       "word": "der Berg",
+      "gender": "m",
       "plural": "die Berge",
+      "plural_type": "regular",
       "ipa": "bɛʁk",
       "examples": [
         "Der Berg ist hoch.",
@@ -2239,7 +2395,9 @@
       "id": "leisure_13",
       "group": "leisure",
       "word": "die Stadt",
+      "gender": "f",
       "plural": "die Städte",
+      "plural_type": "irregular",
       "ipa": "ʃtat",
       "examples": [
         "Die Stadt ist groß.",
@@ -2268,7 +2426,9 @@
       "id": "leisure_14",
       "group": "leisure",
       "word": "das Land",
+      "gender": "n",
       "plural": "die Länder",
+      "plural_type": "irregular",
       "ipa": "lant",
       "examples": [
         "Das Land ist schön.",
@@ -2297,7 +2457,9 @@
       "id": "leisure_15",
       "group": "leisure",
       "word": "die Straße",
+      "gender": "f",
       "plural": "die Straßen",
+      "plural_type": "regular",
       "ipa": "ˈʃtʁaːsə",
       "examples": [
         "Die Straße ist lang.",
