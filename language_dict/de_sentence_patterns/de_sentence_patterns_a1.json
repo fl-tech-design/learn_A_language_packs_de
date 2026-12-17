@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_de_a1",
+    "language": "de",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Wünsche & Besitz",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Ich möchte {X}.",
+                    "example": "Ich möchte einen Kaffee.",
+                    "variations": [
+                        "Ich möchte ein Wasser.",
+                        "Ich möchte einen Tee.",
+                        "Ich möchte ein Sandwich."
+                    ],
+                    "note": "Akkusativ: maskulin 'einen', neutrum 'ein'; 'möchten' ist höflicher als 'wollen'."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "Ich habe {X}.",
+                    "example": "Ich habe einen Hund.",
+                    "variations": [
+                        "Ich habe ein Auto.",
+                        "Ich habe eine Frage.",
+                        "Ich habe Zeit."
+                    ],
+                    "note": "'haben' + Akkusativ; bei nicht zählbaren Nomen steht kein Artikel: 'Zeit', 'Geld'."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Fragen",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Wo ist {X}?",
+                    "example": "Wo ist der Bahnhof?",
+                    "variations": [
+                        "Wo ist die Toilette?",
+                        "Wo ist das Hotel?",
+                        "Wo ist die Apotheke?"
+                    ],
+                    "note": "Ortsfrage mit 'sein' + Nominativ: der Bahnhof, die Toilette, das Hotel."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "Wie viel kostet {X}?",
+                    "example": "Wie viel kostet das Brot?",
+                    "variations": [
+                        "Wie viel kostet ein Kaffee?",
+                        "Wie viel kostet die Fahrkarte?",
+                        "Wie viel kostet ein Zimmer?"
+                    ],
+                    "note": "'kosten' im Singular; im Plural: 'Wie viel kosten die Äpfel?'"
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Herkunft, Wohnort & Beruf",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Ich komme aus {X}.",
+                    "example": "Ich komme aus Deutschland.",
+                    "variations": [
+                        "Ich komme aus Spanien.",
+                        "Ich komme aus der Türkei.",
+                        "Ich komme aus der Schweiz."
+                    ],
+                    "note": "'aus' + Dativ; die meisten Ländernamen stehen ohne Artikel, Ausnahmen: die Türkei, die Schweiz."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "Ich wohne in {X}.",
+                    "example": "Ich wohne in Berlin.",
+                    "variations": [
+                        "Ich wohne in Hamburg.",
+                        "Ich wohne in einer kleinen Stadt.",
+                        "Ich wohne in einem Dorf."
+                    ],
+                    "note": "'wohnen' + 'in' + Dativ: in einer Stadt, in einem Dorf, in der Schweiz."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Ich arbeite als {X}.",
+                    "example": "Ich arbeite als Lehrer.",
+                    "variations": [
+                        "Ich arbeite als Ärztin.",
+                        "Ich arbeite als Koch.",
+                        "Ich arbeite als Verkäufer."
+                    ],
+                    "note": "Nach 'als' steht der Beruf ohne Artikel; die weibliche Form endet oft auf '-in'."
+                }
+            ]
+        }
+    ]
+}
