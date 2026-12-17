@@ -1,6 +1,11 @@
 {
   "infinitive": "brauchen",
   "ipa": "ˈbʁaʊ̯xən",
+  "tags": {
+    "topic": "grammar",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "separation": "none",
   "past": {

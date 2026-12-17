@@ -11,6 +11,11 @@
       "plural": "die Männer",
       "plural_type": "irregular",
       "ipa": "man",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Mann ist groß.",
         "Ich kenne den Mann."
@@ -42,6 +47,11 @@
       "plural": "die Frauen",
       "plural_type": "regular",
       "ipa": "fʁaʊ̯",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Frau ist Lehrerin.",
         "Die Frau wohnt hier."
@@ -73,6 +83,11 @@
       "plural": "die Kinder",
       "plural_type": "regular",
       "ipa": "kɪnt",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Kind spielt im Garten.",
         "Ich sehe ein Kind."
@@ -104,6 +119,11 @@
       "plural": "die Familien",
       "plural_type": "regular",
       "ipa": "faˈmiːli̯ə",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meine Familie ist groß.",
         "Die Familie wohnt in Berlin."
@@ -135,6 +155,11 @@
       "plural": "die Freunde",
       "plural_type": "regular",
       "ipa": "fʁɔɪ̯nt",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das ist mein Freund.",
         "Mein Freund kommt aus Spanien."
@@ -166,6 +191,11 @@
       "plural": "die Freundinnen",
       "plural_type": "regular",
       "ipa": "ˈfʁɔɪ̯ndɪn",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meine Freundin heißt Anna.",
         "Ich treffe meine Freundin."
@@ -197,6 +227,11 @@
       "plural": "die Väter",
       "plural_type": "irregular",
       "ipa": "ˈfaːtɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mein Vater arbeitet viel.",
         "Der Vater kocht heute."
@@ -228,6 +263,11 @@
       "plural": "die Mütter",
       "plural_type": "irregular",
       "ipa": "ˈmʊtɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meine Mutter ist Ärztin.",
         "Die Mutter liest ein Buch."
@@ -259,6 +299,11 @@
       "plural": "die Brüder",
       "plural_type": "irregular",
       "ipa": "ˈbʁuːdɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mein Bruder ist zehn Jahre alt.",
         "Ich habe einen Bruder."
@@ -290,6 +335,11 @@
       "plural": "die Schwestern",
       "plural_type": "regular",
       "ipa": "ˈʃvɛstɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meine Schwester wohnt in Hamburg.",
         "Ich liebe meine Schwester."
@@ -321,6 +371,11 @@
       "plural": "die Söhne",
       "plural_type": "irregular",
       "ipa": "zoːn",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Der Sohn spielt Fußball.",
         "Das ist mein Sohn."
@@ -352,6 +407,11 @@
       "plural": "die Töchter",
       "plural_type": "irregular",
       "ipa": "ˈtɔxtɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Meine Tochter geht zur Schule.",
         "Sie hat eine Tochter."
@@ -383,6 +443,11 @@
       "plural": "die Jungen",
       "plural_type": "regular",
       "ipa": "ˈjʊŋə",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Junge ist sehr nett.",
         "Der Junge spielt gern."
@@ -414,6 +479,11 @@
       "plural": "die Mädchen",
       "plural_type": "regular",
       "ipa": "ˈmɛːtçən",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Mädchen singt schön.",
         "Ich kenne das Mädchen."
@@ -445,6 +515,11 @@
       "plural": "die Nachbarn",
       "plural_type": "regular",
       "ipa": "ˈnaːxbaːɐ̯",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Mein Nachbar ist freundlich.",
         "Der Nachbar hilft mir."
@@ -476,6 +551,11 @@
       "plural": "die Wohnungen",
       "plural_type": "regular",
       "ipa": "ˈvoːnʊŋ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Wohnung ist klein.",
         "Ich suche eine Wohnung."
@@ -511,6 +591,11 @@
       "plural": "die Häuser",
       "plural_type": "irregular",
       "ipa": "haʊ̯s",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Haus ist alt.",
         "Wir haben ein Haus."
@@ -542,6 +627,11 @@
       "plural": "die Zimmer",
       "plural_type": "regular",
       "ipa": "ˈtsɪmɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mein Zimmer ist groß.",
         "Das Zimmer hat ein Fenster."
@@ -577,6 +667,11 @@
       "plural": "die Küchen",
       "plural_type": "regular",
       "ipa": "ˈkʏçə",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Küche ist modern.",
         "Ich koche in der Küche."
@@ -608,6 +703,11 @@
       "plural": "die Bäder",
       "plural_type": "irregular",
       "ipa": "baːt",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Bad ist sauber.",
         "Ich putze das Bad."
@@ -639,6 +739,11 @@
       "plural": "die Schlafzimmer",
       "plural_type": "regular",
       "ipa": "ˈʃlaːftsɪmɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Das Schlafzimmer ist oben.",
         "Ich schlafe im Schlafzimmer."
@@ -670,6 +775,11 @@
       "plural": "die Wohnzimmer",
       "plural_type": "regular",
       "ipa": "ˈvoːntsɪmɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Im Wohnzimmer steht ein Sofa.",
         "Wir sitzen im Wohnzimmer."
@@ -701,6 +811,11 @@
       "plural": "die Tische",
       "plural_type": "regular",
       "ipa": "tɪʃ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Tisch ist groß.",
         "Das Buch liegt auf dem Tisch."
@@ -732,6 +847,11 @@
       "plural": "die Stühle",
       "plural_type": "irregular",
       "ipa": "ʃtuːl",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Stuhl ist bequem.",
         "Ich sitze auf dem Stuhl."
@@ -763,6 +883,11 @@
       "plural": "die Betten",
       "plural_type": "regular",
       "ipa": "bɛt",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Bett ist weich.",
         "Ich gehe ins Bett."
@@ -794,6 +919,11 @@
       "plural": "die Schränke",
       "plural_type": "irregular",
       "ipa": "ʃʁaŋk",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Der Schrank ist neu.",
         "Die Kleidung ist im Schrank."
@@ -825,6 +955,11 @@
       "plural": "die Sofas",
       "plural_type": "regular",
       "ipa": "ˈzoːfa",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Das Sofa ist grau.",
         "Wir sitzen auf dem Sofa."
@@ -856,6 +991,11 @@
       "plural": "die Lampen",
       "plural_type": "regular",
       "ipa": "ˈlampə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Die Lampe ist kaputt.",
         "Die Lampe steht auf dem Tisch."
@@ -887,6 +1027,11 @@
       "plural": "die Türen",
       "plural_type": "regular",
       "ipa": "tyːɐ̯",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Tür ist offen.",
         "Bitte schließe die Tür."
@@ -918,6 +1063,11 @@
       "plural": "die Fenster",
       "plural_type": "regular",
       "ipa": "ˈfɛnstɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Fenster ist groß.",
         "Öffne bitte das Fenster."
@@ -949,6 +1099,11 @@
       "plural": "die Balkone",
       "plural_type": "regular",
       "ipa": "balˈkoːn",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Wir haben einen Balkon.",
         "Ich sitze gern auf dem Balkon."
@@ -980,6 +1135,11 @@
       "plural": "die Gärten",
       "plural_type": "irregular",
       "ipa": "ˈɡaʁtən",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Der Garten ist schön.",
         "Die Kinder spielen im Garten."
@@ -1011,6 +1171,11 @@
       "plural": "die Mieten",
       "plural_type": "regular",
       "ipa": "ˈmiːtə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Die Miete ist teuer.",
         "Ich zahle die Miete am Monatsende."
@@ -1042,6 +1207,11 @@
       "plural": "die Brote",
       "plural_type": "regular",
       "ipa": "bʁoːt",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Brot ist frisch.",
         "Ich kaufe Brot beim Bäcker."
@@ -1073,6 +1243,11 @@
       "plural": "die Käse",
       "plural_type": "regular",
       "ipa": "ˈkɛːzə",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Käse schmeckt gut.",
         "Ich esse Brot mit Käse."
@@ -1104,6 +1279,11 @@
       "plural": "die Äpfel",
       "plural_type": "irregular",
       "ipa": "ˈapfəl",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Apfel ist rot.",
         "Ich esse jeden Tag einen Apfel."
@@ -1135,6 +1315,11 @@
       "plural": "die Bananen",
       "plural_type": "regular",
       "ipa": "baˈnaːnə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Banane ist gelb.",
         "Ich kaufe drei Bananen."
@@ -1166,6 +1351,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈvasɐ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Das Wasser ist kalt.",
@@ -1194,6 +1384,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkafe",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Der Kaffee ist heiß.",
@@ -1226,6 +1421,11 @@
       "plural": "die Tees",
       "plural_type": "regular",
       "ipa": "teː",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Tee schmeckt gut.",
         "Ich trinke gern Tee."
@@ -1257,6 +1457,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "mɪlç",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "meist ohne Plural",
       "examples": [
         "Die Milch ist frisch.",
@@ -1285,6 +1490,11 @@
       "plural": "die Eier",
       "plural_type": "regular",
       "ipa": "aɪ̯",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Ei ist gekocht.",
         "Ich esse zwei Eier zum Frühstück."
@@ -1316,6 +1526,11 @@
       "plural": "die Fische",
       "plural_type": "regular",
       "ipa": "fɪʃ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Fisch ist lecker.",
         "Ich esse gern Fisch."
@@ -1347,6 +1562,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "flaɪ̯ʃ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Das Fleisch ist teuer.",
@@ -1375,6 +1595,11 @@
       "plural": "die Salate",
       "plural_type": "regular",
       "ipa": "zaˈlaːt",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Der Salat ist frisch.",
         "Ich nehme den Salat."
@@ -1406,6 +1631,11 @@
       "plural": "die Suppen",
       "plural_type": "regular",
       "ipa": "ˈzʊpə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Die Suppe ist warm.",
         "Die Suppe schmeckt gut."
@@ -1437,6 +1667,11 @@
       "plural": "die Kuchen",
       "plural_type": "regular",
       "ipa": "ˈkuːxən",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Kuchen ist süß.",
         "Ich backe einen Kuchen."
@@ -1468,6 +1703,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "aɪ̯s",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Das Eis ist kalt.",
@@ -1496,6 +1736,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "oːpst",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "meist Singular",
       "examples": [
         "Das Obst ist frisch.",
@@ -1524,6 +1769,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ɡəˈmyːzə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "meist Singular",
       "examples": [
         "Das Gemüse ist gesund.",
@@ -1552,6 +1802,11 @@
       "plural": "die Säfte",
       "plural_type": "irregular",
       "ipa": "zaft",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Der Saft ist süß.",
         "Ich trinke einen Saft."
@@ -1583,6 +1838,11 @@
       "plural": "die Arbeiten",
       "plural_type": "regular",
       "ipa": "ˈaʁbaɪ̯t",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Arbeit macht mir Spaß.",
         "Ich gehe zur Arbeit."
@@ -1618,6 +1878,11 @@
       "plural": "die Berufe",
       "plural_type": "regular",
       "ipa": "bəˈʁuːf",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Was ist dein Beruf?",
         "Mein Beruf ist Lehrer."
@@ -1649,6 +1914,11 @@
       "plural": "die Büros",
       "plural_type": "regular",
       "ipa": "byˈʁoː",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Das Büro ist im dritten Stock.",
         "Ich arbeite im Büro."
@@ -1680,6 +1950,11 @@
       "plural": "die Termine",
       "plural_type": "regular",
       "ipa": "tɛʁˈmiːn",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ich habe einen Termin um 10 Uhr.",
         "Der Termin ist wichtig."
@@ -1715,6 +1990,11 @@
       "plural": "die Pausen",
       "plural_type": "regular",
       "ipa": "ˈpaʊ̯zə",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Wir machen eine Pause.",
         "Die Pause ist um 12 Uhr."
@@ -1750,6 +2030,11 @@
       "plural": "die Computer",
       "plural_type": "regular",
       "ipa": "kɔmˈpjuːtɐ",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Computer ist neu.",
         "Ich arbeite am Computer."
@@ -1781,6 +2066,11 @@
       "plural": "die Telefone",
       "plural_type": "regular",
       "ipa": "teleˈfoːn",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Telefon klingelt.",
         "Mein Telefon ist kaputt."
@@ -1812,6 +2102,11 @@
       "plural": "die E-Mails",
       "plural_type": "regular",
       "ipa": "ˈiːmeːl",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Ich schreibe eine E-Mail.",
         "Ich habe eine E-Mail bekommen."
@@ -1847,6 +2142,11 @@
       "plural": "die Tage",
       "plural_type": "regular",
       "ipa": "taːk",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Tag ist schön.",
         "Ich habe einen guten Tag."
@@ -1878,6 +2178,11 @@
       "plural": "die Wochen",
       "plural_type": "regular",
       "ipa": "ˈvɔxə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Woche ist lang.",
         "Ich arbeite fünf Tage pro Woche."
@@ -1909,6 +2214,11 @@
       "plural": "die Monate",
       "plural_type": "regular",
       "ipa": "ˈmoːnat",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Monat ist fast vorbei.",
         "Ich zahle die Miete jeden Monat."
@@ -1940,6 +2250,11 @@
       "plural": "die Jahre",
       "plural_type": "regular",
       "ipa": "jaːɐ̯",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Jahr hat zwölf Monate.",
         "Ich lerne seit einem Jahr Deutsch."
@@ -1971,6 +2286,11 @@
       "plural": "die Uhren",
       "plural_type": "regular",
       "ipa": "uːɐ̯",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Uhr ist kaputt.",
         "Wie viel Uhr ist es?"
@@ -2002,6 +2322,11 @@
       "plural": "die Morgen",
       "plural_type": "regular",
       "ipa": "ˈmɔʁɡən",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Morgen ist ruhig.",
         "Am Morgen trinke ich Kaffee."
@@ -2033,6 +2358,11 @@
       "plural": "die Abende",
       "plural_type": "regular",
       "ipa": "ˈaːbənt",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Abend ist schön.",
         "Am Abend sehe ich fern."
@@ -2064,6 +2394,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ʃpɔʁt",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Sport ist gesund.",
@@ -2096,6 +2431,11 @@
       "plural": "die Kinos",
       "plural_type": "regular",
       "ipa": "ˈkiːno",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Kino ist neu.",
         "Wir gehen ins Kino."
@@ -2131,6 +2471,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "muˈziːk",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Die Musik ist laut.",
@@ -2163,6 +2508,11 @@
       "plural": "die Parks",
       "plural_type": "regular",
       "ipa": "paʁk",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Park ist groß.",
         "Wir gehen in den Park."
@@ -2194,6 +2544,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈvɛtɐ",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "meist Singular",
       "examples": [
         "Das Wetter ist schön.",
@@ -2222,6 +2577,11 @@
       "plural": "die Bücher",
       "plural_type": "irregular",
       "ipa": "buːx",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Buch ist interessant.",
         "Ich lese ein Buch."
@@ -2253,6 +2613,11 @@
       "plural": "die Filme",
       "plural_type": "regular",
       "ipa": "fɪlm",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Film ist gut.",
         "Ich sehe einen Film."
@@ -2284,6 +2649,11 @@
       "plural": "die Spiele",
       "plural_type": "regular",
       "ipa": "ʃpiːl",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Spiel ist lustig.",
         "Wir spielen ein Spiel."
@@ -2315,6 +2685,11 @@
       "plural": "die Bälle",
       "plural_type": "irregular",
       "ipa": "bal",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Ball ist rund.",
         "Die Kinder spielen mit dem Ball."
@@ -2346,6 +2721,11 @@
       "plural": "die Fahrräder",
       "plural_type": "irregular",
       "ipa": "ˈfaːɐ̯ʁaːt",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Fahrrad ist neu.",
         "Ich fahre mit dem Fahrrad."
@@ -2377,6 +2757,11 @@
       "plural": "die Seen",
       "plural_type": "regular",
       "ipa": "zeː",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Der See ist tief.",
         "Wir schwimmen im See."
@@ -2408,6 +2793,11 @@
       "plural": "die Berge",
       "plural_type": "regular",
       "ipa": "bɛʁk",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Der Berg ist hoch.",
         "Wir wandern in den Bergen."
@@ -2439,6 +2829,11 @@
       "plural": "die Städte",
       "plural_type": "irregular",
       "ipa": "ʃtat",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Stadt ist groß.",
         "Ich wohne in einer kleinen Stadt."
@@ -2470,6 +2865,11 @@
       "plural": "die Länder",
       "plural_type": "irregular",
       "ipa": "lant",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Das Land ist schön.",
         "Ich komme aus einem warmen Land."
@@ -2501,6 +2901,11 @@
       "plural": "die Straßen",
       "plural_type": "regular",
       "ipa": "ˈʃtʁaːsə",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Die Straße ist lang.",
         "Ich wohne in dieser Straße."

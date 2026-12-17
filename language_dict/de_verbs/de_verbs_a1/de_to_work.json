@@ -1,6 +1,11 @@
 {
   "infinitive": "arbeiten",
   "ipa": "ˈaʁbaɪ̯tən",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "separation": "none",
   "collocations": [

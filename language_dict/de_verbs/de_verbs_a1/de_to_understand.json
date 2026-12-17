@@ -1,6 +1,11 @@
 {
   "infinitive": "verstehen",
   "ipa": "fɛɐ̯ˈʃteːən",
+  "tags": {
+    "topic": "people",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "separation": "inseparable",
   "past": {

@@ -1,6 +1,11 @@
 {
   "infinitive": "öffnen",
   "ipa": "ˈœfnən",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "separation": "none",
   "collocations": [

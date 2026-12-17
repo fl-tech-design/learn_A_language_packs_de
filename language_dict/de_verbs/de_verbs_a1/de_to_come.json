@@ -1,6 +1,11 @@
 {
   "infinitive": "kommen",
   "ipa": "ˈkɔmən",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "separation": "none",
   "collocations": [

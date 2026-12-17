@@ -1,6 +1,11 @@
 {
   "infinitive": "beginnen",
   "ipa": "bəˈɡɪnən",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "irregular",
   "separation": "inseparable",
   "collocations": [

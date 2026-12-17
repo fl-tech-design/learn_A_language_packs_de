@@ -1,6 +1,11 @@
 {
   "infinitive": "schreiben",
   "ipa": "ˈʃʁaɪ̯bən",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "separation": "none",
   "past": {

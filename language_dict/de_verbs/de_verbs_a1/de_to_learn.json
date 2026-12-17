@@ -1,6 +1,11 @@
 {
   "infinitive": "lernen",
   "ipa": "ˈlɛʁnən",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "separation": "none",
   "past": {

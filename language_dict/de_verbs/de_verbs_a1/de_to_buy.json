@@ -1,6 +1,11 @@
 {
   "infinitive": "kaufen",
   "ipa": "ˈkaʊ̯fən",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "separation": "none",
   "collocations": [

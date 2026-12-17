@@ -1,6 +1,11 @@
 {
   "infinitive": "sprechen",
   "ipa": "ˈʃpʁɛçən",
+  "tags": {
+    "topic": "people",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "separation": "none",
   "collocations": [
