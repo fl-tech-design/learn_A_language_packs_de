@@ -8,6 +8,7 @@
       "group": "people",
       "word": "der Mann",
       "plural": "die Männer",
+      "ipa": "man",
       "examples": [
         "Der Mann ist groß.",
         "Ich kenne den Mann."
@@ -36,6 +37,7 @@
       "group": "people",
       "word": "die Frau",
       "plural": "die Frauen",
+      "ipa": "fʁaʊ̯",
       "examples": [
         "Die Frau ist Lehrerin.",
         "Die Frau wohnt hier."
@@ -64,6 +66,7 @@
       "group": "people",
       "word": "das Kind",
       "plural": "die Kinder",
+      "ipa": "kɪnt",
       "examples": [
         "Das Kind spielt im Garten.",
         "Ich sehe ein Kind."
@@ -92,6 +95,7 @@
       "group": "people",
       "word": "die Familie",
       "plural": "die Familien",
+      "ipa": "faˈmiːli̯ə",
       "examples": [
         "Meine Familie ist groß.",
         "Die Familie wohnt in Berlin."
@@ -120,6 +124,7 @@
       "group": "people",
       "word": "der Freund",
       "plural": "die Freunde",
+      "ipa": "fʁɔɪ̯nt",
       "examples": [
         "Das ist mein Freund.",
         "Mein Freund kommt aus Spanien."
@@ -148,6 +153,7 @@
       "group": "people",
       "word": "die Freundin",
       "plural": "die Freundinnen",
+      "ipa": "ˈfʁɔɪ̯ndɪn",
       "examples": [
         "Meine Freundin heißt Anna.",
         "Ich treffe meine Freundin."
@@ -176,6 +182,7 @@
       "group": "people",
       "word": "der Vater",
       "plural": "die Väter",
+      "ipa": "ˈfaːtɐ",
       "examples": [
         "Mein Vater arbeitet viel.",
         "Der Vater kocht heute."
@@ -204,6 +211,7 @@
       "group": "people",
       "word": "die Mutter",
       "plural": "die Mütter",
+      "ipa": "ˈmʊtɐ",
       "examples": [
         "Meine Mutter ist Ärztin.",
         "Die Mutter liest ein Buch."
@@ -232,6 +240,7 @@
       "group": "people",
       "word": "der Bruder",
       "plural": "die Brüder",
+      "ipa": "ˈbʁuːdɐ",
       "examples": [
         "Mein Bruder ist zehn Jahre alt.",
         "Ich habe einen Bruder."
@@ -260,6 +269,7 @@
       "group": "people",
       "word": "die Schwester",
       "plural": "die Schwestern",
+      "ipa": "ˈʃvɛstɐ",
       "examples": [
         "Meine Schwester wohnt in Hamburg.",
         "Ich liebe meine Schwester."
@@ -288,6 +298,7 @@
       "group": "people",
       "word": "der Sohn",
       "plural": "die Söhne",
+      "ipa": "zoːn",
       "examples": [
         "Der Sohn spielt Fußball.",
         "Das ist mein Sohn."
@@ -316,6 +327,7 @@
       "group": "people",
       "word": "die Tochter",
       "plural": "die Töchter",
+      "ipa": "ˈtɔxtɐ",
       "examples": [
         "Meine Tochter geht zur Schule.",
         "Sie hat eine Tochter."
@@ -344,6 +356,7 @@
       "group": "people",
       "word": "der Junge",
       "plural": "die Jungen",
+      "ipa": "ˈjʊŋə",
       "examples": [
         "Der Junge ist sehr nett.",
         "Der Junge spielt gern."
@@ -372,6 +385,7 @@
       "group": "people",
       "word": "das Mädchen",
       "plural": "die Mädchen",
+      "ipa": "ˈmɛːtçən",
       "examples": [
         "Das Mädchen singt schön.",
         "Ich kenne das Mädchen."
@@ -400,6 +414,7 @@
       "group": "people",
       "word": "der Nachbar",
       "plural": "die Nachbarn",
+      "ipa": "ˈnaːxbaːɐ̯",
       "examples": [
         "Mein Nachbar ist freundlich.",
         "Der Nachbar hilft mir."
@@ -428,6 +443,7 @@
       "group": "home",
       "word": "die Wohnung",
       "plural": "die Wohnungen",
+      "ipa": "ˈvoːnʊŋ",
       "examples": [
         "Die Wohnung ist klein.",
         "Ich suche eine Wohnung."
@@ -456,6 +472,7 @@
       "group": "home",
       "word": "das Haus",
       "plural": "die Häuser",
+      "ipa": "haʊ̯s",
       "examples": [
         "Das Haus ist alt.",
         "Wir haben ein Haus."
@@ -484,6 +501,7 @@
       "group": "home",
       "word": "das Zimmer",
       "plural": "die Zimmer",
+      "ipa": "ˈtsɪmɐ",
       "examples": [
         "Mein Zimmer ist groß.",
         "Das Zimmer hat ein Fenster."
@@ -512,6 +530,7 @@
       "group": "home",
       "word": "die Küche",
       "plural": "die Küchen",
+      "ipa": "ˈkʏçə",
       "examples": [
         "Die Küche ist modern.",
         "Ich koche in der Küche."
@@ -540,6 +559,7 @@
       "group": "home",
       "word": "das Bad",
       "plural": "die Bäder",
+      "ipa": "baːt",
       "examples": [
         "Das Bad ist sauber.",
         "Ich putze das Bad."
@@ -568,6 +588,7 @@
       "group": "home",
       "word": "das Schlafzimmer",
       "plural": "die Schlafzimmer",
+      "ipa": "ˈʃlaːftsɪmɐ",
       "examples": [
         "Das Schlafzimmer ist oben.",
         "Ich schlafe im Schlafzimmer."
@@ -596,6 +617,7 @@
       "group": "home",
       "word": "das Wohnzimmer",
       "plural": "die Wohnzimmer",
+      "ipa": "ˈvoːntsɪmɐ",
       "examples": [
         "Im Wohnzimmer steht ein Sofa.",
         "Wir sitzen im Wohnzimmer."
@@ -624,6 +646,7 @@
       "group": "home",
       "word": "der Tisch",
       "plural": "die Tische",
+      "ipa": "tɪʃ",
       "examples": [
         "Der Tisch ist groß.",
         "Das Buch liegt auf dem Tisch."
@@ -652,6 +675,7 @@
       "group": "home",
       "word": "der Stuhl",
       "plural": "die Stühle",
+      "ipa": "ʃtuːl",
       "examples": [
         "Der Stuhl ist bequem.",
         "Ich sitze auf dem Stuhl."
@@ -680,6 +704,7 @@
       "group": "home",
       "word": "das Bett",
       "plural": "die Betten",
+      "ipa": "bɛt",
       "examples": [
         "Das Bett ist weich.",
         "Ich gehe ins Bett."
@@ -708,6 +733,7 @@
       "group": "home",
       "word": "der Schrank",
       "plural": "die Schränke",
+      "ipa": "ʃʁaŋk",
       "examples": [
         "Der Schrank ist neu.",
         "Die Kleidung ist im Schrank."
@@ -736,6 +762,7 @@
       "group": "home",
       "word": "das Sofa",
       "plural": "die Sofas",
+      "ipa": "ˈzoːfa",
       "examples": [
         "Das Sofa ist grau.",
         "Wir sitzen auf dem Sofa."
@@ -764,6 +791,7 @@
       "group": "home",
       "word": "die Lampe",
       "plural": "die Lampen",
+      "ipa": "ˈlampə",
       "examples": [
         "Die Lampe ist kaputt.",
         "Die Lampe steht auf dem Tisch."
@@ -792,6 +820,7 @@
       "group": "home",
       "word": "die Tür",
       "plural": "die Türen",
+      "ipa": "tyːɐ̯",
       "examples": [
         "Die Tür ist offen.",
         "Bitte schließe die Tür."
@@ -820,6 +849,7 @@
       "group": "home",
       "word": "das Fenster",
       "plural": "die Fenster",
+      "ipa": "ˈfɛnstɐ",
       "examples": [
         "Das Fenster ist groß.",
         "Öffne bitte das Fenster."
@@ -848,6 +878,7 @@
       "group": "home",
       "word": "der Balkon",
       "plural": "die Balkone",
+      "ipa": "balˈkoːn",
       "examples": [
         "Wir haben einen Balkon.",
         "Ich sitze gern auf dem Balkon."
@@ -876,6 +907,7 @@
       "group": "home",
       "word": "der Garten",
       "plural": "die Gärten",
+      "ipa": "ˈɡaʁtən",
       "examples": [
         "Der Garten ist schön.",
         "Die Kinder spielen im Garten."
@@ -904,6 +936,7 @@
       "group": "home",
       "word": "die Miete",
       "plural": "die Mieten",
+      "ipa": "ˈmiːtə",
       "examples": [
         "Die Miete ist teuer.",
         "Ich zahle die Miete am Monatsende."
@@ -932,6 +965,7 @@
       "group": "food",
       "word": "das Brot",
       "plural": "die Brote",
+      "ipa": "bʁoːt",
       "examples": [
         "Das Brot ist frisch.",
         "Ich kaufe Brot beim Bäcker."
@@ -960,6 +994,7 @@
       "group": "food",
       "word": "der Käse",
       "plural": "die Käse",
+      "ipa": "ˈkɛːzə",
       "examples": [
         "Der Käse schmeckt gut.",
         "Ich esse Brot mit Käse."
@@ -988,6 +1023,7 @@
       "group": "food",
       "word": "der Apfel",
       "plural": "die Äpfel",
+      "ipa": "ˈapfəl",
       "examples": [
         "Der Apfel ist rot.",
         "Ich esse jeden Tag einen Apfel."
@@ -1016,6 +1052,7 @@
       "group": "food",
       "word": "die Banane",
       "plural": "die Bananen",
+      "ipa": "baˈnaːnə",
       "examples": [
         "Die Banane ist gelb.",
         "Ich kaufe drei Bananen."
@@ -1044,6 +1081,7 @@
       "group": "food",
       "word": "das Wasser",
       "plural": null,
+      "ipa": "ˈvasɐ",
       "note": "meist Singular",
       "examples": [
         "Das Wasser ist kalt.",
@@ -1069,6 +1107,7 @@
       "group": "food",
       "word": "der Kaffee",
       "plural": null,
+      "ipa": "ˈkafe",
       "note": "meist Singular",
       "examples": [
         "Der Kaffee ist heiß.",
@@ -1094,6 +1133,7 @@
       "group": "food",
       "word": "der Tee",
       "plural": "die Tees",
+      "ipa": "teː",
       "examples": [
         "Der Tee schmeckt gut.",
         "Ich trinke gern Tee."
@@ -1122,6 +1162,7 @@
       "group": "food",
       "word": "die Milch",
       "plural": null,
+      "ipa": "mɪlç",
       "note": "meist ohne Plural",
       "examples": [
         "Die Milch ist frisch.",
@@ -1147,6 +1188,7 @@
       "group": "food",
       "word": "das Ei",
       "plural": "die Eier",
+      "ipa": "aɪ̯",
       "examples": [
         "Das Ei ist gekocht.",
         "Ich esse zwei Eier zum Frühstück."
@@ -1175,6 +1217,7 @@
       "group": "food",
       "word": "der Fisch",
       "plural": "die Fische",
+      "ipa": "fɪʃ",
       "examples": [
         "Der Fisch ist lecker.",
         "Ich esse gern Fisch."
@@ -1203,6 +1246,7 @@
       "group": "food",
       "word": "das Fleisch",
       "plural": null,
+      "ipa": "flaɪ̯ʃ",
       "note": "meist Singular",
       "examples": [
         "Das Fleisch ist teuer.",
@@ -1228,6 +1272,7 @@
       "group": "food",
       "word": "der Salat",
       "plural": "die Salate",
+      "ipa": "zaˈlaːt",
       "examples": [
         "Der Salat ist frisch.",
         "Ich nehme den Salat."
@@ -1256,6 +1301,7 @@
       "group": "food",
       "word": "die Suppe",
       "plural": "die Suppen",
+      "ipa": "ˈzʊpə",
       "examples": [
         "Die Suppe ist warm.",
         "Die Suppe schmeckt gut."
@@ -1284,6 +1330,7 @@
       "group": "food",
       "word": "der Kuchen",
       "plural": "die Kuchen",
+      "ipa": "ˈkuːxən",
       "examples": [
         "Der Kuchen ist süß.",
         "Ich backe einen Kuchen."
@@ -1312,6 +1359,7 @@
       "group": "food",
       "word": "das Eis",
       "plural": null,
+      "ipa": "aɪ̯s",
       "note": "meist Singular",
       "examples": [
         "Das Eis ist kalt.",
@@ -1337,6 +1385,7 @@
       "group": "food",
       "word": "das Obst",
       "plural": null,
+      "ipa": "oːpst",
       "note": "meist Singular",
       "examples": [
         "Das Obst ist frisch.",
@@ -1362,6 +1411,7 @@
       "group": "food",
       "word": "das Gemüse",
       "plural": null,
+      "ipa": "ɡəˈmyːzə",
       "note": "meist Singular",
       "examples": [
         "Das Gemüse ist gesund.",
@@ -1387,6 +1437,7 @@
       "group": "food",
       "word": "der Saft",
       "plural": "die Säfte",
+      "ipa": "zaft",
       "examples": [
         "Der Saft ist süß.",
         "Ich trinke einen Saft."
@@ -1415,6 +1466,7 @@
       "group": "work",
       "word": "die Arbeit",
       "plural": "die Arbeiten",
+      "ipa": "ˈaʁbaɪ̯t",
       "examples": [
         "Die Arbeit macht mir Spaß.",
         "Ich gehe zur Arbeit."
@@ -1443,6 +1495,7 @@
       "group": "work",
       "word": "der Beruf",
       "plural": "die Berufe",
+      "ipa": "bəˈʁuːf",
       "examples": [
         "Was ist dein Beruf?",
         "Mein Beruf ist Lehrer."
@@ -1471,6 +1524,7 @@
       "group": "work",
       "word": "das Büro",
       "plural": "die Büros",
+      "ipa": "byˈʁoː",
       "examples": [
         "Das Büro ist im dritten Stock.",
         "Ich arbeite im Büro."
@@ -1499,6 +1553,7 @@
       "group": "work",
       "word": "der Termin",
       "plural": "die Termine",
+      "ipa": "tɛʁˈmiːn",
       "examples": [
         "Ich habe einen Termin um 10 Uhr.",
         "Der Termin ist wichtig."
@@ -1527,6 +1582,7 @@
       "group": "work",
       "word": "die Pause",
       "plural": "die Pausen",
+      "ipa": "ˈpaʊ̯zə",
       "examples": [
         "Wir machen eine Pause.",
         "Die Pause ist um 12 Uhr."
@@ -1555,6 +1611,7 @@
       "group": "work",
       "word": "der Computer",
       "plural": "die Computer",
+      "ipa": "kɔmˈpjuːtɐ",
       "examples": [
         "Der Computer ist neu.",
         "Ich arbeite am Computer."
@@ -1583,6 +1640,7 @@
       "group": "work",
       "word": "das Telefon",
       "plural": "die Telefone",
+      "ipa": "teleˈfoːn",
       "examples": [
         "Das Telefon klingelt.",
         "Mein Telefon ist kaputt."
@@ -1611,6 +1669,7 @@
       "group": "work",
       "word": "die E-Mail",
       "plural": "die E-Mails",
+      "ipa": "ˈiːmeːl",
       "examples": [
         "Ich schreibe eine E-Mail.",
         "Ich habe eine E-Mail bekommen."
@@ -1639,6 +1698,7 @@
       "group": "work",
       "word": "der Tag",
       "plural": "die Tage",
+      "ipa": "taːk",
       "examples": [
         "Der Tag ist schön.",
         "Ich habe einen guten Tag."
@@ -1667,6 +1727,7 @@
       "group": "work",
       "word": "die Woche",
       "plural": "die Wochen",
+      "ipa": "ˈvɔxə",
       "examples": [
         "Die Woche ist lang.",
         "Ich arbeite fünf Tage pro Woche."
@@ -1695,6 +1756,7 @@
       "group": "work",
       "word": "der Monat",
       "plural": "die Monate",
+      "ipa": "ˈmoːnat",
       "examples": [
         "Der Monat ist fast vorbei.",
         "Ich zahle die Miete jeden Monat."
@@ -1723,6 +1785,7 @@
       "group": "work",
       "word": "das Jahr",
       "plural": "die Jahre",
+      "ipa": "jaːɐ̯",
       "examples": [
         "Das Jahr hat zwölf Monate.",
         "Ich lerne seit einem Jahr Deutsch."
@@ -1751,6 +1814,7 @@
       "group": "work",
       "word": "die Uhr",
       "plural": "die Uhren",
+      "ipa": "uːɐ̯",
       "examples": [
         "Die Uhr ist kaputt.",
         "Wie viel Uhr ist es?"
@@ -1779,6 +1843,7 @@
       "group": "work",
       "word": "der Morgen",
       "plural": "die Morgen",
+      "ipa": "ˈmɔʁɡən",
       "examples": [
         "Der Morgen ist ruhig.",
         "Am Morgen trinke ich Kaffee."
@@ -1807,6 +1872,7 @@
       "group": "work",
       "word": "der Abend",
       "plural": "die Abende",
+      "ipa": "ˈaːbənt",
       "examples": [
         "Der Abend ist schön.",
         "Am Abend sehe ich fern."
@@ -1835,6 +1901,7 @@
       "group": "leisure",
       "word": "der Sport",
       "plural": null,
+      "ipa": "ʃpɔʁt",
       "note": "meist Singular",
       "examples": [
         "Sport ist gesund.",
@@ -1860,6 +1927,7 @@
       "group": "leisure",
       "word": "das Kino",
       "plural": "die Kinos",
+      "ipa": "ˈkiːno",
       "examples": [
         "Das Kino ist neu.",
         "Wir gehen ins Kino."
@@ -1888,6 +1956,7 @@
       "group": "leisure",
       "word": "die Musik",
       "plural": null,
+      "ipa": "muˈziːk",
       "note": "meist Singular",
       "examples": [
         "Die Musik ist laut.",
@@ -1913,6 +1982,7 @@
       "group": "leisure",
       "word": "der Park",
       "plural": "die Parks",
+      "ipa": "paʁk",
       "examples": [
         "Der Park ist groß.",
         "Wir gehen in den Park."
@@ -1941,6 +2011,7 @@
       "group": "leisure",
       "word": "das Wetter",
       "plural": null,
+      "ipa": "ˈvɛtɐ",
       "note": "meist Singular",
       "examples": [
         "Das Wetter ist schön.",
@@ -1966,6 +2037,7 @@
       "group": "leisure",
       "word": "das Buch",
       "plural": "die Bücher",
+      "ipa": "buːx",
       "examples": [
         "Das Buch ist interessant.",
         "Ich lese ein Buch."
@@ -1994,6 +2066,7 @@
       "group": "leisure",
       "word": "der Film",
       "plural": "die Filme",
+      "ipa": "fɪlm",
       "examples": [
         "Der Film ist gut.",
         "Ich sehe einen Film."
@@ -2022,6 +2095,7 @@
       "group": "leisure",
       "word": "das Spiel",
       "plural": "die Spiele",
+      "ipa": "ʃpiːl",
       "examples": [
         "Das Spiel ist lustig.",
         "Wir spielen ein Spiel."
@@ -2050,6 +2124,7 @@
       "group": "leisure",
       "word": "der Ball",
       "plural": "die Bälle",
+      "ipa": "bal",
       "examples": [
         "Der Ball ist rund.",
         "Die Kinder spielen mit dem Ball."
@@ -2078,6 +2153,7 @@
       "group": "leisure",
       "word": "das Fahrrad",
       "plural": "die Fahrräder",
+      "ipa": "ˈfaːɐ̯ʁaːt",
       "examples": [
         "Das Fahrrad ist neu.",
         "Ich fahre mit dem Fahrrad."
@@ -2106,6 +2182,7 @@
       "group": "leisure",
       "word": "der See",
       "plural": "die Seen",
+      "ipa": "zeː",
       "examples": [
         "Der See ist tief.",
         "Wir schwimmen im See."
@@ -2134,6 +2211,7 @@
       "group": "leisure",
       "word": "der Berg",
       "plural": "die Berge",
+      "ipa": "bɛʁk",
       "examples": [
         "Der Berg ist hoch.",
         "Wir wandern in den Bergen."
@@ -2162,6 +2240,7 @@
       "group": "leisure",
       "word": "die Stadt",
       "plural": "die Städte",
+      "ipa": "ʃtat",
       "examples": [
         "Die Stadt ist groß.",
         "Ich wohne in einer kleinen Stadt."
@@ -2190,6 +2269,7 @@
       "group": "leisure",
       "word": "das Land",
       "plural": "die Länder",
+      "ipa": "lant",
       "examples": [
         "Das Land ist schön.",
         "Ich komme aus einem warmen Land."
@@ -2218,6 +2298,7 @@
       "group": "leisure",
       "word": "die Straße",
       "plural": "die Straßen",
+      "ipa": "ˈʃtʁaːsə",
       "examples": [
         "Die Straße ist lang.",
         "Ich wohne in dieser Straße."

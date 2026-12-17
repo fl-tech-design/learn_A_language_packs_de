@@ -1,6 +1,7 @@
 {
     "groß": {
         "word": "groß",
+        "ipa": "ɡʁoːs",
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -27,6 +28,7 @@
     },
     "klein": {
         "word": "klein",
+        "ipa": "klaɪ̯n",
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -53,6 +55,7 @@
     },
     "lang": {
         "word": "lang",
+        "ipa": "laŋ",
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -79,6 +82,7 @@
     },
     "kurz": {
         "word": "kurz",
+        "ipa": "kʊʁts",
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -105,6 +109,7 @@
     },
     "hoch": {
         "word": "hoch",
+        "ipa": "hoːx",
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -131,6 +136,7 @@
     },
     "niedrig": {
         "word": "niedrig",
+        "ipa": "ˈniːdʁɪç",
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -157,6 +163,7 @@
     },
     "tief": {
         "word": "tief",
+        "ipa": "tiːf",
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -183,6 +190,7 @@
     },
     "breit": {
         "word": "breit",
+        "ipa": "bʁaɪ̯t",
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -209,6 +217,7 @@
     },
     "schmal": {
         "word": "schmal",
+        "ipa": "ʃmaːl",
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -235,6 +244,7 @@
     },
     "dick": {
         "word": "dick",
+        "ipa": "dɪk",
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -261,6 +271,7 @@
     },
     "dünn": {
         "word": "dünn",
+        "ipa": "dʏn",
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -287,6 +298,7 @@
     },
     "weit": {
         "word": "weit",
+        "ipa": "vaɪ̯t",
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -313,6 +325,7 @@
     },
     "eng": {
         "word": "eng",
+        "ipa": "ɛŋ",
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -339,6 +352,7 @@
     },
     "leicht": {
         "word": "leicht",
+        "ipa": "laɪ̯çt",
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -365,6 +379,7 @@
     },
     "schwer": {
         "word": "schwer",
+        "ipa": "ʃveːɐ̯",
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -391,6 +406,7 @@
     },
     "gut": {
         "word": "gut",
+        "ipa": "ɡuːt",
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -417,6 +433,7 @@
     },
     "schlecht": {
         "word": "schlecht",
+        "ipa": "ʃlɛçt",
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -443,6 +460,7 @@
     },
     "billig": {
         "word": "billig",
+        "ipa": "ˈbɪlɪç",
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -469,6 +487,7 @@
     },
     "teuer": {
         "word": "teuer",
+        "ipa": "ˈtɔɪ̯ɐ",
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -495,6 +514,7 @@
     },
     "einfach": {
         "word": "einfach",
+        "ipa": "ˈaɪ̯nfax",
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -521,6 +541,7 @@
     },
     "schwierig": {
         "word": "schwierig",
+        "ipa": "ˈʃviːʁɪç",
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -547,6 +568,7 @@
     },
     "wichtig": {
         "word": "wichtig",
+        "ipa": "ˈvɪçtɪç",
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -573,6 +595,7 @@
     },
     "richtig": {
         "word": "richtig",
+        "ipa": "ˈʁɪçtɪç",
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -597,6 +620,7 @@
     },
     "falsch": {
         "word": "falsch",
+        "ipa": "falʃ",
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -621,6 +645,7 @@
     },
     "schön": {
         "word": "schön",
+        "ipa": "ʃøːn",
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -647,6 +672,7 @@
     },
     "hässlich": {
         "word": "hässlich",
+        "ipa": "ˈhɛslɪç",
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -673,6 +699,7 @@
     },
     "interessant": {
         "word": "interessant",
+        "ipa": "ɪntəʁɛˈsant",
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -699,6 +726,7 @@
     },
     "langweilig": {
         "word": "langweilig",
+        "ipa": "ˈlaŋvaɪ̯lɪç",
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -725,6 +753,7 @@
     },
     "bequem": {
         "word": "bequem",
+        "ipa": "bəˈkveːm",
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -751,6 +780,7 @@
     },
     "praktisch": {
         "word": "praktisch",
+        "ipa": "ˈpʁaktɪʃ",
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -777,6 +807,7 @@
     },
     "alt": {
         "word": "alt",
+        "ipa": "alt",
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -803,6 +834,7 @@
     },
     "jung": {
         "word": "jung",
+        "ipa": "jʊŋ",
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -829,6 +861,7 @@
     },
     "neu": {
         "word": "neu",
+        "ipa": "nɔɪ̯",
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -855,6 +888,7 @@
     },
     "fertig": {
         "word": "fertig",
+        "ipa": "ˈfɛʁtɪç",
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -879,6 +913,7 @@
     },
     "kaputt": {
         "word": "kaputt",
+        "ipa": "kaˈpʊt",
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -903,6 +938,7 @@
     },
     "offen": {
         "word": "offen",
+        "ipa": "ˈɔfən",
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -927,6 +963,7 @@
     },
     "geschlossen": {
         "word": "geschlossen",
+        "ipa": "ɡəˈʃlɔsən",
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -951,6 +988,7 @@
     },
     "frei": {
         "word": "frei",
+        "ipa": "fʁaɪ̯",
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -977,6 +1015,7 @@
     },
     "besetzt": {
         "word": "besetzt",
+        "ipa": "bəˈzɛtst",
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1001,6 +1040,7 @@
     },
     "voll": {
         "word": "voll",
+        "ipa": "fɔl",
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1027,6 +1067,7 @@
     },
     "leer": {
         "word": "leer",
+        "ipa": "leːɐ̯",
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1053,6 +1094,7 @@
     },
     "sauber": {
         "word": "sauber",
+        "ipa": "ˈzaʊ̯bɐ",
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1079,6 +1121,7 @@
     },
     "schmutzig": {
         "word": "schmutzig",
+        "ipa": "ˈʃmʊtsɪç",
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1105,6 +1148,7 @@
     },
     "verheiratet": {
         "word": "verheiratet",
+        "ipa": "fɛɐ̯ˈhaɪ̯ʁaːtət",
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1129,6 +1173,7 @@
     },
     "ledig": {
         "word": "ledig",
+        "ipa": "ˈleːdɪç",
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1153,6 +1198,7 @@
     },
     "warm": {
         "word": "warm",
+        "ipa": "vaʁm",
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1179,6 +1225,7 @@
     },
     "kalt": {
         "word": "kalt",
+        "ipa": "kalt",
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1205,6 +1252,7 @@
     },
     "heiß": {
         "word": "heiß",
+        "ipa": "haɪ̯s",
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1231,6 +1279,7 @@
     },
     "kühl": {
         "word": "kühl",
+        "ipa": "kyːl",
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1257,6 +1306,7 @@
     },
     "nass": {
         "word": "nass",
+        "ipa": "nas",
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1283,6 +1333,7 @@
     },
     "trocken": {
         "word": "trocken",
+        "ipa": "ˈtʁɔkən",
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1309,6 +1360,7 @@
     },
     "hell": {
         "word": "hell",
+        "ipa": "hɛl",
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1335,6 +1387,7 @@
     },
     "dunkel": {
         "word": "dunkel",
+        "ipa": "ˈdʊŋkəl",
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1361,6 +1414,7 @@
     },
     "laut": {
         "word": "laut",
+        "ipa": "laʊ̯t",
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1387,6 +1441,7 @@
     },
     "leise": {
         "word": "leise",
+        "ipa": "ˈlaɪ̯zə",
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1413,6 +1468,7 @@
     },
     "gesund": {
         "word": "gesund",
+        "ipa": "ɡəˈzʊnt",
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1439,6 +1495,7 @@
     },
     "krank": {
         "word": "krank",
+        "ipa": "kʁaŋk",
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1465,6 +1522,7 @@
     },
     "hungrig": {
         "word": "hungrig",
+        "ipa": "ˈhʊŋʁɪç",
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1491,6 +1549,7 @@
     },
     "durstig": {
         "word": "durstig",
+        "ipa": "ˈdʊʁstɪç",
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1516,6 +1575,7 @@
     },
     "müde": {
         "word": "müde",
+        "ipa": "ˈmyːdə",
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1542,6 +1602,7 @@
     },
     "spät": {
         "word": "spät",
+        "ipa": "ʃpɛːt",
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1568,6 +1629,7 @@
     },
     "früh": {
         "word": "früh",
+        "ipa": "fʁyː",
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1594,6 +1656,7 @@
     },
     "schnell": {
         "word": "schnell",
+        "ipa": "ʃnɛl",
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1620,6 +1683,7 @@
     },
     "langsam": {
         "word": "langsam",
+        "ipa": "ˈlaŋzaːm",
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1646,6 +1710,7 @@
     },
     "freundlich": {
         "word": "freundlich",
+        "ipa": "ˈfʁɔɪ̯ntlɪç",
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1672,6 +1737,7 @@
     },
     "nett": {
         "word": "nett",
+        "ipa": "nɛt",
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1698,6 +1764,7 @@
     },
     "lustig": {
         "word": "lustig",
+        "ipa": "ˈlʊstɪç",
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1724,6 +1791,7 @@
     },
     "traurig": {
         "word": "traurig",
+        "ipa": "ˈtʁaʊ̯ʁɪç",
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1750,6 +1818,7 @@
     },
     "glücklich": {
         "word": "glücklich",
+        "ipa": "ˈɡlʏklɪç",
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1776,6 +1845,7 @@
     },
     "böse": {
         "word": "böse",
+        "ipa": "ˈbøːzə",
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1802,6 +1872,7 @@
     },
     "ruhig": {
         "word": "ruhig",
+        "ipa": "ˈʁuːɪç",
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1828,6 +1899,7 @@
     },
     "lecker": {
         "word": "lecker",
+        "ipa": "ˈlɛkɐ",
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1853,6 +1925,7 @@
     },
     "süß": {
         "word": "süß",
+        "ipa": "zyːs",
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -1879,6 +1952,7 @@
     },
     "salzig": {
         "word": "salzig",
+        "ipa": "ˈzaltsɪç",
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -1904,6 +1978,7 @@
     },
     "sauer": {
         "word": "sauer",
+        "ipa": "ˈzaʊ̯ɐ",
         "id": "feelings_15",
         "group": "feelings",
         "examples": [

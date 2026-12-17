@@ -7,6 +7,7 @@
       "id": "num_01",
       "group": "numbers",
       "word": "null",
+      "ipa": "nʊl",
       "examples": [
         "Ich habe null Fehler.",
         "Die Temperatur ist null Grad."
@@ -30,6 +31,7 @@
       "id": "num_02",
       "group": "numbers",
       "word": "eins",
+      "ipa": "aɪ̯ns",
       "note": "vor Nomen: ein/eine",
       "examples": [
         "Eins, zwei, drei!",
@@ -54,6 +56,7 @@
       "id": "num_03",
       "group": "numbers",
       "word": "zwei",
+      "ipa": "tsvaɪ̯",
       "examples": [
         "Ich habe zwei Kinder.",
         "Zwei Kaffee, bitte."
@@ -77,6 +80,7 @@
       "id": "num_04",
       "group": "numbers",
       "word": "drei",
+      "ipa": "dʁaɪ̯",
       "examples": [
         "Wir sind drei Personen.",
         "Ich wohne in Zimmer drei."
@@ -100,6 +104,7 @@
       "id": "num_05",
       "group": "numbers",
       "word": "vier",
+      "ipa": "fiːɐ̯",
       "examples": [
         "Der Tisch hat vier Beine.",
         "Ich komme um vier."
@@ -123,6 +128,7 @@
       "id": "num_06",
       "group": "numbers",
       "word": "fünf",
+      "ipa": "fʏnf",
       "examples": [
         "Ich arbeite fünf Tage pro Woche.",
         "Das kostet fünf Euro."
@@ -146,6 +152,7 @@
       "id": "num_07",
       "group": "numbers",
       "word": "sechs",
+      "ipa": "zɛks",
       "examples": [
         "Mein Kind ist sechs Jahre alt.",
         "Ich stehe um sechs auf."
@@ -169,6 +176,7 @@
       "id": "num_08",
       "group": "numbers",
       "word": "sieben",
+      "ipa": "ˈziːbən",
       "examples": [
         "Die Woche hat sieben Tage.",
         "Ich stehe um sieben auf."
@@ -192,6 +200,7 @@
       "id": "num_09",
       "group": "numbers",
       "word": "acht",
+      "ipa": "axt",
       "examples": [
         "Der Kurs beginnt um acht.",
         "Ich arbeite acht Stunden."
@@ -215,6 +224,7 @@
       "id": "num_10",
       "group": "numbers",
       "word": "neun",
+      "ipa": "nɔɪ̯n",
       "examples": [
         "Der Laden öffnet um neun.",
         "Neun Uhr ist zu spät."
@@ -238,6 +248,7 @@
       "id": "num_11",
       "group": "numbers",
       "word": "zehn",
+      "ipa": "tseːn",
       "examples": [
         "Ich zähle bis zehn.",
         "Zehn Minuten, bitte."
@@ -261,6 +272,7 @@
       "id": "num_12",
       "group": "numbers",
       "word": "elf",
+      "ipa": "ɛlf",
       "examples": [
         "Es ist elf Uhr.",
         "Elf Kinder sind hier."
@@ -284,6 +296,7 @@
       "id": "num_13",
       "group": "numbers",
       "word": "zwölf",
+      "ipa": "tsvœlf",
       "examples": [
         "Das Jahr hat zwölf Monate.",
         "Es ist zwölf Uhr."
@@ -307,6 +320,7 @@
       "id": "num_14",
       "group": "numbers",
       "word": "dreizehn",
+      "ipa": "ˈdʁaɪ̯tseːn",
       "examples": [
         "Mein Sohn ist dreizehn Jahre alt.",
         "Wir sind dreizehn Personen."
@@ -330,6 +344,7 @@
       "id": "num_15",
       "group": "numbers",
       "word": "zwanzig",
+      "ipa": "ˈtsvantsɪç",
       "examples": [
         "Das kostet zwanzig Euro.",
         "Ich bin zwanzig Jahre alt."
@@ -353,6 +368,7 @@
       "id": "num_16",
       "group": "numbers",
       "word": "dreißig",
+      "ipa": "ˈdʁaɪ̯sɪç",
       "examples": [
         "Der Monat hat dreißig Tage.",
         "Ich brauche dreißig Minuten."
@@ -376,6 +392,7 @@
       "id": "num_17",
       "group": "numbers",
       "word": "hundert",
+      "ipa": "ˈhʊndɐt",
       "examples": [
         "Das kostet hundert Euro.",
         "Ich zähle bis hundert."
@@ -399,6 +416,7 @@
       "id": "num_18",
       "group": "numbers",
       "word": "tausend",
+      "ipa": "ˈtaʊ̯zənt",
       "examples": [
         "Das kostet tausend Euro.",
         "Tausend Dank!"
@@ -422,6 +440,7 @@
       "id": "num_19",
       "group": "numbers",
       "word": "erste",
+      "ipa": "ˈeːɐ̯stə",
       "note": "Ordinalzahl, wird dekliniert",
       "examples": [
         "Das ist mein erster Tag.",
@@ -446,6 +465,7 @@
       "id": "num_20",
       "group": "numbers",
       "word": "zweite",
+      "ipa": "ˈtsvaɪ̯tə",
       "note": "Ordinalzahl, wird dekliniert",
       "examples": [
         "Ich wohne im zweiten Stock.",
@@ -470,6 +490,7 @@
       "id": "time_01",
       "group": "time",
       "word": "Wie viel Uhr ist es?",
+      "ipa": "viː fiːl uːɐ̯ ɪst ɛs",
       "examples": [
         "Wie viel Uhr ist es?",
         "Wie viel Uhr ist es jetzt?"
@@ -493,6 +514,7 @@
       "id": "time_02",
       "group": "time",
       "word": "acht Uhr",
+      "ipa": "axt uːɐ̯",
       "examples": [
         "Es ist acht Uhr.",
         "Der Zug kommt um acht Uhr."
@@ -516,6 +538,7 @@
       "id": "time_03",
       "group": "time",
       "word": "halb neun",
+      "ipa": "halp nɔɪ̯n",
       "note": "halb neun = 8:30",
       "examples": [
         "Es ist halb neun.",
@@ -540,6 +563,7 @@
       "id": "time_04",
       "group": "time",
       "word": "Viertel nach acht",
+      "ipa": "ˈfɪʁtəl naːx axt",
       "note": "= 8:15",
       "examples": [
         "Es ist Viertel nach acht.",
@@ -564,6 +588,7 @@
       "id": "time_05",
       "group": "time",
       "word": "Viertel vor neun",
+      "ipa": "ˈfɪʁtəl foːɐ̯ nɔɪ̯n",
       "note": "= 8:45",
       "examples": [
         "Es ist Viertel vor neun.",
@@ -588,6 +613,7 @@
       "id": "time_06",
       "group": "time",
       "word": "Punkt acht",
+      "ipa": "pʊŋkt axt",
       "note": "genau um 8:00",
       "examples": [
         "Der Termin ist Punkt acht.",
@@ -612,6 +638,7 @@
       "id": "time_07",
       "group": "time",
       "word": "kurz nach acht",
+      "ipa": "kʊʁts naːx axt",
       "note": "ca. 8:05",
       "examples": [
         "Es ist kurz nach acht.",
@@ -636,6 +663,7 @@
       "id": "time_08",
       "group": "time",
       "word": "kurz vor acht",
+      "ipa": "kʊʁts foːɐ̯ axt",
       "note": "ca. 7:55",
       "examples": [
         "Es ist kurz vor acht.",
@@ -660,6 +688,7 @@
       "id": "time_09",
       "group": "time",
       "word": "Mittag",
+      "ipa": "ˈmɪtaːk",
       "examples": [
         "Es ist Mittag.",
         "Wir essen zu Mittag."
@@ -683,6 +712,7 @@
       "id": "time_10",
       "group": "time",
       "word": "Mitternacht",
+      "ipa": "ˈmɪtɐnaxt",
       "examples": [
         "Es ist Mitternacht.",
         "Der Zug fährt um Mitternacht."
@@ -706,6 +736,7 @@
       "id": "time_11",
       "group": "time",
       "word": "morgens",
+      "ipa": "ˈmɔʁɡəns",
       "examples": [
         "Ich stehe morgens um sieben auf.",
         "Morgens trinke ich Kaffee."
@@ -729,6 +760,7 @@
       "id": "time_12",
       "group": "time",
       "word": "vormittags",
+      "ipa": "ˈfoːɐ̯mɪtaːks",
       "examples": [
         "Der Kurs ist vormittags.",
         "Ich arbeite vormittags."
@@ -752,6 +784,7 @@
       "id": "time_13",
       "group": "time",
       "word": "mittags",
+      "ipa": "ˈmɪtaːks",
       "examples": [
         "Wir essen mittags.",
         "Mittags ist die Straße voll."
@@ -775,6 +808,7 @@
       "id": "time_14",
       "group": "time",
       "word": "nachmittags",
+      "ipa": "ˈnaːxmɪtaːks",
       "examples": [
         "Nachmittags habe ich Zeit.",
         "Ich lerne nachmittags Deutsch."
@@ -798,6 +832,7 @@
       "id": "time_15",
       "group": "time",
       "word": "abends",
+      "ipa": "ˈaːbənts",
       "examples": [
         "Abends sehe ich fern.",
         "Wir treffen uns abends."
@@ -821,6 +856,7 @@
       "id": "time_16",
       "group": "time",
       "word": "nachts",
+      "ipa": "naxts",
       "examples": [
         "Nachts ist es ruhig.",
         "Ich arbeite nachts."
@@ -844,6 +880,7 @@
       "id": "time_17",
       "group": "time",
       "word": "früh",
+      "ipa": "fʁyː",
       "examples": [
         "Ich stehe früh auf.",
         "Am Morgen ist es noch früh."
@@ -867,6 +904,7 @@
       "id": "time_18",
       "group": "time",
       "word": "spät",
+      "ipa": "ʃpɛːt",
       "examples": [
         "Es ist schon spät.",
         "Ich komme spät nach Hause."
@@ -890,6 +928,7 @@
       "id": "weekday_01",
       "group": "days",
       "word": "Montag",
+      "ipa": "ˈmoːntaːk",
       "examples": [
         "Heute ist Montag.",
         "Am Montag habe ich einen Termin."
@@ -913,6 +952,7 @@
       "id": "weekday_02",
       "group": "days",
       "word": "Dienstag",
+      "ipa": "ˈdiːnstaːk",
       "examples": [
         "Morgen ist Dienstag.",
         "Am Dienstag arbeite ich."
@@ -936,6 +976,7 @@
       "id": "weekday_03",
       "group": "days",
       "word": "Mittwoch",
+      "ipa": "ˈmɪtvɔx",
       "examples": [
         "Heute ist Mittwoch.",
         "Am Mittwoch ist der Kurs."
@@ -959,6 +1000,7 @@
       "id": "weekday_04",
       "group": "days",
       "word": "Donnerstag",
+      "ipa": "ˈdɔnɐstaːk",
       "examples": [
         "Der Termin ist am Donnerstag.",
         "Am Donnerstag gehe ich schwimmen."
@@ -982,6 +1024,7 @@
       "id": "weekday_05",
       "group": "days",
       "word": "Freitag",
+      "ipa": "ˈfʁaɪ̯taːk",
       "examples": [
         "Am Freitag ist Feierabend.",
         "Freitag ist mein Lieblingstag."
@@ -1005,6 +1048,7 @@
       "id": "weekday_06",
       "group": "days",
       "word": "Samstag",
+      "ipa": "ˈzamstaːk",
       "examples": [
         "Am Samstag kaufe ich ein.",
         "Samstags schlafe ich lange."
@@ -1028,6 +1072,7 @@
       "id": "weekday_07",
       "group": "days",
       "word": "Sonntag",
+      "ipa": "ˈzɔntaːk",
       "examples": [
         "Am Sonntag besuche ich meine Familie.",
         "Sonntags ist alles zu."
@@ -1051,6 +1096,7 @@
       "id": "weekday_08",
       "group": "days",
       "word": "das Wochenende",
+      "ipa": "ˈvɔxənɛndə",
       "examples": [
         "Am Wochenende habe ich frei.",
         "Schönes Wochenende!"
@@ -1074,6 +1120,7 @@
       "id": "weekday_09",
       "group": "days",
       "word": "der Werktag",
+      "ipa": "ˈvɛʁktaːk",
       "examples": [
         "An Werktagen arbeite ich.",
         "Werktags ist es hier laut."
@@ -1097,6 +1144,7 @@
       "id": "weekday_10",
       "group": "days",
       "word": "der Feiertag",
+      "ipa": "ˈfaɪ̯ɐtaːk",
       "examples": [
         "Heute ist ein Feiertag.",
         "Am Feiertag habe ich frei."
@@ -1120,6 +1168,7 @@
       "id": "weekday_11",
       "group": "days",
       "word": "der Alltag",
+      "ipa": "ˈaltaːk",
       "examples": [
         "Im Alltag habe ich wenig Zeit.",
         "Der Alltag ist manchmal stressig."
@@ -1143,6 +1192,7 @@
       "id": "month_01",
       "group": "months",
       "word": "Januar",
+      "ipa": "ˈjanuaːɐ̯",
       "examples": [
         "Im Januar ist es kalt.",
         "Mein Geburtstag ist im Januar."
@@ -1166,6 +1216,7 @@
       "id": "month_02",
       "group": "months",
       "word": "Februar",
+      "ipa": "ˈfeːbʁuaːɐ̯",
       "examples": [
         "Im Februar ist Karneval.",
         "Der Februar hat 28 Tage."
@@ -1189,6 +1240,7 @@
       "id": "month_03",
       "group": "months",
       "word": "März",
+      "ipa": "mɛʁts",
       "examples": [
         "Im März beginnt der Frühling.",
         "Mein Kurs beginnt im März."
@@ -1212,6 +1264,7 @@
       "id": "month_04",
       "group": "months",
       "word": "April",
+      "ipa": "aˈpʁɪl",
       "examples": [
         "Im April regnet es oft.",
         "April, April!"
@@ -1235,6 +1288,7 @@
       "id": "month_05",
       "group": "months",
       "word": "Mai",
+      "ipa": "maɪ̯",
       "examples": [
         "Im Mai ist es schön.",
         "Der Mai hat 31 Tage."
@@ -1258,6 +1312,7 @@
       "id": "month_06",
       "group": "months",
       "word": "Juni",
+      "ipa": "ˈjuːni",
       "examples": [
         "Im Juni ist der Sommer da.",
         "Mein Urlaub ist im Juni."
@@ -1281,6 +1336,7 @@
       "id": "month_07",
       "group": "months",
       "word": "Juli",
+      "ipa": "ˈjuːli",
       "examples": [
         "Im Juli ist es heiß.",
         "Die Ferien sind im Juli."
@@ -1304,6 +1360,7 @@
       "id": "month_08",
       "group": "months",
       "word": "August",
+      "ipa": "aʊ̯ˈɡʊst",
       "examples": [
         "Im August fahren wir ans Meer.",
         "Der August ist warm."
@@ -1327,6 +1384,7 @@
       "id": "month_09",
       "group": "months",
       "word": "September",
+      "ipa": "zɛpˈtɛmbɐ",
       "examples": [
         "Im September beginnt die Schule.",
         "Der Herbst beginnt im September."
@@ -1350,6 +1408,7 @@
       "id": "month_10",
       "group": "months",
       "word": "Oktober",
+      "ipa": "ɔkˈtoːbɐ",
       "examples": [
         "Im Oktober ist das Oktoberfest.",
         "Die Blätter fallen im Oktober."
@@ -1373,6 +1432,7 @@
       "id": "month_11",
       "group": "months",
       "word": "November",
+      "ipa": "noˈvɛmbɐ",
       "examples": [
         "Im November ist es grau.",
         "Der November ist kalt."
@@ -1396,6 +1456,7 @@
       "id": "month_12",
       "group": "months",
       "word": "Dezember",
+      "ipa": "deˈtsɛmbɐ",
       "examples": [
         "Im Dezember ist Weihnachten.",
         "Der Dezember ist mein Lieblingsmonat."
@@ -1419,6 +1480,7 @@
       "id": "season_01",
       "group": "seasons",
       "word": "der Frühling",
+      "ipa": "ˈfʁyːlɪŋ",
       "examples": [
         "Der Frühling ist da.",
         "Im Frühling blühen die Blumen."
@@ -1442,6 +1504,7 @@
       "id": "season_02",
       "group": "seasons",
       "word": "der Sommer",
+      "ipa": "ˈzɔmɐ",
       "examples": [
         "Der Sommer ist heiß.",
         "Im Sommer gehen wir schwimmen."
@@ -1465,6 +1528,7 @@
       "id": "season_03",
       "group": "seasons",
       "word": "der Herbst",
+      "ipa": "hɛʁpst",
       "examples": [
         "Der Herbst ist bunt.",
         "Im Herbst regnet es oft."
@@ -1488,6 +1552,7 @@
       "id": "season_04",
       "group": "seasons",
       "word": "der Winter",
+      "ipa": "ˈvɪntɐ",
       "examples": [
         "Der Winter ist kalt.",
         "Im Winter schneit es."
@@ -1511,6 +1576,7 @@
       "id": "season_05",
       "group": "seasons",
       "word": "im Frühling",
+      "ipa": "ɪm ˈfʁyːlɪŋ",
       "note": "in + dem = im",
       "examples": [
         "Im Frühling ist es warm.",
@@ -1535,6 +1601,7 @@
       "id": "season_06",
       "group": "seasons",
       "word": "im Sommer",
+      "ipa": "ɪm ˈzɔmɐ",
       "note": "in + dem = im",
       "examples": [
         "Im Sommer fahren wir ans Meer.",
@@ -1559,6 +1626,7 @@
       "id": "season_07",
       "group": "seasons",
       "word": "im Herbst",
+      "ipa": "ɪm hɛʁpst",
       "note": "in + dem = im",
       "examples": [
         "Im Herbst sind die Blätter bunt.",
@@ -1583,6 +1651,7 @@
       "id": "season_08",
       "group": "seasons",
       "word": "im Winter",
+      "ipa": "ɪm ˈvɪntɐ",
       "note": "in + dem = im",
       "examples": [
         "Im Winter ist es dunkel.",
@@ -1607,6 +1676,7 @@
       "id": "color_01",
       "group": "colors",
       "word": "rot",
+      "ipa": "ʁoːt",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Die Rose ist rot.",
@@ -1631,6 +1701,7 @@
       "id": "color_02",
       "group": "colors",
       "word": "blau",
+      "ipa": "blaʊ̯",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Der Himmel ist blau.",
@@ -1655,6 +1726,7 @@
       "id": "color_03",
       "group": "colors",
       "word": "gelb",
+      "ipa": "ɡɛlp",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Die Sonne ist gelb.",
@@ -1679,6 +1751,7 @@
       "id": "color_04",
       "group": "colors",
       "word": "grün",
+      "ipa": "ɡʁyːn",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Das Gras ist grün.",
@@ -1703,6 +1776,7 @@
       "id": "color_05",
       "group": "colors",
       "word": "schwarz",
+      "ipa": "ʃvaʁts",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Der Kaffee ist schwarz.",
@@ -1727,6 +1801,7 @@
       "id": "color_06",
       "group": "colors",
       "word": "weiß",
+      "ipa": "vaɪ̯s",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Der Schnee ist weiß.",
@@ -1751,6 +1826,7 @@
       "id": "color_07",
       "group": "colors",
       "word": "grau",
+      "ipa": "ɡʁaʊ̯",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Der Himmel ist grau.",
@@ -1775,6 +1851,7 @@
       "id": "color_08",
       "group": "colors",
       "word": "braun",
+      "ipa": "bʁaʊ̯n",
       "note": "Farbadjektiv, wird dekliniert",
       "examples": [
         "Der Tisch ist braun.",
@@ -1799,6 +1876,7 @@
       "id": "color_09",
       "group": "colors",
       "word": "orange",
+      "ipa": "oˈʁaŋʒə",
       "note": "Farbadjektiv, unveränderlich",
       "examples": [
         "Die Orange ist orange.",
@@ -1823,6 +1901,7 @@
       "id": "color_10",
       "group": "colors",
       "word": "rosa",
+      "ipa": "ˈʁoːza",
       "note": "Farbadjektiv, unveränderlich",
       "examples": [
         "Das Kleid ist rosa.",
@@ -1847,6 +1926,7 @@
       "id": "color_11",
       "group": "colors",
       "word": "lila",
+      "ipa": "ˈliːla",
       "note": "Farbadjektiv, unveränderlich",
       "examples": [
         "Die Blume ist lila.",
@@ -1871,6 +1951,7 @@
       "id": "color_12",
       "group": "colors",
       "word": "die Farbe",
+      "ipa": "ˈfaʁbə",
       "examples": [
         "Welche Farbe magst du?",
         "Blau ist meine Lieblingsfarbe."
@@ -1894,6 +1975,7 @@
       "id": "prep_01",
       "group": "prepositions",
       "word": "in",
+      "ipa": "ɪn",
       "note": "Wechselpräposition",
       "examples": [
         "Ich bin in der Schule.",
@@ -1918,6 +2000,7 @@
       "id": "prep_02",
       "group": "prepositions",
       "word": "an",
+      "ipa": "an",
       "note": "Wechselpräposition",
       "examples": [
         "Das Bild hängt an der Wand.",
@@ -1942,6 +2025,7 @@
       "id": "prep_03",
       "group": "prepositions",
       "word": "auf",
+      "ipa": "aʊ̯f",
       "note": "Wechselpräposition",
       "examples": [
         "Das Buch liegt auf dem Tisch.",
@@ -1966,6 +2050,7 @@
       "id": "prep_04",
       "group": "prepositions",
       "word": "unter",
+      "ipa": "ˈʊntɐ",
       "note": "Wechselpräposition",
       "examples": [
         "Die Katze ist unter dem Tisch.",
@@ -1990,6 +2075,7 @@
       "id": "prep_05",
       "group": "prepositions",
       "word": "über",
+      "ipa": "ˈyːbɐ",
       "note": "Wechselpräposition",
       "examples": [
         "Die Lampe hängt über dem Tisch.",
@@ -2014,6 +2100,7 @@
       "id": "prep_06",
       "group": "prepositions",
       "word": "vor",
+      "ipa": "foːɐ̯",
       "note": "Wechselpräposition",
       "examples": [
         "Ich stehe vor der Tür.",
@@ -2038,6 +2125,7 @@
       "id": "prep_07",
       "group": "prepositions",
       "word": "hinter",
+      "ipa": "ˈhɪntɐ",
       "note": "Wechselpräposition",
       "examples": [
         "Der Garten ist hinter dem Haus.",
@@ -2062,6 +2150,7 @@
       "id": "prep_08",
       "group": "prepositions",
       "word": "neben",
+      "ipa": "ˈneːbən",
       "note": "Wechselpräposition",
       "examples": [
         "Die Bank ist neben dem Baum.",
@@ -2086,6 +2175,7 @@
       "id": "prep_09",
       "group": "prepositions",
       "word": "zwischen",
+      "ipa": "ˈtsvɪʃən",
       "note": "Wechselpräposition",
       "examples": [
         "Das Buch ist zwischen den CDs.",
@@ -2110,6 +2200,7 @@
       "id": "prep_10",
       "group": "prepositions",
       "word": "mit",
+      "ipa": "mɪt",
       "note": "Dativ",
       "examples": [
         "Ich gehe mit meinem Freund ins Kino.",
@@ -2134,6 +2225,7 @@
       "id": "prep_11",
       "group": "prepositions",
       "word": "ohne",
+      "ipa": "ˈoːnə",
       "note": "Akkusativ",
       "examples": [
         "Ich trinke Kaffee ohne Zucker.",
@@ -2158,6 +2250,7 @@
       "id": "prep_12",
       "group": "prepositions",
       "word": "bei",
+      "ipa": "baɪ̯",
       "note": "Dativ",
       "examples": [
         "Ich wohne bei meinen Eltern.",
@@ -2182,6 +2275,7 @@
       "id": "prep_13",
       "group": "prepositions",
       "word": "zu",
+      "ipa": "tsuː",
       "note": "Dativ; zu + dem = zum, zu + der = zur",
       "examples": [
         "Ich gehe zu Fuß.",
@@ -2206,6 +2300,7 @@
       "id": "prep_14",
       "group": "prepositions",
       "word": "von",
+      "ipa": "fɔn",
       "note": "Dativ",
       "examples": [
         "Ich komme von der Arbeit.",
@@ -2230,6 +2325,7 @@
       "id": "prep_15",
       "group": "prepositions",
       "word": "nach",
+      "ipa": "naːx",
       "note": "Dativ",
       "examples": [
         "Ich fahre nach Berlin.",
@@ -2254,6 +2350,7 @@
       "id": "prep_16",
       "group": "prepositions",
       "word": "aus",
+      "ipa": "aʊ̯s",
       "note": "Dativ",
       "examples": [
         "Ich komme aus Spanien.",
@@ -2278,6 +2375,7 @@
       "id": "prep_17",
       "group": "prepositions",
       "word": "seit",
+      "ipa": "zaɪ̯t",
       "note": "Dativ",
       "examples": [
         "Ich lerne seit einem Jahr Deutsch.",
@@ -2302,6 +2400,7 @@
       "id": "prep_18",
       "group": "prepositions",
       "word": "für",
+      "ipa": "fyːɐ̯",
       "note": "Akkusativ",
       "examples": [
         "Das Geschenk ist für dich.",
@@ -2326,6 +2425,7 @@
       "id": "qword_01",
       "group": "question_words",
       "word": "wer",
+      "ipa": "veːɐ̯",
       "note": "Personen (Nominativ)",
       "examples": [
         "Wer ist das?",
@@ -2350,6 +2450,7 @@
       "id": "qword_02",
       "group": "question_words",
       "word": "was",
+      "ipa": "vas",
       "note": "Dinge, Sachen",
       "examples": [
         "Was ist das?",
@@ -2374,6 +2475,7 @@
       "id": "qword_03",
       "group": "question_words",
       "word": "wo",
+      "ipa": "voː",
       "note": "Ort",
       "examples": [
         "Wo wohnst du?",
@@ -2398,6 +2500,7 @@
       "id": "qword_04",
       "group": "question_words",
       "word": "wann",
+      "ipa": "van",
       "note": "Zeit",
       "examples": [
         "Wann kommst du?",
@@ -2422,6 +2525,7 @@
       "id": "qword_05",
       "group": "question_words",
       "word": "wie",
+      "ipa": "viː",
       "note": "Art und Weise",
       "examples": [
         "Wie geht es dir?",
@@ -2446,6 +2550,7 @@
       "id": "qword_06",
       "group": "question_words",
       "word": "warum",
+      "ipa": "vaˈʁʊm",
       "note": "Grund",
       "examples": [
         "Warum lernst du Deutsch?",
@@ -2470,6 +2575,7 @@
       "id": "qword_07",
       "group": "question_words",
       "word": "woher",
+      "ipa": "voˈheːɐ̯",
       "note": "Herkunft",
       "examples": [
         "Woher kommst du?",
@@ -2494,6 +2600,7 @@
       "id": "qword_08",
       "group": "question_words",
       "word": "wohin",
+      "ipa": "voˈhɪn",
       "note": "Ziel",
       "examples": [
         "Wohin gehst du?",
@@ -2518,6 +2625,7 @@
       "id": "qword_09",
       "group": "question_words",
       "word": "wie viel",
+      "ipa": "viː fiːl",
       "note": "Menge bei Singular",
       "examples": [
         "Wie viel kostet das?",
@@ -2542,6 +2650,7 @@
       "id": "qword_10",
       "group": "question_words",
       "word": "wie viele",
+      "ipa": "viː ˈfiːlə",
       "note": "Menge bei Plural",
       "examples": [
         "Wie viele Kinder hast du?",
@@ -2566,6 +2675,7 @@
       "id": "qword_11",
       "group": "question_words",
       "word": "welcher",
+      "ipa": "ˈvɛlçɐ",
       "note": "Auswahl: welcher/welche/welches",
       "examples": [
         "Welcher Zug fährt nach Berlin?",
@@ -2590,6 +2700,7 @@
       "id": "qword_12",
       "group": "question_words",
       "word": "wie lange",
+      "ipa": "viː ˈlaŋə",
       "note": "Dauer",
       "examples": [
         "Wie lange lernst du schon Deutsch?",
@@ -2614,6 +2725,7 @@
       "id": "qword_13",
       "group": "question_words",
       "word": "wie oft",
+      "ipa": "viː ɔft",
       "note": "Häufigkeit",
       "examples": [
         "Wie oft gehst du ins Kino?",
@@ -2638,6 +2750,7 @@
       "id": "qword_14",
       "group": "question_words",
       "word": "wie alt",
+      "ipa": "viː alt",
       "note": "Alter",
       "examples": [
         "Wie alt bist du?",
@@ -2662,6 +2775,7 @@
       "id": "poss_01",
       "group": "possessives",
       "word": "mein",
+      "ipa": "maɪ̯n",
       "note": "ich → mein",
       "examples": [
         "Das ist mein Bruder.",
@@ -2686,6 +2800,7 @@
       "id": "poss_02",
       "group": "possessives",
       "word": "dein",
+      "ipa": "daɪ̯n",
       "note": "du → dein",
       "examples": [
         "Ist das dein Buch?",
@@ -2710,6 +2825,7 @@
       "id": "poss_03",
       "group": "possessives",
       "word": "sein",
+      "ipa": "zaɪ̯n",
       "note": "er/es → sein",
       "examples": [
         "Das ist sein Vater.",
@@ -2734,6 +2850,7 @@
       "id": "poss_04",
       "group": "possessives",
       "word": "ihr",
+      "ipa": "iːɐ̯",
       "note": "sie (Singular) → ihr",
       "examples": [
         "Das ist ihr Bruder.",
@@ -2758,6 +2875,7 @@
       "id": "poss_05",
       "group": "possessives",
       "word": "unser",
+      "ipa": "ˈʊnzɐ",
       "note": "wir → unser",
       "examples": [
         "Das ist unser Haus.",
@@ -2782,6 +2900,7 @@
       "id": "poss_06",
       "group": "possessives",
       "word": "euer",
+      "ipa": "ˈɔɪ̯ɐ",
       "note": "ihr (Plural) → euer",
       "examples": [
         "Ist das euer Hund?",
@@ -2806,6 +2925,7 @@
       "id": "poss_07",
       "group": "possessives",
       "word": "ihr (Plural)",
+      "ipa": "iːɐ̯",
       "note": "sie (Plural) → ihr",
       "examples": [
         "Das ist ihr Haus.",
@@ -2830,6 +2950,7 @@
       "id": "poss_08",
       "group": "possessives",
       "word": "Ihr (formell)",
+      "ipa": "iːɐ̯",
       "note": "Sie (formell) → Ihr",
       "examples": [
         "Ist das Ihr Mantel?",
@@ -2854,6 +2975,7 @@
       "id": "poss_09",
       "group": "possessives",
       "word": "meine",
+      "ipa": "ˈmaɪ̯nə",
       "note": "feminin: mein + -e",
       "examples": [
         "Meine Mutter ist Ärztin.",
@@ -2878,6 +3000,7 @@
       "id": "poss_10",
       "group": "possessives",
       "word": "deine",
+      "ipa": "ˈdaɪ̯nə",
       "note": "feminin: dein + -e",
       "examples": [
         "Deine Tasche ist schön.",
@@ -2902,6 +3025,7 @@
       "id": "poss_11",
       "group": "possessives",
       "word": "seine",
+      "ipa": "ˈzaɪ̯nə",
       "note": "feminin: sein + -e",
       "examples": [
         "Seine Schwester ist nett.",
@@ -2926,6 +3050,7 @@
       "id": "poss_12",
       "group": "possessives",
       "word": "ihre",
+      "ipa": "ˈiːʁə",
       "note": "feminin/Plural: ihr + -e",
       "examples": [
         "Ihre Tochter geht zur Schule.",
